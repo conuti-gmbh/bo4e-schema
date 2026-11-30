@@ -839,7 +839,7 @@ object_property_names:
   schwellwerte: thresholds  # bo/WerteNachTyp2
   segment: segment  # com/FehlerUrsache
   serialnummer: serialNumber  # bo/Zaehler, com/Geraeteeigenschaften
-  serialnummern: serialNumbers  # bo/Zaehler
+  serialnummern: serialNumbers  # bo/Zaehler, com/Geraeteeigenschaften
   seriennummerZertifikat: serialNumberCertificate  # com/Zertifikatsinformationen
   sigmoidparameter: sigmoidParameter  # com/Preisstaffel
   simKartenNummer: simCardNumber  # com/Geraeteeigenschaften
