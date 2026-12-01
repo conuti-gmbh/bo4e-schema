@@ -1,5 +1,6 @@
 components:
   schemas:
     begrenzungstemperatur:
-      type: string
+      type: number
+      format: float
       description: Begrenzungstemperatur

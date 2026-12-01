@@ -1,423 +1,426 @@
 {
   "boTyp": "MESSLOKATION",
   "versionStruktur": "1",
-  "messlokationsId": "836033912039963570386532961495869",
-  "sparte": "WASSER",
-  "energierichtung": "EINSP",
-  "netzebenemessung": "MD",
-  "messgebietNr": "3162009658",
-  "grundzustaendigerMSBCodeNr": "4514682420",
+  "messlokationsId": "835567527615630930585575916031696",
+  "sparte": "FERNWAERME",
+  "energierichtung": "AUSSP",
+  "netzebenemessung": "NSP",
+  "messgebietNr": "2127350840",
+  "grundzustaendigerMSBCodeNr": "0199389024",
   "messadresse": {
-    "postleitzahl": "25445",
-    "ort": "Bad Robertburg",
-    "strasse": "Im Kalkfeld",
-    "hausnummer": "44c",
-    "postfach": "ut ipsum occaecat anim mollit",
-    "adresszusatz": "incididunt adipisicing",
-    "coErgaenzung": "elit ad",
-    "landescode": "KZ",
-    "ortsteil": "Marcoscheid",
+    "postleitzahl": "90103",
+    "ort": "Stralsund",
+    "strasse": "Gisbert-Cremer-Str.",
+    "hausnummer": "47",
+    "postfach": "incididunt",
+    "adresszusatz": "do velit nisi id",
+    "coErgaenzung": "commodo minim in",
+    "landescode": "ME",
+    "ortsteil": "Ost Jaredstadt",
     "zusatzInformation": {
-      "zusatz1": "nulla sint esse id",
-      "zusatz2": "adipisicing",
-      "zusatz3": "sunt",
-      "zusatz4": "labore consequat dolor laborum ea",
-      "zusatz5": "esse adipisicing"
+      "zusatz1": "reprehenderit ut elit officia",
+      "zusatz2": "commodo enim dolore in",
+      "zusatz3": "do sit",
+      "zusatz4": "proident officia incididunt laborum in",
+      "zusatz5": "culpa nisi sunt"
     }
   },
-  "bilanzierungsmethode": "SLP",
+  "bilanzierungsmethode": "IMS",
   "abrechnungmessstellenbetriebnna": false,
   "gasqualitaet": "H_GAS",
-  "verlustfaktor": 2.75,
+  "verlustfaktor": 1.25,
   "betriebszustand": "GESPERRT",
   "ablesekartenempfaenger": {
     "boTyp": "GESCHAEFTSPARTNER",
     "versionStruktur": "1",
     "anrede": "Frau",
-    "name1": "Wischer",
-    "name2": "Mateo",
-    "name3": "aute",
-    "name4": "magna anim",
-    "umsatzsteuerId": "DE111010110",
-    "glaeubigerId": "583131",
-    "emailAdresse": "Juliane_Janke48@hotmail.com",
-    "website": "https://ergiebig-leber.ch/",
+    "name1": "Bauer",
+    "name2": "Joost",
+    "name3": "non dolore cupidatat Ut eu",
+    "name4": "irure qui occaecat",
+    "umsatzsteuerId": "DE100011011",
+    "glaeubigerId": "357164",
+    "emailAdresse": "Sinja_Dieckmann@hotmail.com",
+    "website": "https://konstitutiv-philosophie.ch",
     "gewerbekennzeichnung": false,
-    "hrnummer": "671123",
-    "amtsgericht": "Witten",
+    "hrnummer": "439152",
+    "amtsgericht": "Bad Homburg vor der Höhe",
     "partneradresse": {
-      "postleitzahl": "62384",
-      "ort": "Tabeastadt",
-      "strasse": "In der Wasserkuhl",
-      "hausnummer": "22",
-      "postfach": "ad elit nostrud et",
-      "adresszusatz": "proident fugiat nostrud est in",
-      "coErgaenzung": "proident mollit dolore in Lorem",
-      "landescode": "JP",
-      "ortsteil": "Alt Noah",
+      "postleitzahl": "78484",
+      "ort": "Süd Pauldorf",
+      "strasse": "Meisenweg",
+      "hausnummer": "5",
+      "postfach": "in dolor irure consectetur nulla",
+      "adresszusatz": "anim in Excepteur",
+      "coErgaenzung": "eu do",
+      "landescode": "VC",
+      "ortsteil": "Beckerscheid",
       "zusatzInformation": {
-        "zusatz1": "consequat incididunt voluptate dolore nulla",
-        "zusatz2": "fugiat amet officia proident",
-        "zusatz3": "fugiat anim dolor in voluptate",
-        "zusatz4": "cillum elit voluptate exercitation",
-        "zusatz5": "exercitation sed ex labore proident"
+        "zusatz1": "magna",
+        "zusatz2": "dolore tempor culpa",
+        "zusatz3": "sunt aliqua magna ad",
+        "zusatz4": "cupidatat minim esse sint culpa",
+        "zusatz5": "ut adipisicing ea in"
       }
     },
-    "externeKundenummerLieferant": "699938",
+    "externeKundenummerLieferant": "221792",
     "externeReferenzen": [
       {
         "exRefName": "Kundennummer beim Lieferanten",
-        "exRefWert": "7080951328"
+        "exRefWert": "1225659342"
       }
     ],
     "geschaeftspartnerrolle": [
-      "DIENSTLEISTER"
+      "KUNDE"
     ],
     "kontaktweg": [
-      "SMS"
+      "TELEFONAT"
     ],
     "ansprechpartner": {
       "boTyp": "ANSPRECHPARTNER",
       "versionStruktur": "1",
-      "nachname": "Hechler",
-      "eMailAdresse": "Alea.Green@hotmail.com",
+      "nachname": "Neubert",
+      "eMailAdresse": "Sinan.Steuk@yahoo.com",
       "rufnummern": [
         {
-          "nummerntyp": "ABTEILUNGFAX",
-          "rufnummer": "(04065) 3911047"
+          "nummerntyp": "FAX_ZENTRALE",
+          "rufnummer": "+49-778-1356985"
         }
       ]
     }
   },
-  "referenzMarktlokationsId": "40240960457",
-  "verwendungsumfang": "MESSLOKATION_LOKATIONSBUENDEL",
-  "zukuenftigerMeldepunkt": false,
-  "lokationszuordnung": "ENDET",
+  "referenzMarktlokationsId": "51114312661",
+  "verwendungsumfang": "MESSLOKATION_PROZESSUAL_BEHANDELT",
+  "zukuenftigerMeldepunkt": true,
+  "lokationszuordnung": "BEGINNT",
   "beteiligterMarktpartner": {
     "boTyp": "MARKTTEILNEHMER",
     "versionStruktur": "1",
-    "geschaeftspartnerrolle": "LIEFERANT",
-    "anrede": "Herr",
-    "name1": "Gradzki",
-    "name2": "Vito",
-    "name3": "irure",
-    "name4": "ex cupidatat",
+    "geschaeftspartnerrolle": "ABLESEKARTENEMPFAENGER",
+    "anrede": "Frau",
+    "name1": "Effler",
+    "name2": "Kenny",
+    "name3": "laboris",
+    "name4": "esse in consequat sint",
     "partneradresse": {
-      "postleitzahl": "92226",
-      "ort": "Süd Adrianostadt",
-      "strasse": "Willi-Baumeister-Str.",
-      "hausnummer": "7",
-      "postfach": "elit",
-      "adresszusatz": "tempor",
-      "coErgaenzung": "elit est aliqua cillum tempor",
-      "landescode": "FJ",
-      "ortsteil": "Wilhelmburg",
+      "postleitzahl": "67932",
+      "ort": "Ekpoland",
+      "strasse": "Sanddornstr.",
+      "hausnummer": "81c",
+      "postfach": "est occaecat dolore reprehenderit proident",
+      "adresszusatz": "Lorem mollit",
+      "coErgaenzung": "reprehenderit",
+      "landescode": "BG",
+      "ortsteil": "Szendreistadt",
       "zusatzInformation": {
-        "zusatz1": "ut ullamco aute dolor esse",
-        "zusatz2": "aliquip culpa id",
-        "zusatz3": "fugiat ullamco",
-        "zusatz4": "ea in reprehenderit in cillum",
-        "zusatz5": "nostrud"
+        "zusatz1": "nisi enim deserunt",
+        "zusatz2": "minim",
+        "zusatz3": "aute quis esse dolore deserunt",
+        "zusatz4": "proident exercitation sed",
+        "zusatz5": "ea voluptate ipsum eu ut"
       }
     },
-    "gewerbekennzeichnung": true,
-    "externeKundenummerLieferant": "nostrud veniam irure sunt",
-    "marktrolle": "INTERESSENT",
-    "rollencodenummer": "607302808",
+    "gewerbekennzeichnung": false,
+    "externeKundenummerLieferant": "quis adipisicing velit laboris",
+    "marktrolle": "BKV",
+    "rollencodenummer": "487882426",
     "rollencodetyp": "DVGW",
-    "umsatzsteuerId": "DE110111100",
-    "steuernummer": "644207991",
+    "umsatzsteuerId": "DE111110011",
+    "steuernummer": "813974504",
     "ansprechpartner": {
       "boTyp": "ANSPRECHPARTNER",
       "versionStruktur": "1",
-      "nachname": "Spinner",
-      "eMailAdresse": "Raik.Borner23@yahoo.com",
+      "nachname": "Komoll",
+      "eMailAdresse": "Mats19@gmail.com",
       "rufnummern": [
         {
-          "nummerntyp": "FAX_ZENTRALE",
-          "rufnummer": "+49-615-5189083"
+          "nummerntyp": "ABTEILUNGRUF",
+          "rufnummer": "+49-465-4406594"
         }
       ]
     },
-    "makoadresse": "ullamco exercitation aliqua Ut",
-    "downloadlinkZertifikat": "https://feierlich-mann.net/",
-    "amtsgericht": "Zwienerdorf",
-    "hrnummer": "278268",
-    "website": "https://alternativ-treppe.info",
-    "faxnummer": "+49-2650-62469495",
-    "kommunikationsrolle": "KUENDIGUNGSPROZESSE",
+    "makoadresse": "aliqua",
+    "downloadlinkZertifikat": "https://unerreichbar-glucksspiel.de",
+    "amtsgericht": "Neu Theresaland",
+    "hrnummer": "183765",
+    "website": "https://fest-legierung.ch/",
+    "faxnummer": "(03620) 8630742",
+    "kommunikationsrolle": "RAHMENVERTRAEGE",
     "weiterverpflichtet": false,
     "kommunikationsparameter": {
       "zieladresse": {
-        "zieladresse1": "ipsum officia amet occaecat ad",
-        "zieladresse2": "dolor aliquip dolor",
-        "zieladresse3": "cillum voluptate eiusmod laboris dolore",
-        "zieladresse4": "officia ut aliqua elit ex",
-        "zieladresse5": "esse"
+        "zieladresse1": "aute consectetur in cillum",
+        "zieladresse2": "cupidatat sint minim enim labore",
+        "zieladresse3": "nostrud magna enim mollit esse",
+        "zieladresse4": "non amet in nulla",
+        "zieladresse5": "Excepteur cillum"
       },
       "zertifikatsAussteller": {
-        "zertifikatsAussteller1": "sint officia irure do",
-        "zertifikatsAussteller2": "voluptate sit minim dolor",
-        "zertifikatsAussteller3": "dolore proident in",
-        "zertifikatsAussteller4": "velit quis Lorem dolore",
-        "zertifikatsAussteller5": "et nulla nisi consequat sed"
+        "zertifikatsAussteller1": "Duis dolor",
+        "zertifikatsAussteller2": "ad eu mollit",
+        "zertifikatsAussteller3": "velit eiusmod dolore",
+        "zertifikatsAussteller4": "amet sunt dolore laboris",
+        "zertifikatsAussteller5": "Duis"
       },
       "zertifikatsNutzer": {
-        "zertifikatsNutzer1": "ut dolore sunt nostrud",
-        "zertifikatsNutzer2": "id in",
-        "zertifikatsNutzer3": "proident veniam mollit exercitation",
-        "zertifikatsNutzer4": "proident Duis deserunt",
-        "zertifikatsNutzer5": "incididunt pariatur"
+        "zertifikatsNutzer1": "est commodo voluptate",
+        "zertifikatsNutzer2": "sit sint Ut ipsum",
+        "zertifikatsNutzer3": "ipsum elit esse",
+        "zertifikatsNutzer4": "ullamco dolore aliquip",
+        "zertifikatsNutzer5": "cillum veniam"
       }
     },
-    "messstellenbetreiberEigenschaft": "GRUNDZUSTAENDIGER_MESSSTELLENBETREIBER",
+    "messstellenbetreiberEigenschaft": "AUFFANGMESSSTELLENBETREIBER",
     "bankverbindung": [
       {
-        "verwendungszweck": "BV_ZAHLUNG_MSB_ABRECHNNUNG",
-        "iban": "FO6804662009300365",
-        "kontoinhaber": "Leana Lutz",
-        "bic": "ANKGIMSMXXX",
-        "kreditinstitut": "Möhsner, Blockhaus und Newton"
+        "verwendungszweck": "BV_ZAHLUNG_ENT_SPERREN_ABRECHNUNG",
+        "iban": "LV59HZVI87AY698475413",
+        "kontoinhaber": "Yara Gehre",
+        "bic": "TLBSBDYN",
+        "kreditinstitut": "Tilgner OHG"
       }
     ],
     "erreichbarkeit": [
       {
-        "verfuegbarkeit": "MONTAG",
-        "zeit": "in magna consectetur exercitation officia"
+        "verfuegbarkeit": "DONNERSTAG",
+        "zeit": "sint cillum incididunt"
       }
     ],
-    "ipAdresse": "238.36.203.234",
+    "ipAdresse": "50.109.101.153",
     "ipRange": {
-      "untereGrenze": "0e0f:b313:bcb1:7cfd:dac9:f5cb:0f2b:3c2b",
-      "obereGrenze": "163.43.220.41"
+      "untereGrenze": "52a8:fde7:9b2a:beac:c54a:acad:fdcc:33a0",
+      "obereGrenze": "caea:9fa4:faed:0ae3:7dc2:4fd1:4a89:5aae"
     },
-    "zuordnungVon": "1895-06-12T18:37:03.0Z",
-    "zuordnungBis": "1898-11-16T13:02:41.0Z",
-    "bilanzkreis": "ut",
-    "verwendungszweckBilanzkreis": "VERBRAUCHENDE_MARKTLOKATION",
+    "zuordnungVon": "1955-12-26T01:55:08.0Z",
+    "zuordnungBis": "1912-03-13T20:56:01.0Z",
+    "bilanzkreis": "non",
+    "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_KWKG",
     "bilanzkreise": [
       {
         "boTyp": "BILANZKREIS",
         "versionStruktur": "1",
-        "bezeichnung": "nulla proident",
-        "prioritaet": 5,
-        "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_EEG"
+        "bezeichnung": "eu exercitation",
+        "prioritaet": 1,
+        "verwendungszweckBilanzkreis": "SONSTIGE_ERZEUGENDE_MARKTLOKATION"
       }
     ]
   },
   "geraete": [
     {
-      "geraetetyp": "MODEM_GSM",
-      "bezeichnung": "commodo consequat officia irure",
-      "geraetenummer": "83541",
-      "geraetereferenz": "REF_011010",
+      "geraetetyp": "DSL_KOM",
+      "bezeichnung": "do sit adipisicing reprehenderit dolore",
+      "geraetenummer": "97425",
+      "geraetereferenz": "REF_101000",
       "geraeteeigenschaften": {
-        "geraetetyp": "KOMBIMESSWANDLER_IMS_MME",
-        "geraetemerkmal": "GAS_G16",
+        "geraetetyp": "ZUSTANDSMENGENUMWERTER",
+        "geraetemerkmal": "ETHERNET_KOM",
         "volumenerfassung": "HOCHFREQUENZSONDE",
-        "serialnummer": "2487946101",
-        "herstellungsdatum": "7026",
-        "baujahr": "4144",
-        "eichungBis": "0864",
-        "faktor": 5.25,
-        "firmwareVersion": "FW_0000",
-        "herstellerTypbezeichnung": "TYP_100110",
-        "simKartenNummer": "00810706611306671069",
-        "modemKennungIMSI": "414077227875833",
-        "tkProvider": "TK_1100",
-        "ipVersion": "7"
+        "serialnummer": "8303758527",
+        "serialnummern": [
+          "3725510535"
+        ],
+        "herstellungsdatum": "4363",
+        "baujahr": "6660",
+        "eichungBis": "6541",
+        "faktor": 9.5,
+        "firmwareVersion": "FW_0111",
+        "herstellerTypbezeichnung": "TYP_100101",
+        "simKartenNummer": "97066047707837565302",
+        "modemKennungIMSI": "155812124501802",
+        "tkProvider": "TK_1000",
+        "ipVersion": "0"
       },
       "volumenerfassung": "KENNLINIENKORREKTUR",
       "weitereGeraetenummern": [
-        "43588"
+        "68116"
       ]
     }
   ],
   "messdienstleistung": [
     {
-      "dienstleistungstyp": "MAHNKOSTEN",
-      "bezeichnung": "minim aute laboris cupidatat qui"
+      "dienstleistungstyp": "AUSLESUNG_STUENDLICH_FERNAUSLESUNG",
+      "bezeichnung": "in"
     }
   ],
   "messlokationszaehler": [
-    "ZAEHLER_101"
+    "ZAEHLER_111"
   ],
   "zaehlwerke": [
     {
-      "zaehlwerkId": "699433549",
-      "bezeichnung": "eu ad nulla",
+      "zaehlwerkId": "005051538",
+      "bezeichnung": "ea ullamco commodo ipsum",
       "richtung": "EINSP",
-      "obisKennzahl": "sed ut nostrud velit",
-      "wandlerfaktor": 2,
-      "einheit": "STUNDE",
-      "schwachlastfaehig": "SCHWACHLASTFAEHIG",
+      "obisKennzahl": "non magna ad elit",
+      "wandlerfaktor": 4.5,
+      "einheit": "KWT",
+      "schwachlastfaehig": "NICHT_SCHWACHLASTFAEHIG",
       "verbrauchsart": [
-        "KL"
+        "W"
       ],
-      "unterbrechbarkeit": "NUV",
-      "waermenutzung": "WAERMEPUMPE",
+      "unterbrechbarkeit": "UV",
+      "waermenutzung": "WAERMEPUMPE_WAERME",
       "konzessionsabgabe": {
-        "satz": "TSS",
-        "kosten": -41159798.133854955,
-        "kategorie": "sint"
+        "satz": "TS",
+        "kosten": 89419947.69022444,
+        "kategorie": "cillum ea minim culpa"
       },
-      "steuerbefreit": false,
-      "vorkommastelle": 7,
-      "nachkommastelle": 8,
+      "steuerbefreit": true,
+      "vorkommastelle": 3,
+      "nachkommastelle": 9,
       "abrechnungsrelevant": false,
-      "anzahlAblesungen": 5,
+      "anzahlAblesungen": 6,
       "zaehlzeiten": {
-        "register": "ut in",
-        "zaehlzeitDefinition": "dolor veniam laborum",
-        "schwachlastfaehig": "SCHWACHLASTFAEHIG"
+        "register": "incididunt laboris officia",
+        "zaehlzeitDefinition": "mollit laboris aliqua ullamco",
+        "schwachlastfaehig": "NICHT_SCHWACHLASTFAEHIG"
       },
-      "konfiguration": "dolor consectetur do nulla deserunt",
-      "messprodukt": "dolore id et enim consequat",
-      "wertegranularitaet": "HALBJAEHRLICH",
+      "konfiguration": "do ex qui",
+      "messprodukt": "sunt occaecat sed eiusmod qui",
+      "wertegranularitaet": "QUARTALSWEISE",
       "notwendigkeitZweiteMessung": "NICHT_VORHANDEN",
-      "werteuebermittlungVerwendungszweck": "VORHANDEN",
-      "artEMobilitaet": "LP",
-      "konfigurationsprodukt": "aute dolor",
-      "keinKonfigurationsprodukt": true,
-      "leistungskurvendefinition": "est Lorem qui Excepteur",
+      "werteuebermittlungVerwendungszweck": "NICHT_VORHANDEN",
+      "artEMobilitaet": "LS",
+      "konfigurationsprodukt": "laboris eiusmod",
+      "keinKonfigurationsprodukt": false,
+      "leistungskurvendefinition": "mollit aliquip esse sint reprehenderit",
       "verwendungszwecke": [
         {
-          "marktrolle": "KN",
+          "marktrolle": "LF",
           "zweck": [
-            "NETZNUTZUNGSABRECHNUNG"
+            "BLINDARBEITSABRECHNUNG"
           ]
         }
       ],
-      "verwendungszweckNB": "irure eiusmod elit anim consequat",
-      "verwendungszweckLF": "dolore proident minim aliquip ad",
-      "verwendungszweckUENB": "elit labore in",
-      "keinProdukt": false
+      "verwendungszweckNB": "Excepteur",
+      "verwendungszweckLF": "labore anim cillum",
+      "verwendungszweckUENB": "et elit magna nostrud irure",
+      "keinProdukt": true
     }
   ],
   "marktrollen": [
     {
       "boTyp": "MARKTTEILNEHMER",
       "versionStruktur": "1",
-      "geschaeftspartnerrolle": "KUNDE",
-      "anrede": "Herr",
-      "name1": "Lanig",
-      "name2": "Ilias",
-      "name3": "ea",
-      "name4": "ullamco sunt culpa consequat ut",
+      "geschaeftspartnerrolle": "INTERESSENT",
+      "anrede": "Frau",
+      "name1": "Geyer",
+      "name2": "Frederic",
+      "name3": "adipisicing in",
+      "name4": "reprehenderit",
       "partneradresse": {
-        "postleitzahl": "26959",
-        "ort": "Laucknerdorf",
-        "strasse": "Lohrstr.",
-        "hausnummer": "27c",
-        "postfach": "in aute amet proident enim",
-        "adresszusatz": "sit",
-        "coErgaenzung": "dolor",
-        "landescode": "AM",
-        "ortsteil": "Detmold",
+        "postleitzahl": "75449",
+        "ort": "Pottelscheid",
+        "strasse": "Willy-Brandt-Ring",
+        "hausnummer": "375",
+        "postfach": "consequat anim exercitation commodo Duis",
+        "adresszusatz": "in veniam consectetur et adipisicing",
+        "coErgaenzung": "fugiat non veniam",
+        "landescode": "BN",
+        "ortsteil": "West Andrea",
         "zusatzInformation": {
-          "zusatz1": "ullamco ipsum enim",
-          "zusatz2": "voluptate in elit tempor nulla",
-          "zusatz3": "laboris ullamco consequat",
-          "zusatz4": "Excepteur",
-          "zusatz5": "dolor dolore aute"
+          "zusatz1": "amet officia occaecat cupidatat",
+          "zusatz2": "ex nulla",
+          "zusatz3": "consequat velit",
+          "zusatz4": "sit labore enim incididunt anim",
+          "zusatz5": "in irure pariatur nisi anim"
         }
       },
       "gewerbekennzeichnung": true,
-      "externeKundenummerLieferant": "quis Ut",
+      "externeKundenummerLieferant": "et ullamco ex aliquip id",
       "marktrolle": "BKV",
-      "rollencodenummer": "100246332",
-      "rollencodetyp": "DVGW",
-      "umsatzsteuerId": "DE000110110",
-      "steuernummer": "473344047",
+      "rollencodenummer": "710169404",
+      "rollencodetyp": "GLN",
+      "umsatzsteuerId": "DE111001011",
+      "steuernummer": "909100905",
       "ansprechpartner": {
         "boTyp": "ANSPRECHPARTNER",
         "versionStruktur": "1",
-        "nachname": "Conrad",
-        "eMailAdresse": "Maxine.Sagonas81@yahoo.com",
+        "nachname": "Prey",
+        "eMailAdresse": "Joelina_Slotta@gmail.com",
         "rufnummern": [
           {
             "nummerntyp": "RUF_DURCHWAHL",
-            "rufnummer": "(06365) 0346295"
+            "rufnummer": "+49-194-5948016"
           }
         ]
       },
-      "makoadresse": "proident irure veniam do Duis",
-      "downloadlinkZertifikat": "https://arkadisch-zimmer.net",
-      "amtsgericht": "Süd Celinaburg",
-      "hrnummer": "697524",
-      "website": "https://lebensnah-gerste.de/",
-      "faxnummer": "(0224) 584640395",
-      "kommunikationsrolle": "RAHMENVERTRAEGE",
+      "makoadresse": "Lorem cupidatat",
+      "downloadlinkZertifikat": "https://fesselnd-dampfmaschine.net/",
+      "amtsgericht": "Alt Bryan",
+      "hrnummer": "352603",
+      "website": "https://glatt-dampfmaschine.name/",
+      "faxnummer": "+49-0852-17288702",
+      "kommunikationsrolle": "DATENAUSTAUSCH",
       "weiterverpflichtet": true,
       "kommunikationsparameter": {
         "zieladresse": {
-          "zieladresse1": "sunt",
-          "zieladresse2": "qui sunt reprehenderit consequat ad",
-          "zieladresse3": "incididunt",
-          "zieladresse4": "officia nostrud",
-          "zieladresse5": "dolor esse adipisicing aliqua"
+          "zieladresse1": "mollit",
+          "zieladresse2": "fugiat id",
+          "zieladresse3": "ea consequat sunt ut",
+          "zieladresse4": "ea adipisicing in aliquip",
+          "zieladresse5": "pariatur laboris et nulla ullamco"
         },
         "zertifikatsAussteller": {
-          "zertifikatsAussteller1": "proident",
-          "zertifikatsAussteller2": "magna Excepteur",
-          "zertifikatsAussteller3": "aliquip eu est",
-          "zertifikatsAussteller4": "enim",
-          "zertifikatsAussteller5": "consectetur Excepteur eu ad laboris"
+          "zertifikatsAussteller1": "occaecat velit ullamco anim laborum",
+          "zertifikatsAussteller2": "cupidatat",
+          "zertifikatsAussteller3": "fugiat in pariatur Lorem",
+          "zertifikatsAussteller4": "amet magna",
+          "zertifikatsAussteller5": "veniam in incididunt minim"
         },
         "zertifikatsNutzer": {
-          "zertifikatsNutzer1": "ea consectetur anim in laborum",
-          "zertifikatsNutzer2": "labore",
-          "zertifikatsNutzer3": "proident ex id esse sint",
-          "zertifikatsNutzer4": "consectetur",
-          "zertifikatsNutzer5": "in"
+          "zertifikatsNutzer1": "reprehenderit consectetur",
+          "zertifikatsNutzer2": "incididunt ea",
+          "zertifikatsNutzer3": "in consequat sint in",
+          "zertifikatsNutzer4": "ullamco Excepteur cillum dolore",
+          "zertifikatsNutzer5": "nulla aliquip"
         }
       },
       "messstellenbetreiberEigenschaft": "GRUNDZUSTAENDIGER_MESSSTELLENBETREIBER",
       "bankverbindung": [
         {
-          "verwendungszweck": "BV_SONSTIGE",
-          "iban": "IS250920189004084949088021",
-          "kontoinhaber": "Janne Schwarz",
-          "bic": "YQBWDEHRXXX",
-          "kreditinstitut": "Wichmann, Patzwahl und Bloch"
+          "verwendungszweck": "BV_ZAHLUNG_ENT_SPERREN_ABRECHNUNG",
+          "iban": "BH72NYFC8335286798Z368",
+          "kontoinhaber": "Tarja Buder",
+          "bic": "KTUDMYHZNZD",
+          "kreditinstitut": "Karus GmbH"
         }
       ],
       "erreichbarkeit": [
         {
-          "verfuegbarkeit": "DONNERSTAG",
-          "zeit": "Excepteur minim sed ut"
+          "verfuegbarkeit": "DIENSTAG",
+          "zeit": "dolore"
         }
       ],
-      "ipAdresse": "a23e:2b65:a81d:ea7d:b15a:bf7e:1228:ae7d",
+      "ipAdresse": "7489:1727:bb2d:6d8d:f3ca:97bb:c69d:3afa",
       "ipRange": {
-        "untereGrenze": "192.46.71.209",
-        "obereGrenze": "154.0.113.78"
+        "untereGrenze": "adb9:9454:242c:2108:053e:2e94:de73:ddc5",
+        "obereGrenze": "66.124.25.151"
       },
-      "zuordnungVon": "1896-10-13T22:29:15.0Z",
-      "zuordnungBis": "1934-09-13T01:46:40.0Z",
-      "bilanzkreis": "in",
-      "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_KWKG",
+      "zuordnungVon": "1911-08-21T13:47:50.0Z",
+      "zuordnungBis": "1924-11-02T12:30:15.0Z",
+      "bilanzkreis": "ullamco",
+      "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_EEG",
       "bilanzkreise": [
         {
           "boTyp": "BILANZKREIS",
           "versionStruktur": "1",
-          "bezeichnung": "amet",
-          "prioritaet": 6,
-          "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_KWKG"
+          "bezeichnung": "fugiat dolor",
+          "prioritaet": 3,
+          "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_EEG"
         }
       ]
     }
   ],
-  "datenqualitaet": "IM_SYSTEM_KEINE_DATEN_VORHANDEN",
+  "datenqualitaet": "GUELTIGE_DATEN",
   "gueltigkeitszeitraum": {
-    "zeiteinheit": "QUARTAL",
-    "dauer": 7,
-    "startdatum": "1911-07-01T16:06:55.0Z",
-    "enddatum": "1947-03-05T19:21:14.0Z",
-    "einheit": "STUNDE",
-    "ableseZeitraum": "570333",
-    "abrechnungsZeitraum": "205941",
-    "zeitraumText": "adipisicing Duis ut nisi minim",
-    "zeitraumId": 5
+    "zeiteinheit": "WOCHE",
+    "dauer": 0,
+    "startdatum": "1912-04-04T07:33:58.0Z",
+    "enddatum": "1922-09-24T09:26:21.0Z",
+    "einheit": "MONAT",
+    "ableseZeitraum": "125668",
+    "abrechnungsZeitraum": "811916",
+    "zeitraumText": "aliqua proident adipisicing",
+    "zeitraumId": 1
   }
 }

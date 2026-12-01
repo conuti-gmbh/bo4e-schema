@@ -16,6 +16,9 @@ components:
         serialnummer:
           $ref: >-
             ../fields/com/Geraeteeigenschaften/serialnummer.yaml#/components/schemas/serialnummer
+        serialnummern:
+          $ref: >-
+            ../fields/com/Geraeteeigenschaften/serialnummern.yaml#/components/schemas/serialnummern
         herstellungsdatum:
           $ref: >-
             ../fields/com/Geraeteeigenschaften/herstellungsdatum.yaml#/components/schemas/herstellungsdatum

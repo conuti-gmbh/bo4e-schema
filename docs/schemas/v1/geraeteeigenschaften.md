@@ -10,6 +10,7 @@
 | [geraetemerkmal](#geraetemerkmal)                     | `string` | Optional | cannot be null | [Geraeteeigenschaften](geraetemerkmal.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Geraetemerkmal.schema.json#/properties/geraetemerkmal")                                                          |
 | [volumenerfassung](#volumenerfassung)                 | `string` | Optional | cannot be null | [Geraeteeigenschaften](volumenerfassung.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Volumenerfassung.schema.json#/properties/volumenerfassung")                                                    |
 | [serialnummer](#serialnummer)                         | `string` | Optional | cannot be null | [Geraeteeigenschaften](geraeteeigenschaften-properties-serialnummer.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Geraeteeigenschaften.schema.json#/properties/serialnummer")                         |
+| [serialnummern](#serialnummern)                       | `array`  | Optional | cannot be null | [Geraeteeigenschaften](geraeteeigenschaften-properties-serialnummern.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Geraeteeigenschaften.schema.json#/properties/serialnummern")                       |
 | [herstellungsdatum](#herstellungsdatum)               | `string` | Optional | cannot be null | [Geraeteeigenschaften](geraeteeigenschaften-properties-herstellungsdatum.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Geraeteeigenschaften.schema.json#/properties/herstellungsdatum")               |
 | [baujahr](#baujahr)                                   | `string` | Optional | cannot be null | [Geraeteeigenschaften](geraeteeigenschaften-properties-baujahr.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Geraeteeigenschaften.schema.json#/properties/baujahr")                                   |
 | [eichungBis](#eichungbis)                             | `string` | Optional | cannot be null | [Geraeteeigenschaften](geraeteeigenschaften-properties-eichungbis.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Geraeteeigenschaften.schema.json#/properties/eichungBis")                             |
@@ -241,6 +242,24 @@ serialnummer
 ### serialnummer Type
 
 `string`
+
+## serialnummern
+
+serialnummern
+
+`serialnummern`
+
+*   is optional
+
+*   Type: `string[]`
+
+*   cannot be null
+
+*   defined in: [Geraeteeigenschaften](geraeteeigenschaften-properties-serialnummern.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Geraeteeigenschaften.schema.json#/properties/serialnummern")
+
+### serialnummern Type
+
+`string[]`
 
 ## herstellungsdatum
 

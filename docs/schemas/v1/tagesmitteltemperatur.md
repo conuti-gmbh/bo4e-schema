@@ -11,7 +11,7 @@
 | [anteilB](#anteilb)                                                 | `number` | Optional | cannot be null | [Tagesmitteltemperatur](tagesmitteltemperatur-properties-anteilb.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Tagesmitteltemperatur.schema.json#/properties/anteilB")                             |
 | [anteilC](#anteilc)                                                 | `number` | Optional | cannot be null | [Tagesmitteltemperatur](tagesmitteltemperatur-properties-anteilc.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Tagesmitteltemperatur.schema.json#/properties/anteilC")                             |
 | [anteilD](#anteild)                                                 | `number` | Optional | cannot be null | [Tagesmitteltemperatur](tagesmitteltemperatur-properties-anteild.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Tagesmitteltemperatur.schema.json#/properties/anteilD")                             |
-| [begrenzungstemperatur](#begrenzungstemperatur)                     | `string` | Optional | cannot be null | [Tagesmitteltemperatur](tagesmitteltemperatur-properties-begrenzungstemperatur.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Tagesmitteltemperatur.schema.json#/properties/begrenzungstemperatur") |
+| [begrenzungstemperatur](#begrenzungstemperatur)                     | `number` | Optional | cannot be null | [Tagesmitteltemperatur](tagesmitteltemperatur-properties-begrenzungstemperatur.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Tagesmitteltemperatur.schema.json#/properties/begrenzungstemperatur") |
 
 ## berechnungTagesmitteltemperatur
 
@@ -37,7 +37,7 @@ Berechnungsmethode
 
 | Value                                                                        | Explanation |
 | :--------------------------------------------------------------------------- | :---------- |
-| `"24H_MITTELWERT"`                                                           |             |
+| `"MITTELWERT_24H"`                                                           |             |
 | `"VOM_ANBIETER_ZUR_VERFUEGUNG_GESTELLTE_AEQUIVALENTE_TAGESMITTELTEMPERATUR"` |             |
 | `"AEQUIVALENTE_TAGESMITTELTEMPERATUR"`                                       |             |
 
@@ -137,7 +137,7 @@ Begrenzungstemperatur
 
 *   is optional
 
-*   Type: `string`
+*   Type: `number`
 
 *   cannot be null
 
@@ -145,4 +145,8 @@ Begrenzungstemperatur
 
 ### begrenzungstemperatur Type
 
-`string`
+`number`
+
+### begrenzungstemperatur Constraints
+
+**unknown format**: the value of this string must follow the format: `float`

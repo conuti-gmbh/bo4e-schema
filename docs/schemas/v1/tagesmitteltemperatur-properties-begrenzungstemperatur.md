@@ -1,3 +1,7 @@
 ## begrenzungstemperatur Type
 
-`string`
+`number`
+
+## begrenzungstemperatur Constraints
+
+**unknown format**: the value of this string must follow the format: `float`

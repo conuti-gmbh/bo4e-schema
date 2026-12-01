@@ -8,6 +8,6 @@
 
 | Value                                                                        | Explanation |
 | :--------------------------------------------------------------------------- | :---------- |
-| `"24H_MITTELWERT"`                                                           |             |
+| `"MITTELWERT_24H"`                                                           |             |
 | `"VOM_ANBIETER_ZUR_VERFUEGUNG_GESTELLTE_AEQUIVALENTE_TAGESMITTELTEMPERATUR"` |             |
 | `"AEQUIVALENTE_TAGESMITTELTEMPERATUR"`                                       |             |

@@ -1,179 +1,182 @@
 {
   "boTyp": "ZAEHLER",
   "versionStruktur": "1",
-  "zaehlernummer": "ZAEHLER_111000",
-  "sparte": "GAS",
+  "zaehlernummer": "ZAEHLER_011011",
+  "sparte": "NAHWAERME",
   "zaehlerauspraegung": "EINRICHTUNGSZAEHLER",
-  "zaehlertyp": "WASSERZAEHLER",
-  "tarifart": "MEHRTARIF",
-  "zaehlerkonstante": 27.5,
-  "eichungBis": "1103",
+  "zaehlertyp": "DREHKOLBENZAEHLER",
+  "tarifart": "SMART_METER",
+  "zaehlerkonstante": 27,
+  "eichungBis": "6691",
   "zaehlerhersteller": {
     "boTyp": "GESCHAEFTSPARTNER",
     "versionStruktur": "1",
-    "anrede": "Prof. Dr.",
-    "name1": "Brüggmann",
-    "name2": "Frederike",
-    "name3": "laboris labore magna non quis",
-    "name4": "nostrud sint",
-    "umsatzsteuerId": "DE010100000",
-    "glaeubigerId": "284351",
-    "emailAdresse": "Enes7@hotmail.com",
-    "website": "https://ekstatisch-architektur.de/",
+    "anrede": "Herr",
+    "name1": "Nicolay",
+    "name2": "Lea",
+    "name3": "culpa officia",
+    "name4": "quis in id est",
+    "umsatzsteuerId": "DE010110001",
+    "glaeubigerId": "018422",
+    "emailAdresse": "Liliana56@gmail.com",
+    "website": "https://unbandig-urknall.info",
     "gewerbekennzeichnung": true,
-    "hrnummer": "057408",
-    "amtsgericht": "Alt Dustin",
+    "hrnummer": "929007",
+    "amtsgericht": "Richardstadt",
     "partneradresse": {
-      "postleitzahl": "38194",
-      "ort": "West Timmscheid",
-      "strasse": "Am Birkenberg",
-      "hausnummer": "95",
-      "postfach": "ea in tempor exercitation et",
-      "adresszusatz": "dolor et aute",
-      "coErgaenzung": "Ut adipisicing aliquip mollit",
-      "landescode": "SN",
-      "ortsteil": "Dresden",
+      "postleitzahl": "50959",
+      "ort": "Neu Eleonora",
+      "strasse": "Sperberweg",
+      "hausnummer": "54b",
+      "postfach": "elit velit",
+      "adresszusatz": "in",
+      "coErgaenzung": "consequat aute aliquip",
+      "landescode": "VG",
+      "ortsteil": "Eberhardtstadt",
       "zusatzInformation": {
-        "zusatz1": "laborum",
-        "zusatz2": "in Ut",
-        "zusatz3": "labore occaecat",
-        "zusatz4": "mollit",
-        "zusatz5": "laboris"
+        "zusatz1": "eiusmod esse non elit in",
+        "zusatz2": "pariatur",
+        "zusatz3": "sint",
+        "zusatz4": "labore occaecat",
+        "zusatz5": "tempor amet eu laboris sed"
       }
     },
-    "externeKundenummerLieferant": "217461",
+    "externeKundenummerLieferant": "983504",
     "externeReferenzen": [
       {
         "exRefName": "Kundennummer beim Lieferanten",
-        "exRefWert": "2697313542"
+        "exRefWert": "7307383815"
       }
     ],
     "geschaeftspartnerrolle": [
-      "INTERESSENT"
+      "MARKTPARTNER"
     ],
     "kontaktweg": [
-      "ANSCHREIBEN"
+      "FAX"
     ],
     "ansprechpartner": {
       "boTyp": "ANSPRECHPARTNER",
       "versionStruktur": "1",
-      "nachname": "Rink",
-      "eMailAdresse": "Katrin.Krueger@yahoo.com",
+      "nachname": "Knetsch",
+      "eMailAdresse": "Sami.Hentel45@yahoo.com",
       "rufnummern": [
         {
-          "nummerntyp": "RUF_ZENTRALE",
-          "rufnummer": "+49-321-8363728"
+          "nummerntyp": "SAMMELFAX",
+          "rufnummer": "(01041) 9327992"
         }
       ]
     }
   },
-  "gateway": "GATEWAY_100001",
-  "fernschaltung": "VORHANDEN",
-  "messwerterfassung": "MANUELL_AUSGELESENE",
-  "zaehlertypspezifikation": "EDL40",
-  "befestigungsart": "HUTSCHIENE",
-  "zaehlergroesse": "DICHTEMENGENUMWERTER",
-  "mengenumwertertyp": "TEMPERATURMENGENUMWERTER",
+  "gateway": "GATEWAY_100011",
+  "fernschaltung": "NICHT_VORHANDEN",
+  "messwerterfassung": "FERNAUSLESBAR",
+  "zaehlertypspezifikation": "SONSTIGER_EHZ",
+  "befestigungsart": "DREIPUNKT",
+  "zaehlergroesse": "GAS_G12500",
+  "mengenumwertertyp": "ZUSTANDSMENGENUMWERTER",
   "volumenerfassung": "SCHLEICHMENGENUNTERDRUECKUNG",
-  "serialnummer": "1858135313",
+  "serialnummer": "9098285533",
   "serialnummern": [
-    "7856266767"
+    "1826369715"
   ],
-  "geraetemerkmal": "PLC_COM",
-  "herstellungsdatum": "2146",
-  "baujahr": "7426",
-  "messlokationsId": "294707426912136778966781937371488",
-  "marktlokationsId": "19513436827",
+  "geraetemerkmal": "TEMPERATUR_MU",
+  "herstellungsdatum": "0845",
+  "baujahr": "8864",
+  "messlokationsId": "270590545351379829702438450389295",
+  "marktlokationsId": "82254196835",
   "geraete": [
     {
-      "geraetetyp": "WECHSELSTROMZAEHLER",
-      "bezeichnung": "esse consequat pariatur proident Lorem",
-      "geraetenummer": "95710",
-      "geraetereferenz": "REF_011100",
+      "geraetetyp": "KOMMUNIKATIONSEINRICHTUNG",
+      "bezeichnung": "officia",
+      "geraetenummer": "44005",
+      "geraetereferenz": "REF_100011",
       "geraeteeigenschaften": {
-        "geraetetyp": "ETHERNET_KOM",
-        "geraetemerkmal": "WASSER_VWZ05",
-        "volumenerfassung": "KENNLINIENKORREKTUR",
-        "serialnummer": "5112253650",
-        "herstellungsdatum": "5215",
-        "baujahr": "0966",
-        "eichungBis": "6105",
-        "faktor": 7.5,
-        "firmwareVersion": "FW_1011",
-        "herstellerTypbezeichnung": "TYP_111101",
-        "simKartenNummer": "37659311953850991734",
-        "modemKennungIMSI": "886661028740943",
-        "tkProvider": "TK_1010",
-        "ipVersion": "1"
+        "geraetetyp": "PAUSCHALANLAGE",
+        "geraetemerkmal": "GAS_G6500",
+        "volumenerfassung": "SCHLEICHMENGENUNTERDRUECKUNG",
+        "serialnummer": "6494537065",
+        "serialnummern": [
+          "6169842485"
+        ],
+        "herstellungsdatum": "6262",
+        "baujahr": "4198",
+        "eichungBis": "0629",
+        "faktor": 2.75,
+        "firmwareVersion": "FW_0100",
+        "herstellerTypbezeichnung": "TYP_101001",
+        "simKartenNummer": "84999628885607841352",
+        "modemKennungIMSI": "902785170083757",
+        "tkProvider": "TK_0110",
+        "ipVersion": "9"
       },
-      "volumenerfassung": "KENNLINIENKORREKTUR",
+      "volumenerfassung": "SCHLEICHMENGENUNTERDRUECKUNG",
       "weitereGeraetenummern": [
-        "86515"
+        "89962"
       ]
     }
   ],
   "zaehlwerke": [
     {
-      "zaehlwerkId": "187410545",
-      "bezeichnung": "ullamco quis enim est qui",
+      "zaehlwerkId": "163111111",
+      "bezeichnung": "tempor proident aute",
       "richtung": "AUSSP",
-      "obisKennzahl": "labore aliquip consequat",
-      "wandlerfaktor": 3,
-      "einheit": "KVAR",
-      "schwachlastfaehig": "NICHT_SCHWACHLASTFAEHIG",
+      "obisKennzahl": "dolor dolor",
+      "wandlerfaktor": 4,
+      "einheit": "KUBIKMETER",
+      "schwachlastfaehig": "SCHWACHLASTFAEHIG",
       "verbrauchsart": [
-        "EMOB"
+        "WK"
       ],
-      "unterbrechbarkeit": "NUV",
-      "waermenutzung": "WAERMEPUMPE_WAERME_KAELTE",
+      "unterbrechbarkeit": "UV",
+      "waermenutzung": "WAERMEPUMPE_WAERME",
       "konzessionsabgabe": {
-        "satz": "TSS",
-        "kosten": -53214657.63808218,
-        "kategorie": "cupidatat"
+        "satz": "TS",
+        "kosten": -93698049.61101308,
+        "kategorie": "nulla cillum consectetur Excepteur"
       },
       "steuerbefreit": true,
-      "vorkommastelle": 1,
-      "nachkommastelle": 9,
+      "vorkommastelle": 3,
+      "nachkommastelle": 1,
       "abrechnungsrelevant": true,
-      "anzahlAblesungen": 9,
+      "anzahlAblesungen": 8,
       "zaehlzeiten": {
-        "register": "occaecat ut elit dolore reprehenderit",
-        "zaehlzeitDefinition": "ex deserunt sint",
-        "schwachlastfaehig": "NICHT_SCHWACHLASTFAEHIG"
+        "register": "do consectetur",
+        "zaehlzeitDefinition": "dolor laboris deserunt",
+        "schwachlastfaehig": "SCHWACHLASTFAEHIG"
       },
-      "konfiguration": "irure",
-      "messprodukt": "consectetur",
-      "wertegranularitaet": "JAEHRLICH",
-      "notwendigkeitZweiteMessung": "VORHANDEN",
-      "werteuebermittlungVerwendungszweck": "NICHT_VORHANDEN",
-      "artEMobilitaet": "WB",
-      "konfigurationsprodukt": "veniam consectetur qui minim",
+      "konfiguration": "eiusmod aute non ex",
+      "messprodukt": "Excepteur labore ex nostrud consequat",
+      "wertegranularitaet": "MONATLICH",
+      "notwendigkeitZweiteMessung": "NICHT_VORHANDEN",
+      "werteuebermittlungVerwendungszweck": "VORHANDEN",
+      "artEMobilitaet": "LS",
+      "konfigurationsprodukt": "sit ut",
       "keinKonfigurationsprodukt": false,
-      "leistungskurvendefinition": "fugiat magna",
+      "leistungskurvendefinition": "proident sit",
       "verwendungszwecke": [
         {
-          "marktrolle": "ESA",
+          "marktrolle": "KUNDE-SELBST-NN",
           "zweck": [
-            "BILANZKREISABRECHNUNG"
+            "NETZNUTZUNGSABRECHNUNG"
           ]
         }
       ],
-      "verwendungszweckNB": "qui quis magna reprehenderit minim",
-      "verwendungszweckLF": "exercitation",
-      "verwendungszweckUENB": "consectetur cillum tempor",
+      "verwendungszweckNB": "Ut aute",
+      "verwendungszweckLF": "qui",
+      "verwendungszweckUENB": "est eu magna",
       "keinProdukt": false
     }
   ],
-  "datenqualitaet": "GUELTIGE_DATEN",
+  "datenqualitaet": "KEINE_DATEN",
   "gueltigkeitszeitraum": {
-    "zeiteinheit": "QUARTAL",
-    "dauer": 4,
-    "startdatum": "1958-02-26T06:22:44.0Z",
-    "enddatum": "1966-06-07T16:11:46.0Z",
-    "einheit": "JAHR",
-    "ableseZeitraum": "096875",
-    "abrechnungsZeitraum": "906179",
-    "zeitraumText": "consectetur voluptate Duis ullamco laborum",
-    "zeitraumId": 8
+    "zeiteinheit": "VIERTEL_STUNDE",
+    "dauer": 7,
+    "startdatum": "1899-10-21T18:42:09.0Z",
+    "enddatum": "1894-10-17T07:03:24.0Z",
+    "einheit": "TAG",
+    "ableseZeitraum": "196780",
+    "abrechnungsZeitraum": "781888",
+    "zeitraumText": "ipsum commodo",
+    "zeitraumId": 2
   }
 }
