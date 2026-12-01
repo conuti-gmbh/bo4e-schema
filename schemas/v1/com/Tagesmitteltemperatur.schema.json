@@ -28,7 +28,8 @@
       "description": "Anteil D"
     },
     "begrenzungstemperatur": {
-      "type": "string",
+      "type": "number",
+      "format": "float",
       "description": "Begrenzungstemperatur"
     }
   }
