@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Optimierungsanteil.schema.json",
+  "title": "Optimierungsanteil",
+  "type": "object",
+  "properties": {
+    "artOptimierungsanteil": {
+      "$ref": "../enum/ArtOptimierungsanteil.schema.json",
+      "description": "Art des Optimierungsanteils"
+    },
+    "prozentsatz": {
+      "type": "number",
+      "description": "Prozentsatz des Optimierungsanteils"
+    }
+  }
+}
