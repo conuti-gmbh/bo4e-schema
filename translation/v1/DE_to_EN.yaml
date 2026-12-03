@@ -151,6 +151,7 @@ stammdaten_properties:
   AVIS: ADVICE_NOTE
   BERECHNUNGSFORMEL: CALCULATION_FORMULA
   BILANZIERUNG: BALANCING
+  BILANZIERUNGSMENGE: BALANCING_QUANTITY
   ENERGIELIEFERVERTRAG: ENERGY_SUPPLY_CONTRACT
   ENERGIEMENGE: ENERGY_QUANTITY
   HANDELSUNSTIMMIGKEIT: TRADE_DISCREPANCY
@@ -162,6 +163,7 @@ stammdaten_properties:
   MESSSTELLENBETRIEBSVERTRAG: METERING_POINT_OPERATION_CONTRACT
   NETZLOKATION: GRID_LOCATION
   NETZNUTZUNGSVERTRAG: GRID_ACCESS_CONTRACT
+  NOMINIERUNG: NOMINATION
   PREISBLATT: PRICE_SHEET
   RECHNUNG: INVOICE
   REKLAMATION: COMPLAINT
@@ -373,9 +375,11 @@ object_property_names:
   arithmetik: arithmetic  # com/Messlokationszuordnung
   art: kind  # bo/TechnischeRessource, com/StatusZusatzInformation
   artEMobilitaet: typeElectricMobility  # bo/TechnischeRessource, com/Zaehlwerk
+  artIdentifikation: identificationType  # com/Identifikation
   artikelId: articleId  # com/Angebotsposition, com/Messstellenbetriebsabrechnungsdaten, com/Netznutzungsabrechnungsdaten, com/Preisposition
   artikelIdTyp: articleIdType  # com/Messstellenbetriebsabrechnungsdaten, com/Netznutzungsabrechnungsdaten
   artikelnummer: articleNumber  # com/Angebotsposition, com/AuftragPosition, com/Rechnungsposition
+  artOptimierungsanteil: optimizationShareType  # com/Optimierungsanteil
   atommuell: nuclearWaste  # com/Energiemix
   aufAbschlagstyp: surchargeDiscountType  # com/PositionsAufAbschlag
   aufAbschlagswaehrung: surchargeDiscountCurrency  # com/PositionsAufAbschlag
@@ -403,6 +407,7 @@ object_property_names:
   baujahr: yearOfConstruction  # bo/Zaehler, com/Geraeteeigenschaften
   bdewArtikelnummer: bdewArticleNumber  # com/Preisposition
   bearbeitungsdatum: processingDate  # bo/Rechnung, com/StatusmitteilungPosition
+  bearbeitungszeitpunkt: processingTimestamp  # cdoc/Transaktionsdaten
   beauftragungMsb: msbCommissioning  # com/Vertragskonditionen
   befestigungsart: mountingType  # bo/Zaehler
   beginnPeriodeBilanzierung: balancingPeriodStart  # bo/Rechnung
@@ -466,6 +471,8 @@ object_property_names:
   bindefristAngebot: offerBindingPeriod  # bo/Angebot
   boTyp: boType  # bo/AdHocSteuerkanal, bo/Anfrage, bo/Angebot, bo/Ansprechpartner, bo/Auftrag, bo/Avis, bo/Berechnungsformel, bo/Bilanzierung, bo/Bilanzkreis, bo/Energiemenge, bo/Geschaeftspartner, bo/Handelsunstimmigkeit, bo/Kommunikationsdaten, bo/Leistungskurvendefinition, bo/Lokationsbuendel, bo/Marktlokation, bo/Marktteilnehmer, bo/Messlokation, bo/Netzlokation, bo/Preisblatt, bo/Rechnung, bo/Reklamation, bo/Schaltzeitdefinition, bo/Sperrauftrag, bo/Statusbericht, bo/Statusmitteilung, bo/SteuerbareRessource, bo/Tarifinfo, bo/TechnischeRessource, bo/Tranche, bo/Vertrag, bo/Verwendungszeitraum, bo/WerteNachTyp2, bo/Zaehler, bo/Zaehlzeitdefinition
   breitengrad: latitude  # com/Geokoordinaten
+  charakterisierungLieferposition: deliveryPositionCharacterization  # com/NominierungPositionsdaten
+  clearingnummer: clearingNumber  # cdoc/Transaktionsdaten
   co2_emission: co2Emission  # com/Energiemix
   coErgaenzung: coSupplement  # com/Adresse
   code: code  # bo/Leistungskurvendefinition, bo/Schaltzeitdefinition, bo/Zaehlzeitdefinition, com/AntwortStatusZeitraum, com/FehlerDetail, com/Leistungskurve, com/Schaltzeit, com/Zaehlzeit
@@ -620,6 +627,8 @@ object_property_names:
   istVomGerichtsvollzieherAngeordnet: isOrderedByBailiff  # bo/Sperrauftrag
   ist_in_oeko_top_ten: isInEcoTopTen  # com/Energiemix
   jahresverbrauchsprognose: annualConsumptionForecast  # bo/Bilanzierung, com/Zeitreihenprodukt
+  kapazitaetsart: capacityType  # com/NominierungMengendaten
+  kapazitaetsprodukt: capacityProduct  # com/NominierungPositionsdaten
   katalognummer: catalogNumber  # com/Katalogverweis
   katasterinformation: cadastralInformation  # bo/Marktlokation, bo/Tranche
   kategorie: category  # com/Konzessionsabgabe
@@ -667,6 +676,7 @@ object_property_names:
   link5: link5  # com/Abtretungserklaerung
   liste: list  # com/AntwortStatusZeitraum
   listennummer: listNumber  # cdoc/Transaktionsdaten
+  lokationsdaten: locationData  # com/BilanzierungsmengePositionsdaten, com/NominierungPositionsdaten
   lokationsId: locationId  # bo/Anfrage, bo/Berechnungsformel, bo/Energiemenge, bo/Reklamation, bo/Vertrag, com/AuftragPosition, com/StatusmitteilungPosition
   lokationsTyp: locationType  # bo/Anfrage, bo/Berechnungsformel, bo/Energiemenge, bo/Reklamation, bo/Vertrag, cdoc/Transaktionsdaten
   lokationsadresse: locationAddress  # bo/Marktlokation, bo/Tranche
@@ -682,6 +692,8 @@ object_property_names:
   marktteilnehmer: marketParticipant  # bo/Kommunikationsdaten
   maximaleMenge: maximumAmount  # com/Preis
   menge: amount  # com/Preis
+  mengendaten: quantityData  # com/BilanzierungsmengeLokationsdaten, com/NominierungLokationsdaten
+  mengenSpezifikation: quantitySpecification  # com/BilanzierungsmengeMengendaten
   mengenumwertertyp: quantityConverterType  # bo/Zaehler
   messadresse: meteringAddress  # bo/Messlokation
   messdienstleistung: meteringService  # bo/Messlokation
@@ -741,6 +753,7 @@ object_property_names:
   oekolabel: ecoLabel  # com/Energiemix
   oekozertifikate: ecoCertificates  # com/Energiemix
   operation: operation  # com/Rechenschritt
+  optimierungsanteil: optimizationShare  # com/BilanzierungsmengePositionsdaten
   originalRechnungsnummer: originalInvoiceNumber  # bo/Rechnung
   ort: city  # com/Adresse
   ortsteil: district  # com/Adresse
@@ -782,6 +795,7 @@ object_property_names:
   profiltyp: loadProfileType  # com/Lastprofil
   prognosegrundlage: forecastBasis  # bo/Bilanzierung
   prozent: percent  # com/Abschlag, com/Zuschlag
+  prozentsatz: percentage  # com/Optimierungsanteil
   pruefgegenstand: auditObject  # bo/Statusbericht
   rechenschritt: calculationStep  # bo/Berechnungsformel
   rechenschrittBestandteilId: calculationStepComponentId  # com/Rechenschritt
@@ -809,6 +823,7 @@ object_property_names:
   referenzMesslokation: referenceMeteringLocation  # bo/TechnischeRessource
   referenzNachrichtendatum: referenceMessageDate  # bo/Rechnung
   referenzNetzlokation: referenceGridLocation  # bo/TechnischeRessource
+  referenzNominierung: nominationReference  # cdoc/Transaktionsdaten
   referenzRechenschrittId: referenceCalculationStepId  # com/Rechenschritt
   referenzStammdatenmeldungMsb: referenceMasterDataNotificationMsb  # bo/Energiemenge
   referenzSteuerbareRessource: referenceControllableResource  # bo/TechnischeRessource
@@ -874,6 +889,7 @@ object_property_names:
   steuerwertVorausbezahlt: taxValuePrepaid  # com/Steuerbetrag
   strasse: street  # com/Adresse
   summeGesamt: totalSum  # bo/Auftrag
+  tagesband: dailyBand  # com/BilanzierungsmengeMengendaten
   tagesmitteltemperatur: dailyAverageTemperature  # com/Lastprofil
   tagesparameter: dailyParameters  # com/Lastprofil
   tatsaechlichBilanzierteEnergiemenge: actuallyBalancedEnergyQuantity  # com/Datenstand
@@ -1198,9 +1214,23 @@ enumeration_case_values:
   LP: LP
   LS: LS  # also in: Landescode
   WB: WB
+  # enum: ArtIdentifikation
+  BILANZKREIS_EXTERN: BALANCING_GROUP_EXTERNAL
+  BILANZKREIS_INTERN: BALANCING_GROUP_INTERNAL
+  HERKUNFTSBILANZKREIS: ORIGIN_BALANCING_GROUP
+  NETZBETREIBER: GRID_OPERATOR
+  NETZKONTO: GRID_ACCOUNT
+  NETZKONTO_NACHGELAGERT: GRID_ACCOUNT_DOWNSTREAM
+  NETZKONTO_VORGELAGERT: GRID_ACCOUNT_UPSTREAM
+  VIRTUELLER_HANDELSPUNKT: VIRTUAL_TRADING_POINT
+  ZIELBILANZKREIS: TARGET_BALANCING_GROUP
   # enum: ArtikelIdTyp
   ARTIKELID: ARTICLE_ID
   GRUPPENARTIKELID: GROUP_ARTICLE_ID
+  # enum: ArtOptimierungsanteil
+  OPTIMIERUNGSANTEIL_SONSTIGES: OPTIMIZATION_SHARE_OTHER
+  OPTIMIERUNGSANTEIL_TEMPERATUR: OPTIMIZATION_SHARE_TEMPERATURE
+  OPTIMIERUNGSANTEIL_WOCHENTAG: OPTIMIZATION_SHARE_WEEKDAY
   # enum: AufAbschlagstyp
   ABSOLUT: ABSOLUTE
   RELATIV: RELATIVE
@@ -1340,6 +1370,8 @@ enumeration_case_values:
   # ZAEHLER:   # already translated in stammdaten_properties
   # ZAEHLZEITDEFINITION:   # already translated in stammdaten_properties
   ZEITREIHE: TIME_SERIES
+  # BILANZIERUNGSMENGE:   # already translated in stammdaten_properties
+  # NOMINIERUNG:   # already translated in stammdaten_properties
   # enum: BankverbindungVerwendungszweck
   BV_SONSTIGE: BV_OTHER
   BV_ZAHLUNG_ENT_SPERREN_ABRECHNUNG: BV_PAYMENT_UNLOCK_BILLING
@@ -1421,6 +1453,14 @@ enumeration_case_values:
   AUFTEILUNGSFAKTOR: ALLOCATION_FACTOR
   AUFTEILUNG_TECHNISCHE_RESSOURCEN: ALLOCATION_TECHNICAL_RESOURCES
   PROZENTUAL: PERCENTAGE
+  # enum: CharakterisierungLieferposition
+  AKZEPTIERT_BENACHBARTER_NB: ACCEPTED_ADJACENT_GRID_OPERATOR
+  AKZEPTIERT_NB: ACCEPTED_GRID_OPERATOR
+  # BESTAETIGT:   # already translated in enum: Auftragsstatus
+  NOMINIERT_EMPFAENGER: NOMINATED_RECIPIENT
+  NOMINIERT_GESCHAEFTSPARTNER: NOMINATED_BUSINESS_PARTNER
+  VERARBEITET_BENACHBARTER_NB: PROCESSED_ADJACENT_GRID_OPERATOR
+  VERARBEITET_NB: PROCESSED_GRID_OPERATOR
   # enum: DatenstatusZeitreihe
   ABRECHNUNGSDATEN: BILLING_DATA
   ABGERECHNETE_DATEN: BILLED_DATA
@@ -1515,6 +1555,8 @@ enumeration_case_values:
   GABI_RLMNEV: GABI_RLMNEV
   GABI_RLMmT: GABI_RLMmT
   GABI_RLMoT: GABI_RLMoT
+  GABI_SLPANA: GABI_SLPANA
+  GABI_SLPSYN: GABI_SLPSYN
   # enum: FehlerCode
   ABSENDER_NICHT_ZUGEORDNET: SENDER_NOT_ASSIGNED
   ABSENDER_TUPEL_NICHT_ZUGEORDNET: SENDER_TUPLE_NOT_ASSIGNED
@@ -1789,6 +1831,20 @@ enumeration_case_values:
   VERBRAUCH_UEBER_SLP_GRENZE_FUNKTIONSBEZOGEN_WEITERE_BERECHNUNG_ALS_LGK: CONSUMPTION_ABOVE_SLP_LIMIT_FUNCTION_BASED_FURTHER_CALCULATION_AS_LGK
   VORZONEN_GP: PRE_ZONES_BASE_PRICE
   ZONEN: ZONES
+  # enum: Kapazitaetsart
+  FESTE_DAY_AHEAD_KAPAZITAET: FIRM_DAY_AHEAD_CAPACITY
+  FESTE_KAPAZITAET_OHNE_DAY_AHEAD: FIRM_CAPACITY_WITHOUT_DAY_AHEAD
+  OBERE_GRENZE_RENOMINIERUNGSBESCHRAENKUNG: UPPER_LIMIT_RENOMINATION_RESTRICTION
+  UNTERBRECHBARE_KAPAZITAET: INTERRUPTIBLE_CAPACITY
+  UNTERE_GRENZE_RENOMINIERUNGSBESCHRAENKUNG: LOWER_LIMIT_RENOMINATION_RESTRICTION
+  # enum: Kapazitaetsprodukt
+  BEDINGT_FEST_FREI_ZUORDENBARE_KAPAZITAET: CONDITIONALLY_FIRM_FREELY_ALLOCABLE_CAPACITY
+  BESCHRAENKT_ZUORDENBARE_KAPAZITAET: RESTRICTED_ALLOCABLE_CAPACITY
+  DYNAMISCH_ZUORDENBARE_KAPAZITAET: DYNAMICALLY_ALLOCABLE_CAPACITY
+  FREI_ZUORDENBARE_KAPAZITAET: FREELY_ALLOCABLE_CAPACITY
+  SUMME_FESTE_KAPAZITAETSPRODUKTE: SUM_FIRM_CAPACITY_PRODUCTS
+  TEMPERATURABHAENGIGE_KAPAZITAET: TEMPERATURE_DEPENDENT_CAPACITY
+  # UNTERBRECHBARE_KAPAZITAET:   # already translated in enum: Kapazitaetsart
   # enum: Kommunikationsrolle
   ABRECHNUNGSPROZESSE: BILLING_PROCESSES
   BEWEGUNGSDATEN: TRANSACTION_DATA
@@ -2142,10 +2198,59 @@ enumeration_case_values:
   # STEUERBARE_RESSOURCE:   # already translated in stammdaten_properties
   # TECHNISCHE_RESSOURCE:   # already translated in stammdaten_properties
   # TRANCHE:   # already translated in stammdaten_properties
+  NKP: NKP
+  # MARKTGEBIET:   # already translated in enum: Gebiettyp
   # enum: Lokationszuordnung
   BEGINNT: STARTS
   ENDET: ENDS
   UNVERAENDERT: UNCHANGED
+  # enum: MengenSpezifikation
+  BIO_FLEXIBILITAET: BIO_FLEXIBILITY
+  BIO_FLEXIBILITAET_MAX: BIO_FLEXIBILITY_MAX
+  BIO_FLEXIBILITAET_SALDO: BIO_FLEXIBILITY_BALANCE
+  BIO_KONVERTIERUNG_H_L: BIO_CONVERSION_H_TO_L
+  BIO_KONVERTIERUNG_L_H: BIO_CONVERSION_L_TO_H
+  BIO_SALDOVORTRAG: BIO_BALANCE_CARRYFORWARD
+  BIO_SALDO_ENDGUELTIG: BIO_BALANCE_FINAL
+  BK_BRENNWERTDIFFERENZ_RLM: BG_CALORIFIC_VALUE_DIFFERENCE_RLM
+  BK_BRENNWERTDIFFERENZ_RLM_INKL_UBK: BG_CALORIFIC_VALUE_DIFFERENCE_RLM_INCL_UBK
+  BK_BRENNWERTDIFFERENZ_RLM_UEBERTRAGEN: BG_CALORIFIC_VALUE_DIFFERENCE_RLM_CARRIED_OVER
+  BK_FLEX_UEBERSCHREITUNG: BG_FLEX_EXCEEDANCE
+  BK_FLEX_UEBERSCHREITUNG_INKL_UBK: BG_FLEX_EXCEEDANCE_INCL_UBK
+  BK_FLEX_UEBERSCHREITUNG_UEBERTRAGEN: BG_FLEX_EXCEEDANCE_CARRIED_OVER
+  BK_KONVERTIERUNG_H_L: BG_CONVERSION_H_TO_L
+  BK_KONVERTIERUNG_L_H: BG_CONVERSION_L_TO_H
+  BK_SALDO: BG_BALANCE
+  BK_SALDO_ABRECHNUNGSBRENNWERT: BG_BALANCE_BILLING_CALORIFIC_VALUE
+  BK_SALDO_ABRECHNUNGSBRENNWERT_INKL_UBK: BG_BALANCE_BILLING_CALORIFIC_VALUE_INCL_UBK
+  BK_SALDO_ABRECHNUNGSBRENNWERT_UEBERTRAGEN: BG_BALANCE_BILLING_CALORIFIC_VALUE_CARRIED_OVER
+  BK_SALDO_H_GAS_UEBERTRAGEN: BG_BALANCE_H_GAS_CARRIED_OVER
+  BK_SALDO_INKL_UBK: BG_BALANCE_INCL_UBK
+  BK_SALDO_L_GAS_UEBERTRAGEN: BG_BALANCE_L_GAS_CARRIED_OVER
+  BK_SALDO_UEBERTRAGEN: BG_BALANCE_CARRIED_OVER
+  BK_STUNDENSALDO_KUMULIERT: BG_HOURLY_BALANCE_CUMULATED
+  BK_STUNDENSALDO_KUMULIERT_INKL_UBK: BG_HOURLY_BALANCE_CUMULATED_INCL_UBK
+  BK_STUNDENSALDO_KUMULIERT_UEBERTRAGEN: BG_HOURLY_BALANCE_CUMULATED_CARRIED_OVER
+  BK_TOLERANZ: BG_TOLERANCE
+  BK_TOLERANZUEBERSCHREITUNG: BG_TOLERANCE_EXCEEDANCE
+  BK_TOLERANZUEBERSCHREITUNG_INKL_UBK: BG_TOLERANCE_EXCEEDANCE_INCL_UBK
+  BK_TOLERANZ_INKL_UBK: BG_TOLERANCE_INCL_UBK
+  BK_TOLERANZ_UEBERTRAGEN: BG_TOLERANCE_CARRIED_OVER
+  BK_UMLAGEMENGE_KONVERTIERUNG_INKL_UBK: BG_LEVY_QUANTITY_CONVERSION_INCL_UBK
+  BK_UMLAGEMENGE_KONVERTIERUNG_UEBERTRAGEN: BG_LEVY_QUANTITY_CONVERSION_CARRIED_OVER
+  BK_UMLAGEMENGE_RLM_INKL_UBK: BG_LEVY_QUANTITY_RLM_INCL_UBK
+  BK_UMLAGEMENGE_RLM_UEBERTRAGEN: BG_LEVY_QUANTITY_RLM_CARRIED_OVER
+  BK_UMLAGEMENGE_SLP_INKL_UBK: BG_LEVY_QUANTITY_SLP_INCL_UBK
+  BK_UMLAGEMENGE_SLP_UEBERTRAGEN: BG_LEVY_QUANTITY_SLP_CARRIED_OVER
+  BK_UMLAGEMENGE_SPEICHER_INKL_UBK: BG_LEVY_QUANTITY_STORAGE_INCL_UBK
+  BK_UMLAGEMENGE_SPEICHER_UEBERTRAGEN: BG_LEVY_QUANTITY_STORAGE_CARRIED_OVER
+  # MEHRMENGE:   # already translated in enum: BDEWArtikelnummer
+  # MINDERMENGE:   # already translated in enum: BDEWArtikelnummer
+  NK_SALDO: GRID_ACCOUNT_BALANCE
+  NK_SALDO_ABRECHNUNGSBRENNWERT: GRID_ACCOUNT_BALANCE_BILLING_CALORIFIC_VALUE
+  SLP_ALLOKATION_SUMME: SLP_ALLOCATION_TOTAL
+  SLP_BASISMENGE_SYNTHETISCH_SUMME: SLP_BASE_QUANTITY_SYNTHETIC_TOTAL
+  SLP_RESTLAST_VORVORTAG: SLP_RESIDUAL_LOAD_DAY_BEFORE_YESTERDAY
   # enum: MSBEigenschaft
   AUFFANGMESSSTELLENBETREIBER: FALLBACK_METERING_POINT_OPERATOR
   GRUNDZUSTAENDIGER_MESSSTELLENBETREIBER: DEFAULT_METERING_POINT_OPERATOR
@@ -2198,6 +2303,8 @@ enumeration_case_values:
   WATT_PRO_QUADRATMETER: WATT_PER_SQUARE_METER
   WH: WH
   Z16: Z16
+  KWH_H: KWH_H
+  KWH_D: KWH_D
   # enum: Mengenumwertertyp
   # DICHTEMENGENUMWERTER:   # already translated in enum: Geraetemerkmal, Geraetetyp
   # TEMPERATURMENGENUMWERTER:   # already translated in enum: Geraetemerkmal, Geraetetyp
@@ -2880,6 +2987,17 @@ enumeration_case_values:
   WNL: WNL
   WNP: WNP
   WNT: WNT
+  SLPSYN: SLPSYN
+  RLMMT: RLMMT
+  SLPANA: SLPANA
+  SONSTIGE_ENTRYSO_EXITSO: OTHER_ENTRYSO_EXITSO
+  RLMNEV: RLMNEV
+  RLMOT: RLMOT
+  FLUESSIGGASEINSPEISUNG: LIQUID_GAS_FEED_IN
+  NETZKOPPLUNGSPUNKT: GRID_COUPLING_POINT
+  ENTRY_BIOGAS: ENTRY_BIOGAS
+  ENTRYSP_EXITSP: ENTRYSP_EXITSP
+  ENTRY_WASSERSTOFF: ENTRY_HYDROGEN
   # enum: Zone
   UTMZone31: UTMZone31
   UTMZone32: UTMZone32
@@ -2910,6 +3028,7 @@ object_names:
   Avis: AdviceNote  # bo
   Berechnungsformel: CalculationFormula  # bo
   Bilanzierung: Balancing  # bo
+  Bilanzierungsmenge: BalancingQuantity  # bo
   Bilanzkreis: BalancingGroup  # bo
   Energiemenge: EnergyQuantity  # bo
   Geschaeftspartner: BusinessPartner  # bo
@@ -2921,6 +3040,7 @@ object_names:
   Marktteilnehmer: MarketParticipant  # bo
   Messlokation: MeteringLocation  # bo
   Netzlokation: GridLocation  # bo
+  Nominierung: Nomination  # bo
   Preisblatt: PriceSheet  # bo
   Rechnung: Invoice  # bo
   Reklamation: Complaint  # bo
@@ -2960,6 +3080,9 @@ object_names:
   Begruendung: Justification  # com
   Beschreibung: Description  # com
   Betrag: Amount  # com
+  BilanzierungsmengeLokationsdaten: BalancingQuantityLocationData  # com
+  BilanzierungsmengeMengendaten: BalancingQuantityQuantityData  # com
+  BilanzierungsmengePositionsdaten: BalancingQuantityPositionData  # com
   DatenDerBeteiligtenMarktrolle: DataOfTheInvolvedMarketRole  # com
   Datenstand: DataStatus  # com
   Dienstleistung: Service  # com
@@ -2980,6 +3103,11 @@ object_names:
   Geraeteeigenschaften: DeviceProperties  # com
   Gruppe: Group  # com
   Handelsunstimmigkeitsbegruendung: TradeDiscrepancyJustification  # com
+  Identifikation: Identification  # com
+  NominierungLokationsdaten: NominationLocationData  # com
+  NominierungMengendaten: NominationQuantityData  # com
+  NominierungPositionsdaten: NominationPositionData  # com
+  Optimierungsanteil: OptimizationShare  # com
   # IPAdresseCLSDevice:   # already translated in object_property_names
   InfoAbweichung: DiscrepancyInfo  # com
   IpRange: IpRange  # com
@@ -3052,7 +3180,9 @@ enumeration_names:
   Angebotsstatus: OfferStatus
   ArithmetischeOperation: ArithmeticOperation
   ArtEmobilitaet: TypeElectricMobility
+  ArtIdentifikation: IdentificationType
   ArtikelIdTyp: ArticleIdType
+  ArtOptimierungsanteil: OptimizationShareType
   AufAbschlagstyp: SurchargeDiscountType
   Auftragsstatus: OrderStatus
   AvisTyp: AdviceNoteType
@@ -3073,6 +3203,7 @@ enumeration_names:
   Bilanzierungsmethode: BalancingMethod
   Bilanzkreiszuordnung: BalancingGroupAssignment
   BildungTranchengroesse: TrancheFormationSize
+  CharakterisierungLieferposition: DeliveryPositionCharacterization
   Datenqualitaet: DataQuality
   DatenstatusZeitreihe: DataStatusTimeSeries
   DefinitionenNotwendigkeit: DefinitionsNecessity
@@ -3103,6 +3234,8 @@ enumeration_names:
   Herausgeber: Publisher
   Inbetriebsetzung: Commissioning
   Kalkulationsmethode: CalculationMethod
+  Kapazitaetsart: CapacityType
+  Kapazitaetsprodukt: CapacityProduct
   Kommunikationsrolle: CommunicationRole
   Kontaktart: ContactType
   Kundentyp: CustomerType
@@ -3111,6 +3244,7 @@ enumeration_names:
   Leistungstyp: PerformanceType
   Lokationstyp: LocationType
   Lokationszuordnung: LocationAssignment
+  MengenSpezifikation: QuantitySpecification
   MSBEigenschaft: MSBAttribute
   MarktlokationsTyp: MarketLocationType
   Marktrolle: MarketRole
