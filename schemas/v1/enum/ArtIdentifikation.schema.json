@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/ArtIdentifikation.schema.json",
+  "title": "ArtIdentifikation",
+  "type": "string",
+  "enum": [
+    "VIRTUELLER_HANDELSPUNKT",
+    "BILANZKREIS_EXTERN",
+    "NETZKONTO_VORGELAGERT",
+    "BILANZKREIS",
+    "HERKUNFTSBILANZKREIS",
+    "ZIELBILANZKREIS",
+    "BILANZKREIS_INTERN",
+    "NETZKONTO",
+    "NETZBETREIBER",
+    "NETZKONTO_NACHGELAGERT"
+  ],
+  "description": "Art der Identifikation (z.B. Bilanzkreis, Netzkonto)"
+}
