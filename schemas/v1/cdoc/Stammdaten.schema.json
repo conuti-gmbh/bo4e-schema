@@ -200,6 +200,18 @@
       "items": {
         "$ref": "../bo/Summenzeitreihe.schema.json"
       }
+    },
+    "BILANZIERUNGSMENGE": {
+      "type": "array",
+      "items": {
+        "$ref": "../bo/Bilanzierungsmenge.schema.json"
+      }
+    },
+    "NOMINIERUNG": {
+      "type": "array",
+      "items": {
+        "$ref": "../bo/Nominierung.schema.json"
+      }
     }
   }
 }
