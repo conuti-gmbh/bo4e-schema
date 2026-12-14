@@ -61,3 +61,5 @@
 | `"START_ABO_PROFILE"`                      |             |
 | `"START_ANFRAGE_RE_MSB"`                   |             |
 | `"START_ANFRAGE_MESSWERTE"`                |             |
+| `"START_ANGEBOT_RE_MSB"`                   |             |
+| `"START_BEEND_RE_MSB"`                     |             |
