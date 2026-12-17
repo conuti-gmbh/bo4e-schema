@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/BilanzierungsmengeLokationsdaten.schema.json",
+  "title": "BilanzierungsmengeLokationsdaten",
+  "type": "object",
+  "properties": {
+    "lokationsId": {
+      "type": "string",
+      "description": "ID der Lokation"
+    },
+    "lokationsTyp": {
+      "$ref": "../enum/Lokationstyp.schema.json",
+      "description": "Typ der Lokation"
+    },
+    "rollencodetyp": {
+      "$ref": "../enum/Rollencodetyp.schema.json",
+      "description": "Rollencodetyp der Lokations-ID"
+    },
+    "startdatum": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Beginn des Gültigkeitszeitraums der Lokationsdaten"
+    },
+    "enddatum": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Ende des Gültigkeitszeitraums der Lokationsdaten"
+    },
+    "mengendaten": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "../com/BilanzierungsmengeMengendaten.schema.json"
+      },
+      "description": "Mengendaten der Lokation"
+    }
+  }
+}

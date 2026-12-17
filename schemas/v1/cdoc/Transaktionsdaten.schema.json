@@ -452,6 +452,19 @@
       "type": "string",
       "format": "date-time",
       "description": "Fertigstellungsdatum der Allokationsliste"
+    },
+    "clearingnummer": {
+      "description": "Clearingnummer",
+      "type": "string"
+    },
+    "referenzNominierung": {
+      "description": "Referenz auf die Nominierung",
+      "type": "string"
+    },
+    "bearbeitungszeitpunkt": {
+      "description": "Bearbeitungszeitpunkt",
+      "type": "string",
+      "format": "date-time"
     }
   }
 }

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/NominierungMengendaten.schema.json",
+  "title": "NominierungMengendaten",
+  "type": "object",
+  "properties": {
+    "energierichtung": {
+      "$ref": "../enum/Energierichtung.schema.json",
+      "description": "Energierichtung"
+    },
+    "wert": {
+      "type": "number",
+      "description": "Mengenwert"
+    },
+    "einheit": {
+      "$ref": "../enum/Mengeneinheit.schema.json",
+      "description": "Einheit des Mengenwerts"
+    },
+    "kapazitaetsart": {
+      "$ref": "../enum/Kapazitaetsart.schema.json",
+      "description": "Art der Kapazität"
+    }
+  }
+}
