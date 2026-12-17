@@ -8,8 +8,8 @@
       "$ref": "../enum/Energierichtung.schema.json",
       "description": "Energierichtung"
     },
-    "mengenSpezifikation": {
-      "$ref": "../enum/MengenSpezifikation.schema.json",
+    "mengenspezifikation": {
+      "$ref": "../enum/Mengenspezifikation.schema.json",
       "description": "Spezifikation der Menge"
     },
     "wert": {

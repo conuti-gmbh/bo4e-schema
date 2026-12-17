@@ -693,7 +693,7 @@ object_property_names:
   maximaleMenge: maximumAmount  # com/Preis
   menge: amount  # com/Preis
   mengendaten: quantityData  # com/BilanzierungsmengeLokationsdaten, com/NominierungLokationsdaten
-  mengenSpezifikation: quantitySpecification  # com/BilanzierungsmengeMengendaten
+  mengenspezifikation: quantitySpecification  # com/BilanzierungsmengeMengendaten
   mengenumwertertyp: quantityConverterType  # bo/Zaehler
   messadresse: meteringAddress  # bo/Messlokation
   messdienstleistung: meteringService  # bo/Messlokation
@@ -2204,7 +2204,7 @@ enumeration_case_values:
   BEGINNT: STARTS
   ENDET: ENDS
   UNVERAENDERT: UNCHANGED
-  # enum: MengenSpezifikation
+  # enum: Mengenspezifikation
   BIO_FLEXIBILITAET: BIO_FLEXIBILITY
   BIO_FLEXIBILITAET_MAX: BIO_FLEXIBILITY_MAX
   BIO_FLEXIBILITAET_SALDO: BIO_FLEXIBILITY_BALANCE
@@ -3244,7 +3244,7 @@ enumeration_names:
   Leistungstyp: PerformanceType
   Lokationstyp: LocationType
   Lokationszuordnung: LocationAssignment
-  MengenSpezifikation: QuantitySpecification
+  Mengenspezifikation: QuantitySpecification
   MSBEigenschaft: MSBAttribute
   MarktlokationsTyp: MarketLocationType
   Marktrolle: MarketRole
