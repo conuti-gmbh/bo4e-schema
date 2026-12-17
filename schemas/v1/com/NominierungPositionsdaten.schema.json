@@ -46,7 +46,7 @@
       "items": {
         "$ref": "../com/Identifikation.schema.json"
       },
-      "description": "Identifikationen der Beteiligten, z.B. Bilanzkreis, Netzkonto"
+      "description": "Identifikationen der Beteiligten"
     }
   }
 }

@@ -10,7 +10,7 @@
     },
     "code": {
       "type": "string",
-      "description": "Identifikationscode, z.B. Bilanzkreis- oder Netzkontonummer"
+      "description": "Identifikationscode"
     },
     "rollencodetyp": {
       "$ref": "../enum/Rollencodetyp.schema.json",

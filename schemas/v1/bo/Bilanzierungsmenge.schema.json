@@ -25,7 +25,7 @@
       "items": {
         "$ref": "../com/BilanzierungsmengePositionsdaten.schema.json"
       },
-      "description": "Positionsdaten (je LIN)"
+      "description": "Positionsdaten"
     }
   },
   "required": [

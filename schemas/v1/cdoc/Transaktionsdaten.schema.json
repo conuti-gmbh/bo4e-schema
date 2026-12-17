@@ -454,15 +454,15 @@
       "description": "Fertigstellungsdatum der Allokationsliste"
     },
     "clearingnummer": {
-      "description": "Clearingnummer / ALOCAT RFF+ANX",
+      "description": "Clearingnummer",
       "type": "string"
     },
     "referenzNominierung": {
-      "description": "Referenz auf die Nominierung / NOMINT RFF+AGO",
+      "description": "Referenz auf die Nominierung",
       "type": "string"
     },
     "bearbeitungszeitpunkt": {
-      "description": "Bearbeitungszeitpunkt / NOMINT DTM+9",
+      "description": "Bearbeitungszeitpunkt",
       "type": "string",
       "format": "date-time"
     }
