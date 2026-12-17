@@ -1,75 +1,75 @@
 {
   "boTyp": "PREISBLATT",
   "versionStruktur": "1",
-  "bezeichnung": "ullamco mollit",
+  "bezeichnung": "non amet",
   "gueltigkeit": {
-    "zeiteinheit": "JAHR",
-    "dauer": 0,
-    "startdatum": "1897-10-19T08:37:52.0Z",
-    "enddatum": "1919-09-26T02:57:58.0Z",
-    "einheit": "WOCHE",
-    "ableseZeitraum": "402540",
-    "abrechnungsZeitraum": "718500",
-    "zeitraumText": "minim officia quis dolore",
-    "zeitraumId": 6
+    "zeiteinheit": "STUNDE",
+    "dauer": 7,
+    "startdatum": "1937-09-06T02:55:49.0Z",
+    "enddatum": "1892-11-22T08:58:41.0Z",
+    "einheit": "MINUTE",
+    "ableseZeitraum": "486155",
+    "abrechnungsZeitraum": "899756",
+    "zeitraumText": "cillum pariatur",
+    "zeitraumId": 9
   },
   "preisstatus": "ENDGUELTIG",
   "sparte": "ABWASSER",
-  "preisNetzbetreiberCodenummer": "et",
-  "bilanzierungsdatum": "1938-09-26T08:18:11.0Z",
-  "regelzone": "ad proident Lorem do",
-  "leistungstyp": "GRUNDPREIS",
-  "nichtGenutzt": true,
+  "preisNetzbetreiberCodenummer": "dolor",
+  "bilanzierungsdatum": "1895-08-02T01:47:14.0Z",
+  "regelzone": "consectetur ullamco sit ut aliqua",
+  "leistungstyp": "MAHNKOSTEN",
+  "nichtGenutzt": false,
   "preispositionen": [
     {
-      "berechnungsmethode": "VORZONEN_GP",
-      "leistungstyp": "SPERRUNG",
-      "leistungsbezeichnung": "POG_ERZEUGUNG_IMS_OPTIONAL",
+      "berechnungsmethode": "LP_TRANSPORT_ODER_VERTEILNETZ_ORTSVERTEILNETZ_SIGMOID",
+      "leistungstyp": "ABLAV_UMLAGE",
+      "leistungsbezeichnung": "POG_VERBRAUCH_IMS_4K_BIS_6K",
       "preiseinheit": "EUR",
-      "bezugsgroesse": "MW",
-      "zeitbasis": "QUARTAL",
+      "bezugsgroesse": "KVAR",
+      "zeitbasis": "JAHR",
       "tarifzeit": "TZ_NT",
-      "bdewArtikelnummer": "REGELENERGIE_ARBEIT",
+      "bdewArtikelnummer": "ZUSATZDIENSTLEISTUNG_PARAGRAPH_35_2_1_MSBG",
       "zonungsgroesse": "BENUTZUNGSDAUER",
-      "preisschluesselstamm": "quis aute consectetur culpa",
-      "positionsnummer": 8,
-      "messebene": "HSP_MSP_UMSP",
-      "beschreibung": "officia veniam",
-      "beschreibungsformat": "CODE",
+      "preisschluesselstamm": "ipsum sint voluptate aute",
+      "positionsnummer": 6,
+      "messebene": "MSP",
+      "beschreibung": "nulla",
+      "beschreibungsformat": "FREIER_TEXT",
       "verarbeitungszeitraum": {
-        "zeiteinheit": "SEKUNDE",
+        "zeiteinheit": "TAG",
         "dauer": 2,
-        "startdatum": "1930-10-07T14:14:33.0Z",
-        "enddatum": "1964-08-18T18:54:38.0Z",
-        "einheit": "MONAT",
-        "ableseZeitraum": "703786",
-        "abrechnungsZeitraum": "896452",
-        "zeitraumText": "veniam Duis dolor Excepteur",
-        "zeitraumId": 8
+        "startdatum": "1942-07-07T14:10:57.0Z",
+        "enddatum": "1944-02-05T01:08:12.0Z",
+        "einheit": "TAG",
+        "ableseZeitraum": "584708",
+        "abrechnungsZeitraum": "563889",
+        "zeitraumText": "minim",
+        "zeitraumId": 2
       },
-      "artikelId": "8429827523",
+      "artikelId": "7902652065",
       "zu_abschlaege": [
         {
-          "bezeichnung": "do tempor commodo",
-          "beschreibung": "nostrud occaecat",
-          "aufAbschlagstyp": "ABSOLUT",
-          "aufAbschlagswert": 3.75,
-          "aufAbschlagswaehrung": "EUR"
+          "bezeichnung": "labore tempor culpa nulla",
+          "beschreibung": "commodo",
+          "aufAbschlagstyp": "RELATIV",
+          "aufAbschlagswert": 1.75,
+          "aufAbschlagswaehrung": "CT"
         }
       ],
       "preisstaffeln": [
         {
-          "einheitspreis": 9.5,
-          "zeitbasis": "JAHR",
-          "staffelgrenzeVon": 1,
-          "staffelgrenzeBis": 9,
+          "einheitspreis": 5.25,
+          "zeitbasis": "QUARTAL",
+          "staffelgrenzeVon": 7,
+          "staffelgrenzeBis": 7.5,
           "sigmoidparameter": {
-            "A": 3,
-            "B": 1.75,
-            "C": 1.25,
-            "D": 1.75
+            "A": 7,
+            "B": 1.5,
+            "C": 3,
+            "D": 6.25
           },
-          "einheit": "PROZENT"
+          "einheit": "JAHR"
         }
       ]
     }

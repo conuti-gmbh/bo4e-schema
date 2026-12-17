@@ -1,117 +1,117 @@
 {
   "boTyp": "KOMMUNIKATIONSDATEN",
   "versionStruktur": "1",
-  "gueltigkeit": "1947-02-14T11:02:43.0Z",
-  "kommunikationsDatenBlattInaktiv": true,
+  "gueltigkeit": "1968-10-15T12:03:36.0Z",
+  "kommunikationsDatenBlattInaktiv": false,
   "marktteilnehmer": {
     "boTyp": "MARKTTEILNEHMER",
     "versionStruktur": "1",
-    "geschaeftspartnerrolle": "KORRESPONDENZEMPFAENGER",
-    "anrede": "Frau",
-    "name1": "Abel",
-    "name2": "Mara",
-    "name3": "laboris",
-    "name4": "id voluptate dolore sit",
+    "geschaeftspartnerrolle": "EIGENTUEMER",
+    "anrede": "Herr",
+    "name1": "Steinecke",
+    "name2": "Santino",
+    "name3": "dolore cupidatat cillum non",
+    "name4": "sit cillum eu nisi",
     "partneradresse": {
-      "postleitzahl": "58154",
-      "ort": "Köln",
-      "strasse": "Schlebuscher Str.",
-      "hausnummer": "65",
-      "postfach": "ut occaecat tempor",
-      "adresszusatz": "laborum",
-      "coErgaenzung": "sunt irure eiusmod dolor",
-      "landescode": "TG",
-      "ortsteil": "Bad Homburg vor der Höhe",
+      "postleitzahl": "96946",
+      "ort": "Ost Falkdorf",
+      "strasse": "Dünenweg",
+      "hausnummer": "2",
+      "postfach": "occaecat aliqua est ut",
+      "adresszusatz": "reprehenderit minim sed",
+      "coErgaenzung": "nisi do quis",
+      "landescode": "MH",
+      "ortsteil": "Gera",
       "zusatzInformation": {
-        "zusatz1": "dolore laboris",
-        "zusatz2": "amet dolor officia cillum adipisicing",
-        "zusatz3": "nisi voluptate",
-        "zusatz4": "amet magna",
-        "zusatz5": "cillum ipsum"
+        "zusatz1": "tempor enim",
+        "zusatz2": "pariatur fugiat eu",
+        "zusatz3": "commodo dolore Duis nostrud",
+        "zusatz4": "nostrud eiusmod Lorem",
+        "zusatz5": "adipisicing"
       }
     },
     "gewerbekennzeichnung": false,
-    "externeKundenummerLieferant": "esse reprehenderit velit non",
-    "marktrolle": "MDL",
-    "rollencodenummer": "938745630",
-    "rollencodetyp": "BDEW",
-    "umsatzsteuerId": "DE111110111",
-    "steuernummer": "137791474",
+    "externeKundenummerLieferant": "officia qui eiusmod veniam deserunt",
+    "marktrolle": "LF",
+    "rollencodenummer": "351530901",
+    "rollencodetyp": "GS1",
+    "umsatzsteuerId": "DE110100111",
+    "steuernummer": "919573694",
     "ansprechpartner": {
       "boTyp": "ANSPRECHPARTNER",
       "versionStruktur": "1",
-      "nachname": "Abraham",
-      "eMailAdresse": "Jared94@yahoo.com",
+      "nachname": "Schwarzer",
+      "eMailAdresse": "Aaliyah94@hotmail.com",
       "rufnummern": [
         {
-          "nummerntyp": "FAX_ZENTRALE",
-          "rufnummer": "(0723) 931908064"
+          "nummerntyp": "ABTEILUNGFAX",
+          "rufnummer": "+49-3233-18572438"
         }
       ]
     },
-    "makoadresse": "dolore reprehenderit",
-    "downloadlinkZertifikat": "https://enigmatisch-fluss.de/",
-    "amtsgericht": "West Julienneland",
-    "hrnummer": "502749",
-    "website": "https://fursorglich-staatsmann.net/",
-    "faxnummer": "(05445) 0148832",
-    "kommunikationsrolle": "BEWEGUNGSDATEN",
+    "makoadresse": "amet sit qui adipisicing dolor",
+    "downloadlinkZertifikat": "https://bekraftigend-blume.com/",
+    "amtsgericht": "Ravensburg",
+    "hrnummer": "962127",
+    "website": "https://tadellos-beruf.de",
+    "faxnummer": "+49-911-3020421",
+    "kommunikationsrolle": "ABRECHNUNGSPROZESSE",
     "weiterverpflichtet": true,
     "kommunikationsparameter": {
       "zieladresse": {
-        "zieladresse1": "non ullamco enim ea",
-        "zieladresse2": "dolor",
-        "zieladresse3": "enim incididunt in",
-        "zieladresse4": "nostrud",
-        "zieladresse5": "dolore dolor proident"
+        "zieladresse1": "in sunt",
+        "zieladresse2": "Excepteur sed sint eu",
+        "zieladresse3": "et ipsum quis",
+        "zieladresse4": "voluptate",
+        "zieladresse5": "sit laborum id"
       },
       "zertifikatsAussteller": {
-        "zertifikatsAussteller1": "anim reprehenderit occaecat",
-        "zertifikatsAussteller2": "sunt aute",
-        "zertifikatsAussteller3": "voluptate Lorem ex",
-        "zertifikatsAussteller4": "non officia dolore ipsum ut",
-        "zertifikatsAussteller5": "pariatur"
+        "zertifikatsAussteller1": "nisi",
+        "zertifikatsAussteller2": "sunt",
+        "zertifikatsAussteller3": "consectetur irure mollit do",
+        "zertifikatsAussteller4": "aute voluptate deserunt est",
+        "zertifikatsAussteller5": "amet"
       },
       "zertifikatsNutzer": {
-        "zertifikatsNutzer1": "reprehenderit",
-        "zertifikatsNutzer2": "in nostrud in minim",
-        "zertifikatsNutzer3": "in et tempor",
-        "zertifikatsNutzer4": "fugiat id Duis amet",
-        "zertifikatsNutzer5": "incididunt ipsum"
+        "zertifikatsNutzer1": "in",
+        "zertifikatsNutzer2": "nostrud Duis mollit amet elit",
+        "zertifikatsNutzer3": "Excepteur",
+        "zertifikatsNutzer4": "fugiat dolore sint",
+        "zertifikatsNutzer5": "sed in consectetur occaecat"
       }
     },
     "messstellenbetreiberEigenschaft": "AUFFANGMESSSTELLENBETREIBER",
     "bankverbindung": [
       {
-        "verwendungszweck": "BV_ZAHLUNG_MSB_ABRECHNNUNG",
-        "iban": "SI87803570094062990",
-        "kontoinhaber": "Jamila Jegorov",
-        "bic": "IMEHCLR6",
-        "kreditinstitut": "Klauder Gruppe"
+        "verwendungszweck": "BV_SONSTIGE",
+        "iban": "MC665001025560609269L2UJ427",
+        "kontoinhaber": "Christin Rodehau",
+        "bic": "VABOVGWI",
+        "kreditinstitut": "Hönig, Feuerbach und Lohse"
       }
     ],
     "erreichbarkeit": [
       {
-        "verfuegbarkeit": "DONNERSTAG",
-        "zeit": "veniam esse exercitation commodo"
+        "verfuegbarkeit": "PAUSE",
+        "zeit": "non"
       }
     ],
-    "ipAdresse": "236.24.189.244",
+    "ipAdresse": "45.137.121.204",
     "ipRange": {
-      "untereGrenze": "40e3:ab53:b505:e7ff:72ea:b8af:c67b:bad8",
-      "obereGrenze": "84.255.65.66"
+      "untereGrenze": "126.13.75.246",
+      "obereGrenze": "189.16.98.167"
     },
-    "zuordnungVon": "1893-05-01T22:10:55.0Z",
-    "zuordnungBis": "1937-07-31T06:26:49.0Z",
-    "bilanzkreis": "officia incididunt sunt",
-    "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_EEG",
+    "zuordnungVon": "1923-09-20T18:03:39.0Z",
+    "zuordnungBis": "1903-12-29T06:12:32.0Z",
+    "bilanzkreis": "ut est",
+    "verwendungszweckBilanzkreis": "SONSTIGE_ERZEUGENDE_MARKTLOKATION",
     "bilanzkreise": [
       {
         "boTyp": "BILANZKREIS",
         "versionStruktur": "1",
-        "bezeichnung": "laboris aliquip",
+        "bezeichnung": "consequat non aliquip officia dolore",
         "prioritaet": 10,
-        "verwendungszweckBilanzkreis": "VERBRAUCHENDE_MARKTLOKATION"
+        "verwendungszweckBilanzkreis": "SONSTIGE_ERZEUGENDE_MARKTLOKATION"
       }
     ]
   },
@@ -119,111 +119,111 @@
     {
       "boTyp": "MARKTTEILNEHMER",
       "versionStruktur": "1",
-      "geschaeftspartnerrolle": "EIGENTUEMER",
-      "anrede": "Herr",
-      "name1": "Trautmann",
-      "name2": "Valentino",
-      "name3": "officia",
-      "name4": "eiusmod nulla",
+      "geschaeftspartnerrolle": "KORRESPONDENZEMPFAENGER",
+      "anrede": "Frau",
+      "name1": "Lippe",
+      "name2": "Juliane",
+      "name3": "incididunt",
+      "name4": "in ullamco nulla",
       "partneradresse": {
-        "postleitzahl": "58795",
-        "ort": "Ost Jerome",
-        "strasse": "Zauberkuhle",
-        "hausnummer": "108",
-        "postfach": "culpa",
-        "adresszusatz": "Duis",
-        "coErgaenzung": "dolore deserunt ullamco proident in",
-        "landescode": "IN",
-        "ortsteil": "Ost Arvid",
+        "postleitzahl": "15167",
+        "ort": "Gatzkaburg",
+        "strasse": "Im Bruch",
+        "hausnummer": "96a",
+        "postfach": "nisi incididunt fugiat",
+        "adresszusatz": "officia velit in magna",
+        "coErgaenzung": "id",
+        "landescode": "SG",
+        "ortsteil": "Gangnusburg",
         "zusatzInformation": {
-          "zusatz1": "aute irure",
-          "zusatz2": "commodo adipisicing ex",
-          "zusatz3": "dolor labore",
-          "zusatz4": "ex ut",
-          "zusatz5": "amet mollit commodo labore eu"
+          "zusatz1": "veniam tempor ut in adipisicing",
+          "zusatz2": "ex",
+          "zusatz3": "consequat in irure",
+          "zusatz4": "id ut ut laboris dolore",
+          "zusatz5": "Lorem ut dolor commodo"
         }
       },
       "gewerbekennzeichnung": true,
-      "externeKundenummerLieferant": "Lorem Ut",
-      "marktrolle": "KUNDE",
-      "rollencodenummer": "169772027",
-      "rollencodetyp": "BDEW",
-      "umsatzsteuerId": "DE001010001",
-      "steuernummer": "398730910",
+      "externeKundenummerLieferant": "dolor proident ex",
+      "marktrolle": "LF",
+      "rollencodenummer": "140458492",
+      "rollencodetyp": "GLN",
+      "umsatzsteuerId": "DE001111100",
+      "steuernummer": "056709406",
       "ansprechpartner": {
         "boTyp": "ANSPRECHPARTNER",
         "versionStruktur": "1",
         "nachname": "Poehn",
-        "eMailAdresse": "Romy52@yahoo.com",
+        "eMailAdresse": "Catharina.Umbach@yahoo.com",
         "rufnummern": [
           {
-            "nummerntyp": "FAX_ZENTRALE",
-            "rufnummer": "+49-5991-40137238"
+            "nummerntyp": "SAMMELRUF",
+            "rufnummer": "(07870) 3223758"
           }
         ]
       },
-      "makoadresse": "consequat voluptate quis",
-      "downloadlinkZertifikat": "https://hochinteressant-bein.de/",
-      "amtsgericht": "Bremerscheid",
-      "hrnummer": "180703",
-      "website": "https://voll-neptun.name",
-      "faxnummer": "(01958) 3035894",
-      "kommunikationsrolle": "DATENAUSTAUSCH",
-      "weiterverpflichtet": true,
+      "makoadresse": "do cupidatat tempor pariatur",
+      "downloadlinkZertifikat": "https://vorbildlich-erfinder.org/",
+      "amtsgericht": "Geeseburg",
+      "hrnummer": "385188",
+      "website": "https://auffallend-land.org/",
+      "faxnummer": "(03464) 4996990",
+      "kommunikationsrolle": "STAMMDATENPROZESSE",
+      "weiterverpflichtet": false,
       "kommunikationsparameter": {
         "zieladresse": {
-          "zieladresse1": "quis",
-          "zieladresse2": "aute",
-          "zieladresse3": "ullamco consectetur ipsum",
-          "zieladresse4": "eiusmod",
-          "zieladresse5": "eiusmod"
+          "zieladresse1": "deserunt Duis ea ipsum",
+          "zieladresse2": "nostrud est",
+          "zieladresse3": "nulla",
+          "zieladresse4": "voluptate",
+          "zieladresse5": "et eiusmod"
         },
         "zertifikatsAussteller": {
-          "zertifikatsAussteller1": "nulla do",
-          "zertifikatsAussteller2": "sed in et",
-          "zertifikatsAussteller3": "ex amet consequat",
-          "zertifikatsAussteller4": "velit",
-          "zertifikatsAussteller5": "labore"
+          "zertifikatsAussteller1": "aliqua sint dolore commodo irure",
+          "zertifikatsAussteller2": "velit nostrud officia",
+          "zertifikatsAussteller3": "laborum consequat magna Excepteur",
+          "zertifikatsAussteller4": "ullamco ad Lorem Ut",
+          "zertifikatsAussteller5": "occaecat tempor"
         },
         "zertifikatsNutzer": {
-          "zertifikatsNutzer1": "ex exercitation qui et anim",
-          "zertifikatsNutzer2": "ut eiusmod est elit",
-          "zertifikatsNutzer3": "eiusmod proident",
-          "zertifikatsNutzer4": "laboris et amet nostrud",
-          "zertifikatsNutzer5": "mollit ad sed"
+          "zertifikatsNutzer1": "anim consectetur velit",
+          "zertifikatsNutzer2": "ut occaecat",
+          "zertifikatsNutzer3": "dolore Duis aute",
+          "zertifikatsNutzer4": "reprehenderit Duis incididunt sint anim",
+          "zertifikatsNutzer5": "ullamco eiusmod"
         }
       },
-      "messstellenbetreiberEigenschaft": "WETTBEWERBLICHER_MESSSTELLENBETREIBER",
+      "messstellenbetreiberEigenschaft": "GRUNDZUSTAENDIGER_MESSSTELLENBETREIBER",
       "bankverbindung": [
         {
           "verwendungszweck": "BV_ZAHLUNG_MMMA",
-          "iban": "LB14945606HBG4201913B3769K04",
-          "kontoinhaber": "Andre Huhn",
-          "bic": "OREOTWIZXXX",
-          "kreditinstitut": "Steffny-Gruszecki"
+          "iban": "GE32VF0015104442357007",
+          "kontoinhaber": "Ben Allgeyer",
+          "bic": "RUCUTJEXXXX",
+          "kreditinstitut": "Delonge, Crews und Haack"
         }
       ],
       "erreichbarkeit": [
         {
-          "verfuegbarkeit": "DIENSTAG",
-          "zeit": "enim"
+          "verfuegbarkeit": "MONTAG",
+          "zeit": "aute eu exercitation"
         }
       ],
-      "ipAdresse": "106.209.110.15",
+      "ipAdresse": "b8ff:2a51:91d7:baae:36cc:3713:59ff:a147",
       "ipRange": {
-        "untereGrenze": "190.17.27.56",
-        "obereGrenze": "236.162.139.2"
+        "untereGrenze": "155.167.104.253",
+        "obereGrenze": "99.17.19.0"
       },
-      "zuordnungVon": "1923-11-05T20:47:51.0Z",
-      "zuordnungBis": "1933-12-02T17:39:48.0Z",
-      "bilanzkreis": "qui",
+      "zuordnungVon": "1899-08-10T06:47:05.0Z",
+      "zuordnungBis": "1907-10-24T01:29:28.0Z",
+      "bilanzkreis": "sint",
       "verwendungszweckBilanzkreis": "VERBRAUCHENDE_MARKTLOKATION",
       "bilanzkreise": [
         {
           "boTyp": "BILANZKREIS",
           "versionStruktur": "1",
-          "bezeichnung": "labore nostrud sit tempor eiusmod",
-          "prioritaet": 7,
+          "bezeichnung": "anim sit ex mollit magna",
+          "prioritaet": 5,
           "verwendungszweckBilanzkreis": "SONSTIGE_ERZEUGENDE_MARKTLOKATION"
         }
       ]

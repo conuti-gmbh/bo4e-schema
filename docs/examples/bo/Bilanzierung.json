@@ -1,114 +1,114 @@
 {
   "boTyp": "BILANZIERUNG",
   "versionStruktur": "1",
-  "marktlokationsId": "24694195179",
+  "marktlokationsId": "49847632758",
   "aggregationsverantwortung": "VNB",
-  "zeitreihentyp": "SLS_TLS",
-  "prognosegrundlage": "PROFILE",
-  "bilanzierungsbeginn": "1942-09-08T08:35:15.0Z",
-  "bilanzierungsende": "1910-01-31T05:09:30.0Z",
-  "bilanzkreis": "enim anim consectetur non fugiat",
+  "zeitreihentyp": "EEG_UEBERFUEHRUNG_WASSERKRAFT_STANDARDEINSPEISEPROFIL",
+  "prognosegrundlage": "WERTE",
+  "bilanzierungsbeginn": "1896-06-01T19:12:43.0Z",
+  "bilanzierungsende": "1941-06-13T01:12:02.0Z",
+  "bilanzkreis": "in",
   "bilanzkreise": [
     {
       "boTyp": "BILANZKREIS",
       "versionStruktur": "1",
-      "bezeichnung": "elit",
+      "bezeichnung": "mollit elit officia veniam magna",
       "prioritaet": 7,
-      "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_KWKG"
+      "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_EEG"
     }
   ],
   "fallgruppenzuordnung": "GABI_RLMoT",
   "temperaturarbeit": {
-    "wert": 7,
-    "einheit": "KWH",
-    "startdatum": "1938-06-30T09:58:52.0Z",
-    "enddatum": "1960-05-20T14:22:56.0Z"
+    "wert": 5.5,
+    "einheit": "Z16",
+    "startdatum": "1913-12-25T07:36:45.0Z",
+    "enddatum": "1937-05-17T14:51:07.0Z"
   },
   "jahresverbrauchsprognose": {
-    "wert": 4.75,
-    "einheit": "VAR",
-    "startdatum": "1964-01-26T01:17:46.0Z",
-    "enddatum": "1895-05-13T05:01:21.0Z"
+    "wert": 1.75,
+    "einheit": "KWH",
+    "startdatum": "1942-03-07T19:52:41.0Z",
+    "enddatum": "1939-10-18T05:40:57.0Z"
   },
   "kundenwert": {
-    "wert": 4.75,
-    "einheit": "KWHK",
-    "startdatum": "1948-01-31T02:30:03.0Z",
-    "enddatum": "1968-10-12T19:52:18.0Z"
+    "wert": 1.25,
+    "einheit": "STUNDE",
+    "startdatum": "1944-05-06T15:06:07.0Z",
+    "enddatum": "1928-02-03T20:16:20.0Z"
   },
   "verbrauchsaufteilung": {
-    "wert": 7,
-    "einheit": "STUNDE",
-    "startdatum": "1898-09-09T04:31:12.0Z",
-    "enddatum": "1963-09-21T15:09:36.0Z"
+    "wert": 8,
+    "einheit": "WH",
+    "startdatum": "1965-08-08T22:23:45.0Z",
+    "enddatum": "1901-05-05T03:40:21.0Z"
   },
   "wahlrechtPrognosegrundlage": "NICHT_WEGEN_ENWG",
-  "grundWahlrechtPrognosegrundlage": "DURCH_LF_NICHT_GEGEBEN",
+  "grundWahlrechtPrognosegrundlage": "NICHT_WEGEN_TAGES_VERBRAUCH",
   "abwicklungsmodell": "MODELL_2_BILANZIERUNG_IM_BILANZIERUNGSGEBIET",
   "vorjahresverbrauch": {
     "wert": 1.5,
     "einheit": "MONAT",
-    "startdatum": "1897-04-26T05:34:03.0Z",
-    "enddatum": "1896-08-13T01:57:10.0Z"
+    "startdatum": "1908-11-10T15:13:44.0Z",
+    "enddatum": "1911-06-09T05:09:59.0Z"
   },
-  "datenqualitaet": "DIFFERENZ_IM_SYSTEM_VORHANDENE_DATEN",
+  "datenqualitaet": "GUELTIGE_DATEN",
   "gueltigkeitszeitraum": {
-    "zeiteinheit": "JAHR",
-    "dauer": 7,
-    "startdatum": "1926-11-16T10:25:01.0Z",
-    "enddatum": "1923-12-01T08:30:01.0Z",
-    "einheit": "VIERTEL_STUNDE",
-    "ableseZeitraum": "861616",
-    "abrechnungsZeitraum": "550000",
-    "zeitraumText": "ut",
-    "zeitraumId": 2
+    "zeiteinheit": "SEKUNDE",
+    "dauer": 9,
+    "startdatum": "1962-08-20T08:50:30.0Z",
+    "enddatum": "1896-04-22T08:47:16.0Z",
+    "einheit": "MINUTE",
+    "ableseZeitraum": "431471",
+    "abrechnungsZeitraum": "404692",
+    "zeitraumText": "consectetur",
+    "zeitraumId": 7
   },
   "datenstandUENB": {
     "jahresverbrauchsprognose": {
-      "wert": 2,
-      "einheit": "KWH",
-      "startdatum": "1917-06-07T13:47:07.0Z",
-      "enddatum": "1910-04-23T12:51:11.0Z"
+      "wert": 2.25,
+      "einheit": "MW",
+      "startdatum": "1955-11-13T08:38:17.0Z",
+      "enddatum": "1890-02-23T09:43:36.0Z"
     },
     "tatsaechlichBilanzierteEnergiemenge": {
-      "wert": 2.5,
-      "einheit": "W",
-      "startdatum": "1905-09-15T02:26:17.0Z",
-      "enddatum": "1919-05-20T16:28:27.0Z"
+      "wert": 4.25,
+      "einheit": "KWH_H",
+      "startdatum": "1891-05-03T07:42:01.0Z",
+      "enddatum": "1909-06-02T05:25:09.0Z"
     },
     "zuBilanzierendeEnergiemenge": {
-      "wert": 5.75,
-      "einheit": "KWH",
-      "startdatum": "1947-12-01T14:27:37.0Z",
-      "enddatum": "1931-06-03T07:03:12.0Z"
+      "wert": 3.25,
+      "einheit": "KWH_H",
+      "startdatum": "1933-11-16T21:50:11.0Z",
+      "enddatum": "1963-11-06T14:04:52.0Z"
     },
-    "bilanzkreis": "cillum amet nisi Excepteur eu",
-    "bilanzierungsgebiet": "dolor voluptate veniam aliquip",
+    "bilanzkreis": "aute elit aliquip sit",
+    "bilanzierungsgebiet": "dolor cillum dolore nostrud",
     "lastprofile": [
       {
-        "bezeichnung": "aliqua veniam exercitation occaecat",
-        "verfahren": "SYNTHETISCH",
+        "bezeichnung": "sint officia Ut non quis",
+        "verfahren": "ANALYTISCH",
         "profilart": "ART_STANDARDLASTPROFIL",
-        "profilschar": "laborum do in aliquip",
-        "einspeisung": true,
-        "herausgeber": "aute anim esse",
+        "profilschar": "ut consequat tempor minim",
+        "einspeisung": false,
+        "herausgeber": "id",
         "tagesparameter": {
-          "klimazone": "aute in laboris labore incididunt",
-          "temperaturmessstelle": "culpa in labore dolore Ut",
-          "dienstanbieter": "Ut non ut",
-          "herausgeber": "NB"
+          "klimazone": "enim sit sint aute",
+          "temperaturmessstelle": "velit nulla consectetur",
+          "dienstanbieter": "velit aliquip et ipsum esse",
+          "herausgeber": "TUM"
         },
-        "referenzprofilbezeichnung": "aliquip",
-        "referenzprofil": "id ut non enim sit",
-        "profiltyp": "GEWERBE_WOCHENENDBETRIEB",
-        "normierungsfaktor": "NORMIERUNGSFAKTOR_1_000_000_KW",
+        "referenzprofilbezeichnung": "ut consectetur culpa sed do",
+        "referenzprofil": "officia dolor sit minim fugiat",
+        "profiltyp": "GEWERBE_BAECKEREI_MIT_BACKSTUBE",
+        "normierungsfaktor": "NORMIERUNGSFAKTOR_1_000_000_KWH_A",
         "tagesmitteltemperatur": {
           "berechnungTagesmitteltemperatur": "MITTELWERT_24H",
-          "anteilA": 56202864.07501277,
-          "anteilB": 28120617.51308748,
-          "anteilC": 95569887.60395017,
-          "anteilD": -7403464.692146406,
-          "begrenzungstemperatur": 99130331.18396005
+          "anteilA": -14278004.24022396,
+          "anteilB": -80493275.31493121,
+          "anteilC": 2272462.067068398,
+          "anteilD": 7402016.539126471,
+          "begrenzungstemperatur": -35423795.01976063
         },
         "begrenzungskonstante": "BEGRENZUNGSKONSTANTE_0"
       }
@@ -117,125 +117,125 @@
   },
   "datenstandNB": {
     "jahresverbrauchsprognose": {
-      "wert": 3.75,
-      "einheit": "KWH",
-      "startdatum": "1932-03-12T15:28:18.0Z",
-      "enddatum": "1932-03-25T01:02:18.0Z"
+      "wert": 8,
+      "einheit": "KWT",
+      "startdatum": "1950-07-08T12:41:12.0Z",
+      "enddatum": "1948-06-17T20:15:11.0Z"
     },
     "tatsaechlichBilanzierteEnergiemenge": {
-      "wert": 4.5,
-      "einheit": "MONAT",
-      "startdatum": "1956-10-10T10:14:42.0Z",
-      "enddatum": "1898-09-04T07:36:39.0Z"
+      "wert": 1,
+      "einheit": "W",
+      "startdatum": "1952-09-08T16:45:18.0Z",
+      "enddatum": "1906-02-08T01:05:55.0Z"
     },
     "zuBilanzierendeEnergiemenge": {
-      "wert": 4.25,
-      "einheit": "STUNDE",
-      "startdatum": "1950-12-21T05:34:03.0Z",
-      "enddatum": "1932-11-16T03:23:08.0Z"
+      "wert": 2,
+      "einheit": "KWT",
+      "startdatum": "1906-07-31T02:31:39.0Z",
+      "enddatum": "1928-06-23T07:09:41.0Z"
     },
-    "bilanzkreis": "voluptate fugiat pariatur magna culpa",
-    "bilanzierungsgebiet": "in non reprehenderit est",
+    "bilanzkreis": "sint",
+    "bilanzierungsgebiet": "in incididunt dolor Lorem culpa",
     "lastprofile": [
       {
-        "bezeichnung": "est in sint",
-        "verfahren": "ANALYTISCH",
+        "bezeichnung": "voluptate",
+        "verfahren": "SYNTHETISCH",
         "profilart": "ART_TAGESPARAMETERABHAENGIGES_LASTPROFIL",
-        "profilschar": "cillum minim aliqua",
-        "einspeisung": false,
-        "herausgeber": "in fugiat aliquip",
+        "profilschar": "fugiat do ut ex cupidatat",
+        "einspeisung": true,
+        "herausgeber": "pariatur ex",
         "tagesparameter": {
-          "klimazone": "sint enim non incididunt",
-          "temperaturmessstelle": "consequat est aute",
-          "dienstanbieter": "adipisicing",
+          "klimazone": "tempor occaecat ut adipisicing quis",
+          "temperaturmessstelle": "officia adipisicing in",
+          "dienstanbieter": "veniam ut ad",
           "herausgeber": "NB"
         },
-        "referenzprofilbezeichnung": "veniam",
-        "referenzprofil": "commodo non",
-        "profiltyp": "BANDLAST",
+        "referenzprofilbezeichnung": "commodo",
+        "referenzprofil": "in adipisicing minim",
+        "profiltyp": "SONSTIGE_ERZEUGENDE_MARKTLOKATION",
         "normierungsfaktor": "NORMIERUNGSFAKTOR_1_000_000_KW",
         "tagesmitteltemperatur": {
-          "berechnungTagesmitteltemperatur": "VOM_ANBIETER_ZUR_VERFUEGUNG_GESTELLTE_AEQUIVALENTE_TAGESMITTELTEMPERATUR",
-          "anteilA": -16591098.969345808,
-          "anteilB": -50817273.65295108,
-          "anteilC": 92824784.1917808,
-          "anteilD": -12179095.269809186,
-          "begrenzungstemperatur": 2534604.587432161
+          "berechnungTagesmitteltemperatur": "MITTELWERT_24H",
+          "anteilA": 67739729.30638656,
+          "anteilB": 22499641.05058813,
+          "anteilC": -34971640.14115448,
+          "anteilD": -61319255.973534495,
+          "begrenzungstemperatur": -37161989.24797287
         },
         "begrenzungskonstante": "BEGRENZUNGSKONSTANTE_1"
       }
     ],
-    "aggregationsverantwortung": "UENB"
+    "aggregationsverantwortung": "VNB"
   },
   "datenDerBeteiligtenMarktrolle": {
-    "bilanzierungsbeginn": "1946-06-06T14:19:16.0Z",
-    "bilanzierungsende": "1902-11-04T12:46:10.0Z"
+    "bilanzierungsbeginn": "1931-03-11T22:13:24.0Z",
+    "bilanzierungsende": "1923-09-27T13:08:26.0Z"
   },
   "bilanzierteEnergiemenge": {
     "wert": 9.25,
-    "einheit": "VARH",
-    "startdatum": "1935-11-23T10:16:13.0Z",
-    "enddatum": "1915-10-19T20:14:50.0Z"
+    "einheit": "MONAT",
+    "startdatum": "1954-08-26T06:43:14.0Z",
+    "enddatum": "1930-10-01T16:53:57.0Z"
   },
   "lastprofile": [
     {
-      "bezeichnung": "dolor velit nulla consequat",
+      "bezeichnung": "ut proident labore sunt",
       "verfahren": "ANALYTISCH",
-      "profilart": "ART_STANDARDLASTPROFIL",
-      "profilschar": "ullamco cillum adipisicing",
+      "profilart": "ART_LASTPROFIL",
+      "profilschar": "occaecat magna",
       "einspeisung": false,
-      "herausgeber": "sit esse",
+      "herausgeber": "sint occaecat",
       "tagesparameter": {
-        "klimazone": "non",
-        "temperaturmessstelle": "qui anim deserunt nostrud",
-        "dienstanbieter": "minim ad",
+        "klimazone": "cupidatat enim irure nulla non",
+        "temperaturmessstelle": "sunt ut",
+        "dienstanbieter": "adipisicing in",
         "herausgeber": "TUM"
       },
-      "referenzprofilbezeichnung": "dolore nostrud irure amet officia",
-      "referenzprofil": "dolor sunt est esse",
-      "profiltyp": "HAUSHALT",
-      "normierungsfaktor": "NORMIERUNGSFAKTOR_1_000_000_KW",
+      "referenzprofilbezeichnung": "ex dolore",
+      "referenzprofil": "id",
+      "profiltyp": "SONSTIGE_VERBRAUCHENDE_MARKTLOKATION",
+      "normierungsfaktor": "NORMIERUNGSFAKTOR_1_000_000_KWH_A",
       "tagesmitteltemperatur": {
-        "berechnungTagesmitteltemperatur": "MITTELWERT_24H",
-        "anteilA": -17080608.54920484,
-        "anteilB": 58195222.84376788,
-        "anteilC": 41623713.55104938,
-        "anteilD": -86864556.38010621,
-        "begrenzungstemperatur": 23969083.579539016
+        "berechnungTagesmitteltemperatur": "AEQUIVALENTE_TAGESMITTELTEMPERATUR",
+        "anteilA": -1427612.5921940655,
+        "anteilB": 13603404.086385801,
+        "anteilC": 55964409.164560765,
+        "anteilD": 34400701.03523919,
+        "begrenzungstemperatur": -16049504.199027494
       },
-      "begrenzungskonstante": "BEGRENZUNGSKONSTANTE_0"
+      "begrenzungskonstante": "BEGRENZUNGSKONSTANTE_1"
     }
   ],
   "lastprofileBilanzierungsbeteiligter": [
     {
-      "bezeichnung": "anim",
-      "verfahren": "SYNTHETISCH",
+      "bezeichnung": "sed dolore deserunt",
+      "verfahren": "ANALYTISCH",
       "profilart": "ART_TAGESPARAMETERABHAENGIGES_LASTPROFIL",
-      "profilschar": "eu exercitation dolor",
-      "einspeisung": false,
-      "herausgeber": "quis nostrud ex dolor non",
+      "profilschar": "cillum ipsum incididunt tempor",
+      "einspeisung": true,
+      "herausgeber": "Lorem cupidatat dolore fugiat",
       "tagesparameter": {
-        "klimazone": "deserunt",
-        "temperaturmessstelle": "fugiat Ut aute",
-        "dienstanbieter": "commodo eiusmod eu",
-        "herausgeber": "TUM"
+        "klimazone": "proident aliqua commodo Ut",
+        "temperaturmessstelle": "pariatur ad consectetur aliqua",
+        "dienstanbieter": "sit laborum aute",
+        "herausgeber": "BDEW"
       },
-      "referenzprofilbezeichnung": "exercitation Excepteur adipisicing dolore ut",
-      "referenzprofil": "Lorem velit est labore esse",
-      "profiltyp": "LANDWIRTSCHAFT_OHNE_MILCHVIEH",
+      "referenzprofilbezeichnung": "labore ea in",
+      "referenzprofil": "sint do sed",
+      "profiltyp": "GEWERBE_ALLGEMEIN",
       "normierungsfaktor": "NORMIERUNGSFAKTOR_1_000_000_KWH_A",
       "tagesmitteltemperatur": {
         "berechnungTagesmitteltemperatur": "AEQUIVALENTE_TAGESMITTELTEMPERATUR",
-        "anteilA": -89990966.30546343,
-        "anteilB": 11662946.884253904,
-        "anteilC": -16587426.429548785,
-        "anteilD": 58313827.081706464,
-        "begrenzungstemperatur": -54503879.47617412
+        "anteilA": -85368213.61340775,
+        "anteilB": -43811638.07924256,
+        "anteilC": 4988713.860756278,
+        "anteilD": -40424429.0866143,
+        "begrenzungstemperatur": -31274232.46792133
       },
-      "begrenzungskonstante": "BEGRENZUNGSKONSTANTE_0"
+      "begrenzungskonstante": "BEGRENZUNGSKONSTANTE_1"
     }
   ],
   "detailsPrognosegrundlage": [
-    "LANDWIRTSCHAFTSBETRIEBE_ALLGEMEIN"
+    "GEWERBE_LADEN_FRISEUR"
   ]
 }

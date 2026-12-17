@@ -1,0 +1,12 @@
+components:
+  schemas:
+    Optimierungsanteil:
+      title: Optimierungsanteil
+      type: object
+      properties:
+        artOptimierungsanteil:
+          $ref: >-
+            ../fields/com/Optimierungsanteil/artOptimierungsanteil.yaml#/components/schemas/artOptimierungsanteil
+        prozentsatz:
+          $ref: >-
+            ../fields/com/Optimierungsanteil/prozentsatz.yaml#/components/schemas/prozentsatz

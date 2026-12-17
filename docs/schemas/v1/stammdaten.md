@@ -39,6 +39,8 @@
 | [WERTE\_NACH\_TYP2](#werte_nach_typ2)                     | `array` | Optional | cannot be null | [Untitled schema](stammdaten-properties-werte_nach_typ2.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/WERTE_NACH_TYP2")                       |
 | [VERWENDUNGSZEITRAUM](#verwendungszeitraum)               | `array` | Optional | cannot be null | [Untitled schema](stammdaten-properties-verwendungszeitraum.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/VERWENDUNGSZEITRAUM")               |
 | [SUMMENZEITREIHE](#summenzeitreihe)                       | `array` | Optional | cannot be null | [Untitled schema](stammdaten-properties-summenzeitreihe.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/SUMMENZEITREIHE")                       |
+| [BILANZIERUNGSMENGE](#bilanzierungsmenge)                 | `array` | Optional | cannot be null | [Untitled schema](stammdaten-properties-bilanzierungsmenge.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/BILANZIERUNGSMENGE")                 |
+| [NOMINIERUNG](#nominierung)                               | `array` | Optional | cannot be null | [Untitled schema](stammdaten-properties-nominierung.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/NOMINIERUNG")                               |
 
 ## BILANZIERUNG
 
@@ -633,3 +635,39 @@
 ### SUMMENZEITREIHE Type
 
 `object[]` ([Summenzeitreihe](summenzeitreihe.md))
+
+## BILANZIERUNGSMENGE
+
+
+
+`BILANZIERUNGSMENGE`
+
+*   is optional
+
+*   Type: `object[]` ([Bilanzierungsmenge](bilanzierungsmenge.md))
+
+*   cannot be null
+
+*   defined in: [Untitled schema](stammdaten-properties-bilanzierungsmenge.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/BILANZIERUNGSMENGE")
+
+### BILANZIERUNGSMENGE Type
+
+`object[]` ([Bilanzierungsmenge](bilanzierungsmenge.md))
+
+## NOMINIERUNG
+
+
+
+`NOMINIERUNG`
+
+*   is optional
+
+*   Type: `object[]` ([Nominierung](nominierung.md))
+
+*   cannot be null
+
+*   defined in: [Untitled schema](stammdaten-properties-nominierung.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/NOMINIERUNG")
+
+### NOMINIERUNG Type
+
+`object[]` ([Nominierung](nominierung.md))

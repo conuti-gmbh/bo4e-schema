@@ -95,3 +95,9 @@ components:
         SUMMENZEITREIHE:
           $ref: >-
             ../fields/cdoc/Stammdaten/SUMMENZEITREIHE.yaml#/components/schemas/SUMMENZEITREIHE
+        BILANZIERUNGSMENGE:
+          $ref: >-
+            ../fields/cdoc/Stammdaten/BILANZIERUNGSMENGE.yaml#/components/schemas/BILANZIERUNGSMENGE
+        NOMINIERUNG:
+          $ref: >-
+            ../fields/cdoc/Stammdaten/NOMINIERUNG.yaml#/components/schemas/NOMINIERUNG

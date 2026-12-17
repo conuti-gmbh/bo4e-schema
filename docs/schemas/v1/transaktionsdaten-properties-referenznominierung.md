@@ -1,0 +1,3 @@
+## referenzNominierung Type
+
+`string`

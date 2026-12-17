@@ -1,0 +1,6 @@
+components:
+  schemas:
+    mengenspezifikation:
+      $ref: >-
+        ../../../enum/Mengenspezifikation.yaml#/components/schemas/Mengenspezifikation
+      description: Spezifikation der Menge

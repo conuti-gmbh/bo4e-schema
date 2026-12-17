@@ -1,0 +1,24 @@
+components:
+  schemas:
+    BilanzierungsmengeLokationsdaten:
+      title: BilanzierungsmengeLokationsdaten
+      type: object
+      properties:
+        lokationsId:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeLokationsdaten/lokationsId.yaml#/components/schemas/lokationsId
+        lokationsTyp:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeLokationsdaten/lokationsTyp.yaml#/components/schemas/lokationsTyp
+        rollencodetyp:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeLokationsdaten/rollencodetyp.yaml#/components/schemas/rollencodetyp
+        startdatum:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeLokationsdaten/startdatum.yaml#/components/schemas/startdatum
+        enddatum:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeLokationsdaten/enddatum.yaml#/components/schemas/enddatum
+        mengendaten:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeLokationsdaten/mengendaten.yaml#/components/schemas/mengendaten

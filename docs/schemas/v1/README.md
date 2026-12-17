@@ -62,6 +62,10 @@
 
 *   [ArtEmobilitaet](./artemobilitaet.md "ArtEmobilitaet") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/ArtEmobilitaet.schema.json`
 
+*   [ArtIdentifikation](./artidentifikation.md "Art der Identifikation") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/ArtIdentifikation.schema.json`
+
+*   [ArtOptimierungsanteil](./artoptimierungsanteil.md "Art des Optimierungsanteils") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/ArtOptimierungsanteil.schema.json`
+
 *   [ArtikelIdTyp](./artikelidtyp.md "Liste von Artikel-IDs, z") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/ArtikelIdTyp.schema.json`
 
 *   [AufAbschlagstyp](./aufabschlagstyp.md "Festlegung, ob der Auf- oder Abschlag mit relativen oder absoluten Werten erfolgt") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/AufAbschlagstyp.schema.json`
@@ -124,6 +128,14 @@
 
 *   [Bilanzierung](./bilanzierung.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/bo/Bilanzierung.schema.json`
 
+*   [Bilanzierungsmenge](./bilanzierungsmenge.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/bo/Bilanzierungsmenge.schema.json`
+
+*   [BilanzierungsmengeLokationsdaten](./bilanzierungsmengelokationsdaten.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/BilanzierungsmengeLokationsdaten.schema.json`
+
+*   [BilanzierungsmengeMengendaten](./bilanzierungsmengemengendaten.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/BilanzierungsmengeMengendaten.schema.json`
+
+*   [BilanzierungsmengePositionsdaten](./bilanzierungsmengepositionsdaten.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/BilanzierungsmengePositionsdaten.schema.json`
+
 *   [Bilanzierungsmethode](./bilanzierungsmethode.md "Mit dieser Aufzählung kann zwischen den Bilanzierungsmethoden bzw") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Bilanzierungsmethode.schema.json`
 
 *   [Bilanzkreis](./bilanzkreis.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/bo/Bilanzkreis.schema.json`
@@ -131,6 +143,8 @@
 *   [Bilanzkreiszuordnung](./bilanzkreiszuordnung.md "Bilanzkreiszuordnung") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Bilanzkreiszuordnung.schema.json`
 
 *   [BildungTranchengroesse](./bildungtranchengroesse.md "BildungTranchengroesse") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/BildungTranchengroesse.schema.json`
+
+*   [CharakterisierungLieferposition](./charakterisierunglieferposition.md "Charakterisierung der Lieferposition") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/CharakterisierungLieferposition.schema.json`
 
 *   [DataSource](./datasource.md "CDOC DataSource") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/DataSource.schema.json`
 
@@ -240,6 +254,8 @@
 
 *   [IPAdresseCLSDevice](./ipadresseclsdevice.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/IPAdresseCLSDevice.schema.json`
 
+*   [Identifikation](./identifikation.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Identifikation.schema.json`
+
 *   [Inbetriebsetzung](./inbetriebsetzung.md "Inbetriebsetzung") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Inbetriebsetzung.schema.json`
 
 *   [InfoAbweichung](./infoabweichung.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/InfoAbweichung.schema.json`
@@ -247,6 +263,10 @@
 *   [IpRange](./iprange.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/IpRange.schema.json`
 
 *   [Kalkulationsmethode](./kalkulationsmethode.md "Auflistung der verschiedenen Berechnungsmethoden für ein Preisblatt") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Kalkulationsmethode.schema.json`
+
+*   [Kapazitaetsart](./kapazitaetsart.md "Art der Kapazität") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Kapazitaetsart.schema.json`
+
+*   [Kapazitaetsprodukt](./kapazitaetsprodukt.md "Kapazitätsprodukt") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Kapazitaetsprodukt.schema.json`
 
 *   [Katalogverweis](./katalogverweis.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Katalogverweis.schema.json`
 
@@ -300,6 +320,8 @@
 
 *   [Mengeneinheit](./mengeneinheit.md "Einheit: Messgrößen, die per Messung oder Vorgabe ermittelt werden können") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Mengeneinheit.schema.json`
 
+*   [Mengenspezifikation](./mengenspezifikation.md "Spezifikation der Menge") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Mengenspezifikation.schema.json`
+
 *   [Mengenumwertertyp](./mengenumwertertyp.md "Mengenumwertertyp") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Mengenumwertertyp.schema.json`
 
 *   [Messlokation](./messlokation.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/bo/Messlokation.schema.json`
@@ -332,6 +354,14 @@
 
 *   [Netznutzungszahler](./netznutzungszahler.md "Netznutzungszahler") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Netznutzungszahler.schema.json`
 
+*   [Nominierung](./nominierung.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/bo/Nominierung.schema.json`
+
+*   [NominierungLokationsdaten](./nominierunglokationsdaten.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/NominierungLokationsdaten.schema.json`
+
+*   [NominierungMengendaten](./nominierungmengendaten.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/NominierungMengendaten.schema.json`
+
+*   [NominierungPositionsdaten](./nominierungpositionsdaten.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/NominierungPositionsdaten.schema.json`
+
 *   [Normierungsfaktor](./normierungsfaktor.md "Normierungsfaktor") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Normierungsfaktor.schema.json`
 
 *   [NotwendigkeitZweiteMessung](./notwendigkeitzweitemessung.md "NotwendigkeitZweiteMessung") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/NotwendigkeitZweiteMessung.schema.json`
@@ -341,6 +371,8 @@
 *   [Oekolabel](./oekolabel.md "Oekolabel") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Oekolabel.schema.json`
 
 *   [Oekozertifikat](./oekozertifikat.md "Oekozertifikat") – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/enum/Oekozertifikat.schema.json`
+
+*   [Optimierungsanteil](./optimierungsanteil.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/Optimierungsanteil.schema.json`
 
 *   [PositionsAufAbschlag](./positionsaufabschlag.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/com/PositionsAufAbschlag.schema.json`
 
@@ -687,3 +719,7 @@
 *   [Untitled array in undefined](./stammdaten-properties-verwendungszeitraum.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/VERWENDUNGSZEITRAUM`
 
 *   [Untitled array in undefined](./stammdaten-properties-summenzeitreihe.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/SUMMENZEITREIHE`
+
+*   [Untitled array in undefined](./stammdaten-properties-bilanzierungsmenge.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/BILANZIERUNGSMENGE`
+
+*   [Untitled array in undefined](./stammdaten-properties-nominierung.md) – `https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Stammdaten.schema.json#/properties/NOMINIERUNG`

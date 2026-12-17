@@ -473,6 +473,8 @@ Gibt an, ob es sich um eine Markt- oder Messlokation handelt
 | `"STEUERBARE_RESSOURCE"` |             |
 | `"TRANCHE"`              |             |
 | `"MABIS_ZAEHLPUNKT"`     |             |
+| `"MARKTGEBIET"`          |             |
+| `"NKP"`                  |             |
 
 ## statusObjekt
 

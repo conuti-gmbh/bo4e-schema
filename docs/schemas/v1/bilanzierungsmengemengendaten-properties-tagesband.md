@@ -1,0 +1,3 @@
+## tagesband Type
+
+`boolean`

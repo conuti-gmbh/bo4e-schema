@@ -1,0 +1,9 @@
+components:
+  schemas:
+    kapazitaetsprodukt:
+      type: array
+      items:
+        $ref: >-
+          ../../../enum/Kapazitaetsprodukt.yaml#/components/schemas/Kapazitaetsprodukt
+      description: Kapazitätsprodukte
+      nullable: true

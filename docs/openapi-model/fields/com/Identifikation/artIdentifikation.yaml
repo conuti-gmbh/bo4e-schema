@@ -1,0 +1,6 @@
+components:
+  schemas:
+    artIdentifikation:
+      $ref: >-
+        ../../../enum/ArtIdentifikation.yaml#/components/schemas/ArtIdentifikation
+      description: Art der Identifikation

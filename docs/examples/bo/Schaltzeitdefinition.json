@@ -1,19 +1,19 @@
 {
   "boTyp": "SCHALTZEITDEFINITION",
   "versionStruktur": "1",
-  "beginndatum": "1961-02-14T15:48:02.0Z",
-  "endedatum": "1934-09-01T08:01:37.0Z",
-  "version": "1949-10-10T18:57:47.0Z",
-  "code": "CODE_101000",
-  "notwendigkeit": "DEFINITIONEN_WERDEN_VERWENDET",
+  "beginndatum": "1892-05-01T16:15:35.0Z",
+  "endedatum": "1912-10-24T18:04:53.0Z",
+  "version": "1934-09-24T22:33:45.0Z",
+  "code": "CODE_100101",
+  "notwendigkeit": "DEFINITIONEN_WERDEN_NICHT_VERWENDET",
   "schaltzeiten": [
     {
-      "code": "CODE_000101",
-      "aenderungszeitpunkt": "1961-10-19T05:35:24.0Z",
+      "code": "CODE_001010",
+      "aenderungszeitpunkt": "1945-06-27T01:05:01.0Z",
       "haeufigkeit": "EINMALIG",
       "uebermittelbarkeit": "NICHT_ELEKTRONISCH",
       "schalthandlung": "LEISTUNG_AUS",
-      "konfigurationsprodukt": "in fugiat Lorem"
+      "konfigurationsprodukt": "laborum eiusmod qui voluptate"
     }
   ]
 }

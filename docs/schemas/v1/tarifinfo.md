@@ -96,6 +96,8 @@ Typ des BO
 | `"VERWENDUNGSZEITRAUM"`         |             |
 | `"TARIFINFO"`                   |             |
 | `"SUMMENZEITREIHE"`             |             |
+| `"BILANZIERUNGSMENGE"`          |             |
+| `"NOMINIERUNG"`                 |             |
 
 ### boTyp Default Value
 

@@ -1,0 +1,18 @@
+components:
+  schemas:
+    NominierungMengendaten:
+      title: NominierungMengendaten
+      type: object
+      properties:
+        energierichtung:
+          $ref: >-
+            ../fields/com/NominierungMengendaten/energierichtung.yaml#/components/schemas/energierichtung
+        wert:
+          $ref: >-
+            ../fields/com/NominierungMengendaten/wert.yaml#/components/schemas/wert
+        einheit:
+          $ref: >-
+            ../fields/com/NominierungMengendaten/einheit.yaml#/components/schemas/einheit
+        kapazitaetsart:
+          $ref: >-
+            ../fields/com/NominierungMengendaten/kapazitaetsart.yaml#/components/schemas/kapazitaetsart

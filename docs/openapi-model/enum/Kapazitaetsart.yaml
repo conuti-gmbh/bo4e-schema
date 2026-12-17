@@ -1,0 +1,12 @@
+components:
+  schemas:
+    Kapazitaetsart:
+      title: Kapazitaetsart
+      type: string
+      enum:
+        - UNTERBRECHBARE_KAPAZITAET
+        - FESTE_KAPAZITAET_OHNE_DAY_AHEAD
+        - FESTE_DAY_AHEAD_KAPAZITAET
+        - UNTERE_GRENZE_RENOMINIERUNGSBESCHRAENKUNG
+        - OBERE_GRENZE_RENOMINIERUNGSBESCHRAENKUNG
+      description: Art der Kapazität

@@ -1,14 +1,14 @@
 {
   "boTyp": "ANFRAGE",
   "versionStruktur": "1",
-  "lokationsTyp": "STEUERBARE_RESSOURCE",
-  "lokationsId": "68288889448",
-  "anfragetyp": "KAUF",
+  "lokationsTyp": "NELO",
+  "lokationsId": "38401675604",
+  "anfragetyp": "TEILWEISER_WECHSEL",
   "abonnement": "START_ABO",
-  "anfragereferenz": "REF101010",
-  "allgemeineInformationen": "dolore in labore Excepteur ut",
-  "anfragekategorie": "REDISPATCH_EINZELZEITREIHE_AUSFALLARBEIT",
-  "energierichtung": "AUSSP",
-  "gueltigkeitszeitspanne": "102054",
-  "gueltigAb": "1940-08-16T08:40:31.0Z"
+  "anfragereferenz": "REF101001",
+  "allgemeineInformationen": "laborum",
+  "anfragekategorie": "GERAETEUEBERNAHME",
+  "energierichtung": "EINSP",
+  "gueltigkeitszeitspanne": "122778",
+  "gueltigAb": "1915-06-14T04:04:11.0Z"
 }

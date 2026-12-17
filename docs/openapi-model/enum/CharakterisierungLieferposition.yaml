@@ -1,0 +1,14 @@
+components:
+  schemas:
+    CharakterisierungLieferposition:
+      title: CharakterisierungLieferposition
+      type: string
+      enum:
+        - AKZEPTIERT_NB
+        - AKZEPTIERT_BENACHBARTER_NB
+        - VERARBEITET_NB
+        - VERARBEITET_BENACHBARTER_NB
+        - BESTAETIGT
+        - NOMINIERT_EMPFAENGER
+        - NOMINIERT_GESCHAEFTSPARTNER
+      description: Charakterisierung der Lieferposition

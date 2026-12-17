@@ -1,0 +1,23 @@
+components:
+  schemas:
+    Bilanzierungsmenge:
+      title: Bilanzierungsmenge
+      type: object
+      required:
+        - boTyp
+        - versionStruktur
+      example:
+        $ref: >-
+          https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/docs/examples/bo/Bilanzierungsmenge.json
+      properties:
+        boTyp:
+          $ref: ../fields/bo/Bilanzierungsmenge/boTyp.yaml#/components/schemas/boTyp
+        versionStruktur:
+          $ref: >-
+            ../fields/bo/Bilanzierungsmenge/versionStruktur.yaml#/components/schemas/versionStruktur
+        gueltigkeitszeitspanne:
+          $ref: >-
+            ../fields/bo/Bilanzierungsmenge/gueltigkeitszeitspanne.yaml#/components/schemas/gueltigkeitszeitspanne
+        positionsdaten:
+          $ref: >-
+            ../fields/bo/Bilanzierungsmenge/positionsdaten.yaml#/components/schemas/positionsdaten

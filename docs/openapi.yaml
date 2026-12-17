@@ -45,6 +45,10 @@ tags:
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/Bilanzierung"
       showReadOnly={true} showWriteOnly={true} />
+  - name: Bilanzierungsmenge
+    description: >-
+      <SchemaDefinition schemaRef="#/components/schemas/Bilanzierungsmenge"
+      showReadOnly={true} showWriteOnly={true} />
   - name: Bilanzkreis
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/Bilanzkreis"
@@ -89,6 +93,10 @@ tags:
   - name: Netzlokation
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/Netzlokation"
+      showReadOnly={true} showWriteOnly={true} />
+  - name: Nominierung
+    description: >-
+      <SchemaDefinition schemaRef="#/components/schemas/Nominierung"
       showReadOnly={true} showWriteOnly={true} />
   - name: Preisblatt
     description: >-
@@ -275,6 +283,21 @@ tags:
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/Betrag"
       showReadOnly={true} showWriteOnly={true} />
+  - name: BilanzierungsmengeLokationsdaten
+    description: >-
+      <SchemaDefinition
+      schemaRef="#/components/schemas/BilanzierungsmengeLokationsdaten"
+      showReadOnly={true} showWriteOnly={true} />
+  - name: BilanzierungsmengeMengendaten
+    description: >-
+      <SchemaDefinition
+      schemaRef="#/components/schemas/BilanzierungsmengeMengendaten"
+      showReadOnly={true} showWriteOnly={true} />
+  - name: BilanzierungsmengePositionsdaten
+    description: >-
+      <SchemaDefinition
+      schemaRef="#/components/schemas/BilanzierungsmengePositionsdaten"
+      showReadOnly={true} showWriteOnly={true} />
   - name: DatenDerBeteiligtenMarktrolle
     description: >-
       <SchemaDefinition
@@ -357,6 +380,10 @@ tags:
       <SchemaDefinition
       schemaRef="#/components/schemas/Handelsunstimmigkeitsbegruendung"
       showReadOnly={true} showWriteOnly={true} />
+  - name: Identifikation
+    description: >-
+      <SchemaDefinition schemaRef="#/components/schemas/Identifikation"
+      showReadOnly={true} showWriteOnly={true} />
   - name: InfoAbweichung
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/InfoAbweichung"
@@ -424,9 +451,27 @@ tags:
       <SchemaDefinition
       schemaRef="#/components/schemas/Netznutzungsabrechnungsdaten"
       showReadOnly={true} showWriteOnly={true} />
+  - name: NominierungLokationsdaten
+    description: >-
+      <SchemaDefinition
+      schemaRef="#/components/schemas/NominierungLokationsdaten"
+      showReadOnly={true} showWriteOnly={true} />
+  - name: NominierungMengendaten
+    description: >-
+      <SchemaDefinition schemaRef="#/components/schemas/NominierungMengendaten"
+      showReadOnly={true} showWriteOnly={true} />
+  - name: NominierungPositionsdaten
+    description: >-
+      <SchemaDefinition
+      schemaRef="#/components/schemas/NominierungPositionsdaten"
+      showReadOnly={true} showWriteOnly={true} />
   - name: Objectcode
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/Objectcode"
+      showReadOnly={true} showWriteOnly={true} />
+  - name: Optimierungsanteil
+    description: >-
+      <SchemaDefinition schemaRef="#/components/schemas/Optimierungsanteil"
       showReadOnly={true} showWriteOnly={true} />
   - name: PositionsAufAbschlag
     description: >-
@@ -633,9 +678,17 @@ tags:
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/ArtEmobilitaet"
       showReadOnly={true} showWriteOnly={true} />
+  - name: ArtIdentifikation
+    description: >-
+      <SchemaDefinition schemaRef="#/components/schemas/ArtIdentifikation"
+      showReadOnly={true} showWriteOnly={true} />
   - name: ArtikelIdTyp
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/ArtikelIdTyp"
+      showReadOnly={true} showWriteOnly={true} />
+  - name: ArtOptimierungsanteil
+    description: >-
+      <SchemaDefinition schemaRef="#/components/schemas/ArtOptimierungsanteil"
       showReadOnly={true} showWriteOnly={true} />
   - name: AufAbschlagstyp
     description: >-
@@ -718,6 +771,11 @@ tags:
   - name: BOTyp
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/BOTyp"
+      showReadOnly={true} showWriteOnly={true} />
+  - name: CharakterisierungLieferposition
+    description: >-
+      <SchemaDefinition
+      schemaRef="#/components/schemas/CharakterisierungLieferposition"
       showReadOnly={true} showWriteOnly={true} />
   - name: Datenqualitaet
     description: >-
@@ -847,6 +905,14 @@ tags:
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/Kalkulationsmethode"
       showReadOnly={true} showWriteOnly={true} />
+  - name: Kapazitaetsart
+    description: >-
+      <SchemaDefinition schemaRef="#/components/schemas/Kapazitaetsart"
+      showReadOnly={true} showWriteOnly={true} />
+  - name: Kapazitaetsprodukt
+    description: >-
+      <SchemaDefinition schemaRef="#/components/schemas/Kapazitaetsprodukt"
+      showReadOnly={true} showWriteOnly={true} />
   - name: Kommunikationsrolle
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/Kommunikationsrolle"
@@ -890,6 +956,10 @@ tags:
   - name: Mengeneinheit
     description: >-
       <SchemaDefinition schemaRef="#/components/schemas/Mengeneinheit"
+      showReadOnly={true} showWriteOnly={true} />
+  - name: Mengenspezifikation
+    description: >-
+      <SchemaDefinition schemaRef="#/components/schemas/Mengenspezifikation"
       showReadOnly={true} showWriteOnly={true} />
   - name: Mengenumwertertyp
     description: >-
@@ -1268,6 +1338,7 @@ x-tagGroups:
       - Avis
       - Berechnungsformel
       - Bilanzierung
+      - Bilanzierungsmenge
       - Bilanzkreis
       - Energiemenge
       - Geschaeftspartner
@@ -1279,6 +1350,7 @@ x-tagGroups:
       - Marktteilnehmer
       - Messlokation
       - Netzlokation
+      - Nominierung
       - Preisblatt
       - Rechnung
       - Reklamation
@@ -1319,6 +1391,9 @@ x-tagGroups:
       - Begruendung
       - Beschreibung
       - Betrag
+      - BilanzierungsmengeLokationsdaten
+      - BilanzierungsmengeMengendaten
+      - BilanzierungsmengePositionsdaten
       - DatenDerBeteiligtenMarktrolle
       - Datenstand
       - Dienstleistung
@@ -1339,6 +1414,7 @@ x-tagGroups:
       - Geraeteeigenschaften
       - Gruppe
       - Handelsunstimmigkeitsbegruendung
+      - Identifikation
       - InfoAbweichung
       - IPAdresseCLSDevice
       - IpRange
@@ -1355,7 +1431,11 @@ x-tagGroups:
       - Messstellenbetriebsabrechnungsdaten
       - Nennleistung
       - Netznutzungsabrechnungsdaten
+      - NominierungLokationsdaten
+      - NominierungMengendaten
+      - NominierungPositionsdaten
       - Objectcode
+      - Optimierungsanteil
       - PositionsAufAbschlag
       - Preis
       - Preisposition
@@ -1409,7 +1489,9 @@ x-tagGroups:
       - Angebotsstatus
       - ArithmetischeOperation
       - ArtEmobilitaet
+      - ArtIdentifikation
       - ArtikelIdTyp
+      - ArtOptimierungsanteil
       - AufAbschlagstyp
       - Auftragsstatus
       - AvisTyp
@@ -1430,6 +1512,7 @@ x-tagGroups:
       - Bilanzkreiszuordnung
       - BildungTranchengroesse
       - BOTyp
+      - CharakterisierungLieferposition
       - Datenqualitaet
       - DatenstatusZeitreihe
       - DefinitionenNotwendigkeit
@@ -1460,6 +1543,8 @@ x-tagGroups:
       - Herausgeber
       - Inbetriebsetzung
       - Kalkulationsmethode
+      - Kapazitaetsart
+      - Kapazitaetsprodukt
       - Kommunikationsrolle
       - Kontaktart
       - Kundentyp
@@ -1471,6 +1556,7 @@ x-tagGroups:
       - MarktlokationsTyp
       - Marktrolle
       - Mengeneinheit
+      - Mengenspezifikation
       - Mengenumwertertyp
       - MesstechnischeEinordnung
       - Messwerterfassung
@@ -2076,6 +2162,32 @@ components:
       example:
         $ref: >-
           https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/docs/examples/bo/Bilanzierung.json
+    Bilanzierungsmenge:
+      title: Bilanzierungsmenge
+      type: object
+      properties:
+        boTyp:
+          $ref: '#/components/schemas/BOTyp'
+          default: BILANZIERUNGSMENGE
+        versionStruktur:
+          type: string
+          default: '1'
+          description: versionStruktur
+        gueltigkeitszeitspanne:
+          $ref: '#/components/schemas/Zeitraum'
+          description: Gültigkeitszeitspanne
+        positionsdaten:
+          type: array
+          items:
+            $ref: '#/components/schemas/BilanzierungsmengePositionsdaten'
+          description: Positionsdaten
+          nullable: true
+      required:
+        - boTyp
+        - versionStruktur
+      example:
+        $ref: >-
+          https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/docs/examples/bo/Bilanzierungsmenge.json
     Bilanzkreis:
       title: Bilanzkreis
       type: object
@@ -3018,6 +3130,32 @@ components:
       example:
         $ref: >-
           https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/docs/examples/bo/Netzlokation.json
+    Nominierung:
+      title: Nominierung
+      type: object
+      properties:
+        boTyp:
+          $ref: '#/components/schemas/BOTyp'
+          default: NOMINIERUNG
+        versionStruktur:
+          type: string
+          default: '1'
+          description: versionStruktur
+        gueltigkeitszeitspanne:
+          $ref: '#/components/schemas/Zeitraum'
+          description: Gültigkeitszeitspanne
+        positionsdaten:
+          type: array
+          items:
+            $ref: '#/components/schemas/NominierungPositionsdaten'
+          description: Positionsdaten
+          nullable: true
+      required:
+        - boTyp
+        - versionStruktur
+      example:
+        $ref: >-
+          https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/docs/examples/bo/Nominierung.json
     Preisblatt:
       title: Preisblatt
       type: object
@@ -4450,6 +4588,14 @@ components:
           type: array
           items:
             $ref: '#/components/schemas/Summenzeitreihe'
+        BILANZIERUNGSMENGE:
+          type: array
+          items:
+            $ref: '#/components/schemas/Bilanzierungsmenge'
+        NOMINIERUNG:
+          type: array
+          items:
+            $ref: '#/components/schemas/Nominierung'
     Transaktionsdaten:
       type: object
       properties:
@@ -4816,6 +4962,16 @@ components:
           type: string
           format: date-time
           description: Fertigstellungsdatum der Allokationsliste
+        clearingnummer:
+          description: Clearingnummer
+          type: string
+        referenzNominierung:
+          description: Referenz auf die Nominierung
+          type: string
+        bearbeitungszeitpunkt:
+          description: Bearbeitungszeitpunkt
+          type: string
+          format: date-time
     Zusatzdaten:
       type: object
       properties:
@@ -5362,6 +5518,94 @@ components:
         waehrung:
           type: string
           description: Währung des Preises
+    BilanzierungsmengeLokationsdaten:
+      title: BilanzierungsmengeLokationsdaten
+      type: object
+      properties:
+        lokationsId:
+          type: string
+          description: ID der Lokation
+        lokationsTyp:
+          $ref: '#/components/schemas/Lokationstyp'
+          description: Typ der Lokation
+        rollencodetyp:
+          $ref: '#/components/schemas/Rollencodetyp'
+          description: Rollencodetyp der Lokations-ID
+        startdatum:
+          type: string
+          format: date-time
+          description: Beginn des Gültigkeitszeitraums der Lokationsdaten
+        enddatum:
+          type: string
+          format: date-time
+          description: Ende des Gültigkeitszeitraums der Lokationsdaten
+        mengendaten:
+          type: array
+          items:
+            $ref: '#/components/schemas/BilanzierungsmengeMengendaten'
+          description: Mengendaten der Lokation
+          nullable: true
+    BilanzierungsmengeMengendaten:
+      title: BilanzierungsmengeMengendaten
+      type: object
+      properties:
+        energierichtung:
+          $ref: '#/components/schemas/Energierichtung'
+          description: Energierichtung
+        mengenspezifikation:
+          $ref: '#/components/schemas/Mengenspezifikation'
+          description: Spezifikation der Menge
+        wert:
+          type: number
+          description: Mengenwert
+        einheit:
+          $ref: '#/components/schemas/Mengeneinheit'
+          description: Einheit des Mengenwerts
+        zeitreihentyp:
+          $ref: '#/components/schemas/Zeitreihentyp'
+          description: Zeitreihentyp
+        messwertstatus:
+          $ref: '#/components/schemas/Messwertstatus'
+          description: Status des Messwerts
+        tagesband:
+          type: boolean
+          description: Gibt an, ob die Menge als Tagesband geliefert wird
+        bilanzierungsmethode:
+          $ref: '#/components/schemas/Bilanzierungsmethode'
+          description: Bilanzierungsmethode
+        startdatum:
+          type: string
+          format: date-time
+          description: Beginn des Zeitraums der Menge
+        enddatum:
+          type: string
+          format: date-time
+          description: Ende des Zeitraums der Menge
+    BilanzierungsmengePositionsdaten:
+      title: BilanzierungsmengePositionsdaten
+      type: object
+      properties:
+        positionsnummer:
+          type: integer
+          description: Positionsnummer
+        gasqualitaet:
+          $ref: '#/components/schemas/Gasqualitaet'
+          description: Gasqualität
+        optimierungsanteil:
+          $ref: '#/components/schemas/Optimierungsanteil'
+          description: Optimierungsanteil
+        lokationsdaten:
+          type: array
+          items:
+            $ref: '#/components/schemas/BilanzierungsmengeLokationsdaten'
+          description: Lokationsdaten der Position
+          nullable: true
+        identifikation:
+          type: array
+          items:
+            $ref: '#/components/schemas/Identifikation'
+          description: Identifikationen der Beteiligten
+          nullable: true
     DatenDerBeteiligtenMarktrolle:
       title: DatenDerBeteiligtenMarktrolle
       type: object
@@ -5758,6 +6002,19 @@ components:
             type: string
           description: Referenzen auf vorherige Nachrichten
           nullable: true
+    Identifikation:
+      title: Identifikation
+      type: object
+      properties:
+        artIdentifikation:
+          $ref: '#/components/schemas/ArtIdentifikation'
+          description: Art der Identifikation
+        code:
+          type: string
+          description: Identifikationscode
+        rollencodetyp:
+          $ref: '#/components/schemas/Rollencodetyp'
+          description: Rollencodetyp des Codes
     InfoAbweichung:
       title: InfoAbweichung
       type: object
@@ -6048,6 +6305,80 @@ components:
           description: differenzDaten
         zaehlzeiten:
           $ref: '#/components/schemas/Zaehlzeitregister'
+    NominierungLokationsdaten:
+      title: NominierungLokationsdaten
+      type: object
+      properties:
+        lokationsId:
+          type: string
+          description: ID der Lokation
+        lokationsTyp:
+          $ref: '#/components/schemas/Lokationstyp'
+          description: Typ der Lokation
+        rollencodetyp:
+          $ref: '#/components/schemas/Rollencodetyp'
+          description: Rollencodetyp der Lokations-ID
+        startdatum:
+          type: string
+          format: date-time
+          description: Beginn des Gültigkeitszeitraums der Lokationsdaten
+        enddatum:
+          type: string
+          format: date-time
+          description: Ende des Gültigkeitszeitraums der Lokationsdaten
+        mengendaten:
+          type: array
+          items:
+            $ref: '#/components/schemas/NominierungMengendaten'
+          description: Mengendaten der Lokation
+          nullable: true
+    NominierungMengendaten:
+      title: NominierungMengendaten
+      type: object
+      properties:
+        energierichtung:
+          $ref: '#/components/schemas/Energierichtung'
+          description: Energierichtung
+        wert:
+          type: number
+          description: Mengenwert
+        einheit:
+          $ref: '#/components/schemas/Mengeneinheit'
+          description: Einheit des Mengenwerts
+        kapazitaetsart:
+          $ref: '#/components/schemas/Kapazitaetsart'
+          description: Art der Kapazität
+    NominierungPositionsdaten:
+      title: NominierungPositionsdaten
+      type: object
+      properties:
+        positionsnummer:
+          type: integer
+          description: Positionsnummer
+        charakterisierungLieferposition:
+          type: array
+          items:
+            $ref: '#/components/schemas/CharakterisierungLieferposition'
+          description: Charakterisierungen der Lieferposition
+          nullable: true
+        kapazitaetsprodukt:
+          type: array
+          items:
+            $ref: '#/components/schemas/Kapazitaetsprodukt'
+          description: Kapazitätsprodukte
+          nullable: true
+        lokationsdaten:
+          type: array
+          items:
+            $ref: '#/components/schemas/NominierungLokationsdaten'
+          description: Lokationsdaten der Position
+          nullable: true
+        identifikation:
+          type: array
+          items:
+            $ref: '#/components/schemas/Identifikation'
+          description: Identifikationen der Beteiligten
+          nullable: true
     Objectcode:
       title: Objectcode
       type: object
@@ -6058,6 +6389,16 @@ components:
         lokationsbuendelNummer:
           type: integer
           description: lokationsbuendelNummer
+    Optimierungsanteil:
+      title: Optimierungsanteil
+      type: object
+      properties:
+        artOptimierungsanteil:
+          $ref: '#/components/schemas/ArtOptimierungsanteil'
+          description: Art des Optimierungsanteils
+        prozentsatz:
+          type: number
+          description: Prozentsatz des Optimierungsanteils
     PositionsAufAbschlag:
       title: PositionsAufAbschlag
       type: object
@@ -7383,6 +7724,21 @@ components:
         - LS
         - LP
       description: ArtEmobilitaet
+    ArtIdentifikation:
+      title: ArtIdentifikation
+      type: string
+      enum:
+        - VIRTUELLER_HANDELSPUNKT
+        - BILANZKREIS_EXTERN
+        - NETZKONTO_VORGELAGERT
+        - BILANZKREIS
+        - HERKUNFTSBILANZKREIS
+        - ZIELBILANZKREIS
+        - BILANZKREIS_INTERN
+        - NETZKONTO
+        - NETZBETREIBER
+        - NETZKONTO_NACHGELAGERT
+      description: Art der Identifikation
     ArtikelIdTyp:
       title: ArtikelIdTyp
       type: string
@@ -7392,6 +7748,14 @@ components:
       description: >-
         Liste von Artikel-IDs, z.B. für standardisierte vom BDEW herausgegebene
         Artikel, die im Strommarkt die BDEW-Artikelnummer ablösen
+    ArtOptimierungsanteil:
+      title: ArtOptimierungsanteil
+      type: string
+      enum:
+        - OPTIMIERUNGSANTEIL_WOCHENTAG
+        - OPTIMIERUNGSANTEIL_TEMPERATUR
+        - OPTIMIERUNGSANTEIL_SONSTIGES
+      description: Art des Optimierungsanteils
     AufAbschlagstyp:
       title: AufAbschlagstyp
       type: string
@@ -7703,6 +8067,20 @@ components:
         - VERWENDUNGSZEITRAUM
         - TARIFINFO
         - SUMMENZEITREIHE
+        - BILANZIERUNGSMENGE
+        - NOMINIERUNG
+    CharakterisierungLieferposition:
+      title: CharakterisierungLieferposition
+      type: string
+      enum:
+        - AKZEPTIERT_NB
+        - AKZEPTIERT_BENACHBARTER_NB
+        - VERARBEITET_NB
+        - VERARBEITET_BENACHBARTER_NB
+        - BESTAETIGT
+        - NOMINIERT_EMPFAENGER
+        - NOMINIERT_GESCHAEFTSPARTNER
+      description: Charakterisierung der Lieferposition
     Datenqualitaet:
       title: Datenqualitaet
       type: string
@@ -7836,6 +8214,8 @@ components:
         - GABI_RLMmT
         - GABI_RLMoT
         - GABI_RLMNEV
+        - GABI_SLPANA
+        - GABI_SLPSYN
       description: Fallgruppenzuordnung
     FehlerCode:
       title: FehlerCode
@@ -8192,6 +8572,28 @@ components:
         - FUNKTIONEN
         - VERBRAUCH_UEBER_SLP_GRENZE_FUNKTIONSBEZOGEN_WEITERE_BERECHNUNG_ALS_LGK
       description: Auflistung der verschiedenen Berechnungsmethoden für ein Preisblatt
+    Kapazitaetsart:
+      title: Kapazitaetsart
+      type: string
+      enum:
+        - UNTERBRECHBARE_KAPAZITAET
+        - FESTE_KAPAZITAET_OHNE_DAY_AHEAD
+        - FESTE_DAY_AHEAD_KAPAZITAET
+        - UNTERE_GRENZE_RENOMINIERUNGSBESCHRAENKUNG
+        - OBERE_GRENZE_RENOMINIERUNGSBESCHRAENKUNG
+      description: Art der Kapazität
+    Kapazitaetsprodukt:
+      title: Kapazitaetsprodukt
+      type: string
+      enum:
+        - SUMME_FESTE_KAPAZITAETSPRODUKTE
+        - FREI_ZUORDENBARE_KAPAZITAET
+        - BEDINGT_FEST_FREI_ZUORDENBARE_KAPAZITAET
+        - BESCHRAENKT_ZUORDENBARE_KAPAZITAET
+        - DYNAMISCH_ZUORDENBARE_KAPAZITAET
+        - TEMPERATURABHAENGIGE_KAPAZITAET
+        - UNTERBRECHBARE_KAPAZITAET
+      description: Kapazitätsprodukt
     Kommunikationsrolle:
       title: Kommunikationsrolle
       type: string
@@ -8576,6 +8978,8 @@ components:
         - STEUERBARE_RESSOURCE
         - TRANCHE
         - MABIS_ZAEHLPUNKT
+        - MARKTGEBIET
+        - NKP
       description: Gibt an, ob es sich um eine Markt- oder Messlokation handelt
     Lokationszuordnung:
       title: Lokationszuordnung
@@ -8644,9 +9048,62 @@ components:
         - KWT
         - WATT_PRO_QUADRATMETER
         - METER_PRO_SEKUNDE
+        - KWH_H
+        - KWH_D
       description: >-
         Einheit: Messgrößen, die per Messung oder Vorgabe ermittelt werden
         können
+    Mengenspezifikation:
+      title: Mengenspezifikation
+      type: string
+      enum:
+        - SLP_RESTLAST_VORVORTAG
+        - SLP_ALLOKATION_SUMME
+        - SLP_BASISMENGE_SYNTHETISCH_SUMME
+        - BK_TOLERANZ_UEBERTRAGEN
+        - BK_TOLERANZ
+        - BK_TOLERANZ_INKL_UBK
+        - MEHRMENGE
+        - BK_SALDO_UEBERTRAGEN
+        - MINDERMENGE
+        - BK_BRENNWERTDIFFERENZ_RLM_UEBERTRAGEN
+        - BK_UMLAGEMENGE_SLP_UEBERTRAGEN
+        - BK_UMLAGEMENGE_RLM_UEBERTRAGEN
+        - BK_UMLAGEMENGE_KONVERTIERUNG_UEBERTRAGEN
+        - BK_SALDO_ABRECHNUNGSBRENNWERT_UEBERTRAGEN
+        - BK_STUNDENSALDO_KUMULIERT_UEBERTRAGEN
+        - BK_FLEX_UEBERSCHREITUNG_UEBERTRAGEN
+        - BK_UMLAGEMENGE_SPEICHER_UEBERTRAGEN
+        - BK_SALDO
+        - BK_SALDO_INKL_UBK
+        - BK_TOLERANZUEBERSCHREITUNG
+        - BK_TOLERANZUEBERSCHREITUNG_INKL_UBK
+        - BIO_FLEXIBILITAET
+        - BK_SALDO_ABRECHNUNGSBRENNWERT
+        - BK_SALDO_ABRECHNUNGSBRENNWERT_INKL_UBK
+        - BK_UMLAGEMENGE_KONVERTIERUNG_INKL_UBK
+        - BK_KONVERTIERUNG_H_L
+        - BK_KONVERTIERUNG_L_H
+        - NK_SALDO
+        - BIO_SALDO_ENDGUELTIG
+        - BIO_FLEXIBILITAET_MAX
+        - BIO_FLEXIBILITAET_SALDO
+        - BIO_SALDOVORTRAG
+        - BIO_KONVERTIERUNG_H_L
+        - BIO_KONVERTIERUNG_L_H
+        - BK_BRENNWERTDIFFERENZ_RLM
+        - BK_BRENNWERTDIFFERENZ_RLM_INKL_UBK
+        - NK_SALDO_ABRECHNUNGSBRENNWERT
+        - BK_STUNDENSALDO_KUMULIERT
+        - BK_STUNDENSALDO_KUMULIERT_INKL_UBK
+        - BK_FLEX_UEBERSCHREITUNG
+        - BK_FLEX_UEBERSCHREITUNG_INKL_UBK
+        - BK_UMLAGEMENGE_SLP_INKL_UBK
+        - BK_UMLAGEMENGE_RLM_INKL_UBK
+        - BK_SALDO_H_GAS_UEBERTRAGEN
+        - BK_SALDO_L_GAS_UEBERTRAGEN
+        - BK_UMLAGEMENGE_SPEICHER_INKL_UBK
+      description: Spezifikation der Menge
     Mengenumwertertyp:
       title: Mengenumwertertyp
       type: string
@@ -9677,6 +10134,17 @@ components:
         - EEG_UEBERFUEHRUNG_WASSERKRAFT_STANDARDEINSPEISEPROFIL
         - >-
           EEG_UEBERFUEHRUNG_WASSERKRAFT_TAGESPARAMETERABHAENGIGES_EINSPEISEPROFIL
+        - SLPSYN
+        - RLMMT
+        - SLPANA
+        - SONSTIGE_ENTRYSO_EXITSO
+        - RLMNEV
+        - RLMOT
+        - FLUESSIGGASEINSPEISUNG
+        - NETZKOPPLUNGSPUNKT
+        - ENTRY_BIOGAS
+        - ENTRYSP_EXITSP
+        - ENTRY_WASSERSTOFF
     Zone:
       title: Zone
       type: string

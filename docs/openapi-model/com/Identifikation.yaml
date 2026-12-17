@@ -1,0 +1,14 @@
+components:
+  schemas:
+    Identifikation:
+      title: Identifikation
+      type: object
+      properties:
+        artIdentifikation:
+          $ref: >-
+            ../fields/com/Identifikation/artIdentifikation.yaml#/components/schemas/artIdentifikation
+        code:
+          $ref: ../fields/com/Identifikation/code.yaml#/components/schemas/code
+        rollencodetyp:
+          $ref: >-
+            ../fields/com/Identifikation/rollencodetyp.yaml#/components/schemas/rollencodetyp

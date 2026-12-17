@@ -108,6 +108,9 @@
 | [listennummer](#listennummer)                                                                     | `string`  | Optional | cannot be null | [Untitled schema](transaktionsdaten-properties-listennummer.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Transaktionsdaten.schema.json#/properties/listennummer")                                                                     |
 | [profilbeschreibung](#profilbeschreibung)                                                         | `string`  | Optional | cannot be null | [Untitled schema](transaktionsdaten-properties-profilbeschreibung.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Transaktionsdaten.schema.json#/properties/profilbeschreibung")                                                         |
 | [allokationslisteFertigstellungsdatum](#allokationslistefertigstellungsdatum)                     | `string`  | Optional | cannot be null | [Untitled schema](transaktionsdaten-properties-allokationslistefertigstellungsdatum.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Transaktionsdaten.schema.json#/properties/allokationslisteFertigstellungsdatum")                     |
+| [clearingnummer](#clearingnummer)                                                                 | `string`  | Optional | cannot be null | [Untitled schema](transaktionsdaten-properties-clearingnummer.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Transaktionsdaten.schema.json#/properties/clearingnummer")                                                                 |
+| [referenzNominierung](#referenznominierung)                                                       | `string`  | Optional | cannot be null | [Untitled schema](transaktionsdaten-properties-referenznominierung.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Transaktionsdaten.schema.json#/properties/referenzNominierung")                                                       |
+| [bearbeitungszeitpunkt](#bearbeitungszeitpunkt)                                                   | `string`  | Optional | cannot be null | [Untitled schema](transaktionsdaten-properties-bearbeitungszeitpunkt.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Transaktionsdaten.schema.json#/properties/bearbeitungszeitpunkt")                                                   |
 
 ## datenaustauschreferenz
 
@@ -1327,6 +1330,8 @@ Gibt an, ob es sich um eine Markt- oder Messlokation handelt
 | `"STEUERBARE_RESSOURCE"` |             |
 | `"TRANCHE"`              |             |
 | `"MABIS_ZAEHLPUNKT"`     |             |
+| `"MARKTGEBIET"`          |             |
+| `"NKP"`                  |             |
 
 ## referenzMalo
 
@@ -2095,5 +2100,63 @@ Fertigstellungsdatum der Allokationsliste
 `string`
 
 ### allokationslisteFertigstellungsdatum Constraints
+
+**date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")
+
+## clearingnummer
+
+Clearingnummer
+
+`clearingnummer`
+
+*   is optional
+
+*   Type: `string`
+
+*   cannot be null
+
+*   defined in: [Untitled schema](transaktionsdaten-properties-clearingnummer.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Transaktionsdaten.schema.json#/properties/clearingnummer")
+
+### clearingnummer Type
+
+`string`
+
+## referenzNominierung
+
+Referenz auf die Nominierung
+
+`referenzNominierung`
+
+*   is optional
+
+*   Type: `string`
+
+*   cannot be null
+
+*   defined in: [Untitled schema](transaktionsdaten-properties-referenznominierung.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Transaktionsdaten.schema.json#/properties/referenzNominierung")
+
+### referenzNominierung Type
+
+`string`
+
+## bearbeitungszeitpunkt
+
+Bearbeitungszeitpunkt
+
+`bearbeitungszeitpunkt`
+
+*   is optional
+
+*   Type: `string`
+
+*   cannot be null
+
+*   defined in: [Untitled schema](transaktionsdaten-properties-bearbeitungszeitpunkt.md "https://raw.githubusercontent.com/conuti-gmbh/bo4e-schema/master/schemas/v1/cdoc/Transaktionsdaten.schema.json#/properties/bearbeitungszeitpunkt")
+
+### bearbeitungszeitpunkt Type
+
+`string`
+
+### bearbeitungszeitpunkt Constraints
 
 **date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")

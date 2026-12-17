@@ -1,0 +1,5 @@
+components:
+  schemas:
+    tagesband:
+      type: boolean
+      description: Gibt an, ob die Menge als Tagesband geliefert wird

@@ -1,0 +1,9 @@
+components:
+  schemas:
+    mengendaten:
+      type: array
+      items:
+        $ref: >-
+          ../../../com/BilanzierungsmengeMengendaten.yaml#/components/schemas/BilanzierungsmengeMengendaten
+      description: Mengendaten der Lokation
+      nullable: true

@@ -1,0 +1,3 @@
+## prozentsatz Type
+
+`number`

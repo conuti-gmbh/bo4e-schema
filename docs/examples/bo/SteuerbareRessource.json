@@ -1,259 +1,259 @@
 {
   "boTyp": "STEUERBARE_RESSOURCE",
   "versionStruktur": "1",
-  "ressourcenId": "18932660906",
-  "sparte": "STROM",
-  "lokationszuordnung": "ENDET",
-  "konfigurationsprodukt": "laborum est adipisicing",
-  "steuerkanal": "AN_AUS",
-  "produktdatenRelevanteRolle": "MDL",
+  "ressourcenId": "96746555895",
+  "sparte": "WASSER",
+  "lokationszuordnung": "BEGINNT",
+  "konfigurationsprodukt": "velit",
+  "steuerkanal": "GESTUFT",
+  "produktdatenRelevanteRolle": "KUNDE-SELBST-NN",
   "auftraggebenderMarktpartner": {
     "boTyp": "MARKTTEILNEHMER",
     "versionStruktur": "1",
-    "geschaeftspartnerrolle": "LIEFERANT",
-    "anrede": "Dr.",
-    "name1": "De",
-    "name2": "Rocco",
-    "name3": "anim commodo",
-    "name4": "irure reprehenderit",
+    "geschaeftspartnerrolle": "INTERESSENT",
+    "anrede": "Frau",
+    "name1": "Scheer",
+    "name2": "Dario",
+    "name3": "dolore et mollit",
+    "name4": "pariatur laboris",
     "partneradresse": {
-      "postleitzahl": "48190",
-      "ort": "Friedascheid",
-      "strasse": "Bohofsweg",
-      "hausnummer": "8",
-      "postfach": "dolor elit",
-      "adresszusatz": "ipsum dolor labore in",
-      "coErgaenzung": "incididunt elit ut",
-      "landescode": "NR",
-      "ortsteil": "Mannheim",
+      "postleitzahl": "00736",
+      "ort": "Ost Konstantinscheid",
+      "strasse": "Ulrichstr.",
+      "hausnummer": "40a",
+      "postfach": "proident Ut",
+      "adresszusatz": "qui aute ad",
+      "coErgaenzung": "tempor est",
+      "landescode": "AW",
+      "ortsteil": "Friedrichshafen",
       "zusatzInformation": {
-        "zusatz1": "ex sint exercitation",
-        "zusatz2": "elit sunt ut mollit",
-        "zusatz3": "et",
-        "zusatz4": "do est cupidatat",
-        "zusatz5": "commodo non et"
+        "zusatz1": "proident aliquip Excepteur et voluptate",
+        "zusatz2": "irure occaecat",
+        "zusatz3": "magna irure pariatur elit",
+        "zusatz4": "amet incididunt",
+        "zusatz5": "dolor"
       }
     },
     "gewerbekennzeichnung": false,
-    "externeKundenummerLieferant": "laboris cillum",
-    "marktrolle": "UBA",
-    "rollencodenummer": "186676391",
-    "rollencodetyp": "GS1",
-    "umsatzsteuerId": "DE111001100",
-    "steuernummer": "069728823",
+    "externeKundenummerLieferant": "in eiusmod",
+    "marktrolle": "KN",
+    "rollencodenummer": "813292690",
+    "rollencodetyp": "BDEW",
+    "umsatzsteuerId": "DE111001001",
+    "steuernummer": "513955836",
     "ansprechpartner": {
       "boTyp": "ANSPRECHPARTNER",
       "versionStruktur": "1",
-      "nachname": "Ihly",
-      "eMailAdresse": "Tobias.Feld@gmail.com",
+      "nachname": "Dietrich",
+      "eMailAdresse": "Timo65@gmail.com",
       "rufnummern": [
         {
-          "nummerntyp": "FAX_DURCHWAHL",
-          "rufnummer": "(0786) 120948217"
+          "nummerntyp": "MOBIL_NUMMER",
+          "rufnummer": "+49-4308-87155011"
         }
       ]
     },
-    "makoadresse": "occaecat",
-    "downloadlinkZertifikat": "https://gutherzig-haut.com/",
-    "amtsgericht": "Charleenland",
-    "hrnummer": "395888",
-    "website": "https://feinfuhlig-blei.de/",
-    "faxnummer": "(0033) 932803364",
-    "kommunikationsrolle": "KUENDIGUNGSPROZESSE",
+    "makoadresse": "aliqua dolor Excepteur esse proident",
+    "downloadlinkZertifikat": "https://wohlverdient-sonnensystem.org",
+    "amtsgericht": "Dortmund",
+    "hrnummer": "459573",
+    "website": "https://leichtfussig-zeit.de",
+    "faxnummer": "(06994) 3532255",
+    "kommunikationsrolle": "BILANZIERUNGSPROZESSE",
     "weiterverpflichtet": false,
     "kommunikationsparameter": {
       "zieladresse": {
-        "zieladresse1": "in Lorem",
-        "zieladresse2": "dolore dolor labore commodo ullamco",
-        "zieladresse3": "Excepteur non fugiat et sint",
-        "zieladresse4": "magna anim sit",
-        "zieladresse5": "incididunt velit"
+        "zieladresse1": "Ut irure eiusmod do deserunt",
+        "zieladresse2": "incididunt",
+        "zieladresse3": "ullamco sunt",
+        "zieladresse4": "ea sed",
+        "zieladresse5": "sed sint laborum"
       },
       "zertifikatsAussteller": {
-        "zertifikatsAussteller1": "mollit adipisicing tempor",
-        "zertifikatsAussteller2": "culpa quis aliquip consequat incididunt",
-        "zertifikatsAussteller3": "esse sint",
-        "zertifikatsAussteller4": "voluptate minim dolore",
-        "zertifikatsAussteller5": "cillum deserunt nostrud consectetur"
+        "zertifikatsAussteller1": "laborum minim magna Excepteur",
+        "zertifikatsAussteller2": "nostrud deserunt ex pariatur",
+        "zertifikatsAussteller3": "aliqua in",
+        "zertifikatsAussteller4": "nisi esse nostrud quis",
+        "zertifikatsAussteller5": "officia ipsum"
       },
       "zertifikatsNutzer": {
-        "zertifikatsNutzer1": "pariatur irure consectetur cillum sed",
-        "zertifikatsNutzer2": "tempor Ut magna elit ea",
-        "zertifikatsNutzer3": "minim aliquip",
-        "zertifikatsNutzer4": "proident ullamco",
-        "zertifikatsNutzer5": "aliqua in consequat fugiat occaecat"
+        "zertifikatsNutzer1": "commodo reprehenderit magna enim",
+        "zertifikatsNutzer2": "in cupidatat deserunt nostrud",
+        "zertifikatsNutzer3": "quis",
+        "zertifikatsNutzer4": "minim",
+        "zertifikatsNutzer5": "irure dolore enim"
       }
     },
-    "messstellenbetreiberEigenschaft": "AUFFANGMESSSTELLENBETREIBER",
+    "messstellenbetreiberEigenschaft": "GRUNDZUSTAENDIGER_MESSSTELLENBETREIBER",
     "bankverbindung": [
       {
-        "verwendungszweck": "BV_ZAHLUNG_MSB_ABRECHNNUNG",
-        "iban": "GL5400450066230632",
-        "kontoinhaber": "Joris Kreutz",
-        "bic": "MTXEIO5J",
-        "kreditinstitut": "Holinski, Malkus und Schulze"
+        "verwendungszweck": "BV_ZAHLUNG_NNA",
+        "iban": "AZ38IHHA70500261003065482117",
+        "kontoinhaber": "Josefine Sarvari",
+        "bic": "MHYECM0UIJ1",
+        "kreditinstitut": "Loogen-Kühnemund"
       }
     ],
     "erreichbarkeit": [
       {
         "verfuegbarkeit": "MONTAG",
-        "zeit": "officia quis consectetur"
+        "zeit": "ad est dolor Lorem labore"
       }
     ],
-    "ipAdresse": "3c4d:24eb:482d:b5ae:9da9:9d8a:7ccc:3e1e",
+    "ipAdresse": "198.192.5.103",
     "ipRange": {
-      "untereGrenze": "23.24.37.189",
-      "obereGrenze": "1ddc:68af:8a3e:b6fe:fdbf:9966:3410:fd05"
+      "untereGrenze": "38.135.207.50",
+      "obereGrenze": "41.105.147.248"
     },
-    "zuordnungVon": "1891-02-13T03:50:32.0Z",
-    "zuordnungBis": "1911-06-08T14:50:33.0Z",
-    "bilanzkreis": "dolore incididunt",
-    "verwendungszweckBilanzkreis": "SONSTIGE_ERZEUGENDE_MARKTLOKATION",
+    "zuordnungVon": "1925-01-04T02:14:48.0Z",
+    "zuordnungBis": "1958-08-26T10:48:55.0Z",
+    "bilanzkreis": "aliqua nisi occaecat",
+    "verwendungszweckBilanzkreis": "VERBRAUCHENDE_MARKTLOKATION",
     "bilanzkreise": [
       {
         "boTyp": "BILANZKREIS",
         "versionStruktur": "1",
-        "bezeichnung": "commodo anim pariatur Duis laborum",
-        "prioritaet": 6,
+        "bezeichnung": "exercitation incididunt",
+        "prioritaet": 5,
         "verwendungszweckBilanzkreis": "SONSTIGE_ERZEUGENDE_MARKTLOKATION"
       }
     ]
   },
   "zugeordneteDefinition": {
-    "schaltzeitdefinition": "Excepteur Lorem labore culpa in",
-    "leistungskurvendefinition": "velit reprehenderit minim non"
+    "schaltzeitdefinition": "qui nisi",
+    "leistungskurvendefinition": "consequat laboris enim non"
   },
   "marktrollen": [
     {
       "boTyp": "MARKTTEILNEHMER",
       "versionStruktur": "1",
-      "geschaeftspartnerrolle": "KORRESPONDENZEMPFAENGER",
-      "anrede": "Herr",
-      "name1": "Banse",
-      "name2": "Lucas",
-      "name3": "velit Excepteur aliqua anim",
-      "name4": "Duis",
+      "geschaeftspartnerrolle": "MARKTPARTNER",
+      "anrede": "Dr.",
+      "name1": "Bethke",
+      "name2": "Penelope",
+      "name3": "anim",
+      "name4": "in",
       "partneradresse": {
-        "postleitzahl": "88952",
-        "ort": "Bad Joanaburg",
-        "strasse": "Zündhütchenweg",
-        "hausnummer": "83a",
-        "postfach": "sed ex fugiat mollit",
-        "adresszusatz": "dolor",
-        "coErgaenzung": "incididunt dolor ut",
-        "landescode": "TJ",
-        "ortsteil": "Heidelberg",
+        "postleitzahl": "48508",
+        "ort": "Terheidenstadt",
+        "strasse": "Jenaer Str.",
+        "hausnummer": "9",
+        "postfach": "id minim",
+        "adresszusatz": "proident dolor",
+        "coErgaenzung": "mollit Duis ea",
+        "landescode": "AC",
+        "ortsteil": "Langscheid",
         "zusatzInformation": {
-          "zusatz1": "ad dolor",
-          "zusatz2": "exercitation aliquip dolor do",
-          "zusatz3": "officia pariatur eu in",
-          "zusatz4": "veniam",
-          "zusatz5": "adipisicing pariatur et do non"
+          "zusatz1": "amet ipsum Ut consequat",
+          "zusatz2": "irure culpa incididunt ut",
+          "zusatz3": "sed",
+          "zusatz4": "sit voluptate",
+          "zusatz5": "in incididunt exercitation laboris tempor"
         }
       },
       "gewerbekennzeichnung": false,
-      "externeKundenummerLieferant": "adipisicing quis",
-      "marktrolle": "KUNDE-SELBST-NN",
-      "rollencodenummer": "426847843",
-      "rollencodetyp": "BDEW",
-      "umsatzsteuerId": "DE001111111",
-      "steuernummer": "266469356",
+      "externeKundenummerLieferant": "in exercitation dolore laborum",
+      "marktrolle": "MSB",
+      "rollencodenummer": "195844414",
+      "rollencodetyp": "DVGW",
+      "umsatzsteuerId": "DE010001010",
+      "steuernummer": "345353673",
       "ansprechpartner": {
         "boTyp": "ANSPRECHPARTNER",
         "versionStruktur": "1",
-        "nachname": "Nau",
-        "eMailAdresse": "Mariella94@yahoo.com",
+        "nachname": "Frantz",
+        "eMailAdresse": "Elanur62@yahoo.com",
         "rufnummern": [
           {
-            "nummerntyp": "ABTEILUNGFAX",
-            "rufnummer": "(0585) 316039497"
+            "nummerntyp": "FAX_ZENTRALE",
+            "rufnummer": "+49-359-2858756"
           }
         ]
       },
-      "makoadresse": "dolor reprehenderit non",
-      "downloadlinkZertifikat": "https://zerbrechlich-sekunde.name",
-      "amtsgericht": "Maikeland",
-      "hrnummer": "808997",
-      "website": "https://liebenswurdig-theater.org/",
-      "faxnummer": "(01001) 9211982",
+      "makoadresse": "do adipisicing eiusmod",
+      "downloadlinkZertifikat": "https://weltoffen-frieden.ch/",
+      "amtsgericht": "Korbinianland",
+      "hrnummer": "755297",
+      "website": "https://y-formig-penis.org",
+      "faxnummer": "+49-307-6237691",
       "kommunikationsrolle": "MMMA_PROZESSE",
       "weiterverpflichtet": true,
       "kommunikationsparameter": {
         "zieladresse": {
-          "zieladresse1": "labore consequat",
-          "zieladresse2": "adipisicing",
-          "zieladresse3": "aliqua",
-          "zieladresse4": "aute adipisicing ullamco mollit",
-          "zieladresse5": "Lorem cupidatat nostrud"
+          "zieladresse1": "cillum nostrud minim amet ullamco",
+          "zieladresse2": "reprehenderit aliquip sint",
+          "zieladresse3": "mollit sit ullamco",
+          "zieladresse4": "Lorem quis",
+          "zieladresse5": "incididunt officia do sit ullamco"
         },
         "zertifikatsAussteller": {
-          "zertifikatsAussteller1": "proident laboris nisi sit elit",
-          "zertifikatsAussteller2": "reprehenderit eu in",
-          "zertifikatsAussteller3": "sit dolor commodo",
-          "zertifikatsAussteller4": "deserunt ex dolore esse",
-          "zertifikatsAussteller5": "sint exercitation"
+          "zertifikatsAussteller1": "Ut",
+          "zertifikatsAussteller2": "consectetur ullamco amet mollit anim",
+          "zertifikatsAussteller3": "deserunt ullamco exercitation ex",
+          "zertifikatsAussteller4": "nisi est",
+          "zertifikatsAussteller5": "nostrud"
         },
         "zertifikatsNutzer": {
-          "zertifikatsNutzer1": "dolore",
-          "zertifikatsNutzer2": "pariatur",
-          "zertifikatsNutzer3": "Duis quis eiusmod",
-          "zertifikatsNutzer4": "reprehenderit mollit ut in sed",
-          "zertifikatsNutzer5": "consectetur in amet culpa anim"
+          "zertifikatsNutzer1": "proident",
+          "zertifikatsNutzer2": "consequat commodo aute culpa",
+          "zertifikatsNutzer3": "consectetur fugiat do",
+          "zertifikatsNutzer4": "ea sint aliquip",
+          "zertifikatsNutzer5": "ad aliquip velit"
         }
       },
-      "messstellenbetreiberEigenschaft": "AUFFANGMESSSTELLENBETREIBER",
+      "messstellenbetreiberEigenschaft": "WETTBEWERBLICHER_MESSSTELLENBETREIBER",
       "bankverbindung": [
         {
-          "verwendungszweck": "BV_SONSTIGE",
-          "iban": "CR78162800371004600911",
-          "kontoinhaber": "Pepe Jerschabek",
-          "bic": "FNELFRQUQYV",
-          "kreditinstitut": "Roecker AG"
+          "verwendungszweck": "BV_ZAHLUNG_MSB_ABRECHNNUNG",
+          "iban": "AL44038004718MCM011F92571783",
+          "kontoinhaber": "Medine Koha",
+          "bic": "OHHPLTI6",
+          "kreditinstitut": "Hohn AG"
         }
       ],
       "erreichbarkeit": [
         {
-          "verfuegbarkeit": "MONTAG",
-          "zeit": "ad"
+          "verfuegbarkeit": "DIENSTAG",
+          "zeit": "veniam officia Excepteur"
         }
       ],
-      "ipAdresse": "159.75.173.217",
+      "ipAdresse": "178.103.139.175",
       "ipRange": {
-        "untereGrenze": "bafd:9e7b:fb7f:e98f:bb85:91ed:aa0c:7de1",
-        "obereGrenze": "dd03:aa5a:83ef:43bb:fecf:eece:937f:a0b0"
+        "untereGrenze": "5bdd:f06b:ceeb:bdda:4a8c:adde:7ac9:4b1b",
+        "obereGrenze": "113.123.127.140"
       },
-      "zuordnungVon": "1962-07-29T11:56:35.0Z",
-      "zuordnungBis": "1942-05-02T10:25:24.0Z",
-      "bilanzkreis": "Ut amet exercitation reprehenderit qui",
-      "verwendungszweckBilanzkreis": "SONSTIGE_ERZEUGENDE_MARKTLOKATION",
+      "zuordnungVon": "1894-02-27T16:52:43.0Z",
+      "zuordnungBis": "1940-01-24T07:07:58.0Z",
+      "bilanzkreis": "eu",
+      "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_KWKG",
       "bilanzkreise": [
         {
           "boTyp": "BILANZKREIS",
           "versionStruktur": "1",
-          "bezeichnung": "quis",
-          "prioritaet": 3,
-          "verwendungszweckBilanzkreis": "VERBRAUCHENDE_MARKTLOKATION"
+          "bezeichnung": "ut nostrud",
+          "prioritaet": 6,
+          "verwendungszweckBilanzkreis": "ERZEUGENDE_MARKTLOKATION_EEG"
         }
       ]
     }
   ],
-  "datenqualitaet": "GUELTIGE_DATEN",
+  "datenqualitaet": "DIFFERENZ_IM_SYSTEM_VORHANDENE_DATEN",
   "gueltigkeitszeitraum": {
-    "zeiteinheit": "VIERTEL_STUNDE",
+    "zeiteinheit": "TAG",
     "dauer": 7,
-    "startdatum": "1910-07-18T04:11:43.0Z",
-    "enddatum": "1897-11-01T10:53:38.0Z",
-    "einheit": "SEKUNDE",
-    "ableseZeitraum": "058359",
-    "abrechnungsZeitraum": "564537",
-    "zeitraumText": "tempor non sunt magna",
-    "zeitraumId": 4
+    "startdatum": "1935-01-20T17:09:20.0Z",
+    "enddatum": "1904-07-18T07:46:55.0Z",
+    "einheit": "TAG",
+    "ableseZeitraum": "695889",
+    "abrechnungsZeitraum": "885719",
+    "zeitraumText": "magna",
+    "zeitraumId": 7
   },
   "erforderlicheProdukte": [
     {
-      "produktCode": "CODE_010110",
-      "codeProdukteigenschaft": "CODE_100011",
-      "wertedetails": "459791"
+      "produktCode": "CODE_001100",
+      "codeProdukteigenschaft": "CODE_010010",
+      "wertedetails": "921444"
     }
   ],
   "keinKonfigurationsprodukt": true

@@ -1,0 +1,9 @@
+components:
+  schemas:
+    charakterisierungLieferposition:
+      type: array
+      items:
+        $ref: >-
+          ../../../enum/CharakterisierungLieferposition.yaml#/components/schemas/CharakterisierungLieferposition
+      description: Charakterisierungen der Lieferposition
+      nullable: true

@@ -1,0 +1,50 @@
+{
+  "boTyp": "NOMINIERUNG",
+  "versionStruktur": "1",
+  "gueltigkeitszeitspanne": {
+    "zeiteinheit": "TAG",
+    "dauer": 8,
+    "startdatum": "1960-01-17T02:39:36.0Z",
+    "enddatum": "1913-09-18T13:08:37.0Z",
+    "einheit": "QUARTAL",
+    "ableseZeitraum": "182197",
+    "abrechnungsZeitraum": "800900",
+    "zeitraumText": "sed",
+    "zeitraumId": 1
+  },
+  "positionsdaten": [
+    {
+      "positionsnummer": 49451410,
+      "charakterisierungLieferposition": [
+        "BESTAETIGT"
+      ],
+      "kapazitaetsprodukt": [
+        "TEMPERATURABHAENGIGE_KAPAZITAET"
+      ],
+      "lokationsdaten": [
+        {
+          "lokationsId": "labore consectetur in aliquip deserunt",
+          "lokationsTyp": "STEUERBARE_RESSOURCE",
+          "rollencodetyp": "DVGW",
+          "startdatum": "1935-05-03T10:34:35.0Z",
+          "enddatum": "1908-01-18T14:20:49.0Z",
+          "mengendaten": [
+            {
+              "energierichtung": "EINSP",
+              "wert": 28607340.201146185,
+              "einheit": "KUBIKMETER",
+              "kapazitaetsart": "FESTE_KAPAZITAET_OHNE_DAY_AHEAD"
+            }
+          ]
+        }
+      ],
+      "identifikation": [
+        {
+          "artIdentifikation": "BILANZKREIS",
+          "code": "officia cillum exercitation proident",
+          "rollencodetyp": "BDEW"
+        }
+      ]
+    }
+  ]
+}

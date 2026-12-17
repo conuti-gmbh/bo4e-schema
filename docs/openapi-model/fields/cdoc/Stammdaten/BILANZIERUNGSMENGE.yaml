@@ -1,0 +1,7 @@
+components:
+  schemas:
+    BILANZIERUNGSMENGE:
+      type: array
+      items:
+        $ref: >-
+          ../../../bo/Bilanzierungsmenge.yaml#/components/schemas/Bilanzierungsmenge

@@ -1,0 +1,5 @@
+components:
+  schemas:
+    kapazitaetsart:
+      $ref: ../../../enum/Kapazitaetsart.yaml#/components/schemas/Kapazitaetsart
+      description: Art der Kapazität

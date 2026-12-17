@@ -1,22 +1,22 @@
 {
   "boTyp": "HANDELSUNSTIMMIGKEIT",
   "versionStruktur": "1",
-  "nummer": "823817",
-  "typ": "LIEFERSCHEIN_GRUND_ARBEITSPREIS",
+  "nummer": "236155",
+  "typ": "HANDELSRECHNUNG",
   "begruendung": {
-    "richtigkeit": "ORDERS",
-    "referenzDar": "DAR111111",
-    "referenznummer": "REF110010",
-    "bestaetigungDar": "DAR111100",
-    "anerkennungsmeldung": "ex",
-    "grund": "RECHNUNG_KORREKT_A11",
-    "hinweis": "ea pariatur magna qui voluptate",
+    "richtigkeit": "UTILMD",
+    "referenzDar": "DAR000110",
+    "referenznummer": "REF000010",
+    "bestaetigungDar": "DAR001000",
+    "anerkennungsmeldung": "anim ullamco",
+    "grund": "GUELTIGES_PREISBLATT_BLINDARBEIT_VERSENDET",
+    "hinweis": "est in ut irure adipisicing",
     "referenzen": [
-      "REF100100"
+      "REF010011"
     ]
   },
   "zuZahlen": {
-    "wert": 6.5,
-    "waehrung": "Ut eiusmod Duis adipisicing dolore"
+    "wert": 4.75,
+    "waehrung": "enim reprehenderit"
   }
 }

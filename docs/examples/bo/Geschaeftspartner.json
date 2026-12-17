@@ -1,45 +1,45 @@
 {
   "boTyp": "GESCHAEFTSPARTNER",
   "versionStruktur": "1",
-  "anrede": "Prof. Dr.",
-  "name1": "Swillims",
-  "name2": "Sönke",
-  "name3": "amet sunt do in ad",
-  "name4": "nostrud velit incididunt pariatur elit",
-  "umsatzsteuerId": "DE100110011",
-  "glaeubigerId": "228878",
-  "emailAdresse": "Till.Meloni82@gmail.com",
-  "website": "https://sachlich-klinge.net",
+  "anrede": "Dr.",
+  "name1": "Friedmann",
+  "name2": "Samuel",
+  "name3": "dolor nostrud ex aute",
+  "name4": "eiusmod do in nostrud",
+  "umsatzsteuerId": "DE110100010",
+  "glaeubigerId": "148853",
+  "emailAdresse": "Aliyah15@hotmail.com",
+  "website": "https://ausgelassen-sekunde.ch/",
   "gewerbekennzeichnung": true,
-  "hrnummer": "979691",
-  "amtsgericht": "Loganland",
+  "hrnummer": "936735",
+  "amtsgericht": "Michellescheid",
   "partneradresse": {
-    "postleitzahl": "95804",
-    "ort": "Süd Andrea",
-    "strasse": "Karl-Krekeler-Str.",
-    "hausnummer": "90b",
-    "postfach": "anim ad",
-    "adresszusatz": "id",
-    "coErgaenzung": "incididunt sed",
-    "landescode": "MX",
-    "ortsteil": "Scharfscheid",
+    "postleitzahl": "63867",
+    "ort": "Nord Andreaburg",
+    "strasse": "Peschstr.",
+    "hausnummer": "33c",
+    "postfach": "sed ea eiusmod",
+    "adresszusatz": "nulla",
+    "coErgaenzung": "nulla dolore do",
+    "landescode": "SE",
+    "ortsteil": "Doriandorf",
     "zusatzInformation": {
-      "zusatz1": "reprehenderit",
-      "zusatz2": "esse",
-      "zusatz3": "elit est fugiat aliquip",
-      "zusatz4": "Excepteur",
-      "zusatz5": "proident velit ut dolore non"
+      "zusatz1": "exercitation enim aliquip",
+      "zusatz2": "anim deserunt sed esse",
+      "zusatz3": "amet sint esse irure sunt",
+      "zusatz4": "enim mollit commodo sint dolore",
+      "zusatz5": "tempor consectetur adipisicing"
     }
   },
-  "externeKundenummerLieferant": "776043",
+  "externeKundenummerLieferant": "250694",
   "externeReferenzen": [
     {
-      "exRefName": "Kundennummer beim Lieferanten",
-      "exRefWert": "0204977622"
+      "exRefName": "Kundennummer beim Altlieferanten",
+      "exRefWert": "2340194706"
     }
   ],
   "geschaeftspartnerrolle": [
-    "HAUSVERWALTER"
+    "KORRESPONDENZEMPFAENGER"
   ],
   "kontaktweg": [
     "E_MAIL"
@@ -47,12 +47,12 @@
   "ansprechpartner": {
     "boTyp": "ANSPRECHPARTNER",
     "versionStruktur": "1",
-    "nachname": "Uibel",
-    "eMailAdresse": "Jessy.Riester@yahoo.com",
+    "nachname": "Schwerdtner",
+    "eMailAdresse": "Rasmus57@hotmail.com",
     "rufnummern": [
       {
-        "nummerntyp": "SAMMELFAX",
-        "rufnummer": "+49-4627-83460179"
+        "nummerntyp": "RUF_DURCHWAHL",
+        "rufnummer": "(04958) 8609145"
       }
     ]
   }

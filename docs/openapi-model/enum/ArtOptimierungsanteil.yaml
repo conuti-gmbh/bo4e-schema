@@ -1,0 +1,10 @@
+components:
+  schemas:
+    ArtOptimierungsanteil:
+      title: ArtOptimierungsanteil
+      type: string
+      enum:
+        - OPTIMIERUNGSANTEIL_WOCHENTAG
+        - OPTIMIERUNGSANTEIL_TEMPERATUR
+        - OPTIMIERUNGSANTEIL_SONSTIGES
+      description: Art des Optimierungsanteils

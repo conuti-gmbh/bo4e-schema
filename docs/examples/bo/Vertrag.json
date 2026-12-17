@@ -1,147 +1,147 @@
 {
   "boTyp": "VERTRAG",
   "versionStruktur": "1",
-  "sparte": "WASSER",
-  "vertragsart": "exercitation mollit quis",
-  "vertragsnummer": "occaecat consectetur",
-  "beschreibung": "consequat in",
-  "lokationsId": "01281558107",
-  "lokationsTyp": "MABIS_ZAEHLPUNKT",
-  "vertragsstatus": "WIDERRUFEN",
-  "vertragsbeginn": "1969-03-26T23:56:27.0Z",
-  "vertragsende": "1901-07-17T20:46:22.0Z",
-  "gemeinderabatt": 10,
+  "sparte": "NAHWAERME",
+  "vertragsart": "irure sit ut est esse",
+  "vertragsnummer": "tempor in est ut velit",
+  "beschreibung": "ut aliqua nulla",
+  "lokationsId": "40988674905",
+  "lokationsTyp": "MELO",
+  "vertragsstatus": "AKTIV",
+  "vertragsbeginn": "1960-07-03T19:36:52.0Z",
+  "vertragsende": "1942-01-12T15:12:46.0Z",
+  "gemeinderabatt": 14,
   "vertragskonditionen": {
-    "netznutzungszahler": "LIEFERANT",
+    "netznutzungszahler": "KUNDE",
     "netznutzungsvertrag": "LIEFERANTEN_NB",
     "netznutzungsabrechnung": {
-      "zeiteinheit": "HALBJAHR",
-      "dauer": 1,
-      "startdatum": "1948-11-28T06:11:57.0Z",
-      "enddatum": "1934-06-27T16:15:29.0Z",
-      "einheit": "STUNDE",
-      "ableseZeitraum": "574723",
-      "abrechnungsZeitraum": "800119",
-      "zeitraumText": "commodo laborum",
-      "zeitraumId": 3
+      "zeiteinheit": "MONAT",
+      "dauer": 8,
+      "startdatum": "1967-08-14T03:53:36.0Z",
+      "enddatum": "1921-07-07T17:22:35.0Z",
+      "einheit": "MINUTE",
+      "ableseZeitraum": "439199",
+      "abrechnungsZeitraum": "292361",
+      "zeitraumText": "enim consequat",
+      "zeitraumId": 9
     },
-    "beinhaltetSingulaerGenutzteBetriebsmittel": false,
+    "beinhaltetSingulaerGenutzteBetriebsmittel": true,
     "netznutzungsabrechnungsgrundlage": "LIEFERSCHEIN",
-    "netznutzungsabrechnungsvariante": "ARBEITSPREIS_LEISTUNGSPREIS",
-    "haushaltskunde": false,
+    "netznutzungsabrechnungsvariante": "ARBEITSPREIS_GRUNDPREIS",
+    "haushaltskunde": true,
     "abrechnungUeberNna": true,
     "gemeinderabatt": {
-      "wert": 14,
-      "einheit": "velit Duis",
-      "typ": "dolore",
-      "bemessungsgrundlage": 17
+      "wert": 12.75,
+      "einheit": "dolor consequat irure cupidatat",
+      "typ": "proident aliqua",
+      "bemessungsgrundlage": 10
     },
-    "startAbrechnungsjahr": "1913-11-17T10:02:40.0Z",
-    "naechstenetznutzungsabrechnung": "5008",
-    "abrechnungsintervall": 5,
-    "netznutzungsabrechnungIntervall": 3,
+    "startAbrechnungsjahr": "1968-10-05T09:21:15.0Z",
+    "naechstenetznutzungsabrechnung": "8167",
+    "abrechnungsintervall": 2,
+    "netznutzungsabrechnungIntervall": 4,
     "geplanteTurnusablesung": {
-      "zeiteinheit": "VIERTEL_STUNDE",
-      "dauer": 7,
-      "startdatum": "1927-11-19T12:59:39.0Z",
-      "enddatum": "1898-04-15T07:44:01.0Z",
-      "einheit": "HALBJAHR",
-      "ableseZeitraum": "131099",
-      "abrechnungsZeitraum": "858329",
-      "zeitraumText": "consequat in elit",
-      "zeitraumId": 5
+      "zeiteinheit": "TAG",
+      "dauer": 5,
+      "startdatum": "1944-01-24T11:36:35.0Z",
+      "enddatum": "1962-11-06T11:31:38.0Z",
+      "einheit": "MONAT",
+      "ableseZeitraum": "023741",
+      "abrechnungsZeitraum": "830492",
+      "zeitraumText": "elit magna enim deserunt",
+      "zeitraumId": 8
     },
     "beauftragungMsb": "VERTRAGSBEENDIGUNG_MSB",
     "kuendigungsfrist": {
-      "zeiteinheit": "VIERTEL_STUNDE",
-      "dauer": 5,
-      "startdatum": "1919-06-07T12:53:37.0Z",
-      "enddatum": "1933-01-16T12:21:11.0Z",
-      "einheit": "WOCHE",
-      "ableseZeitraum": "018541",
-      "abrechnungsZeitraum": "980268",
-      "zeitraumText": "quis",
-      "zeitraumId": 5
+      "zeiteinheit": "WOCHE",
+      "dauer": 9,
+      "startdatum": "1964-06-02T07:51:58.0Z",
+      "enddatum": "1919-10-23T23:37:53.0Z",
+      "einheit": "MONAT",
+      "ableseZeitraum": "923840",
+      "abrechnungsZeitraum": "421194",
+      "zeitraumText": "veniam",
+      "zeitraumId": 4
     },
     "vertragslaufzeit": {
-      "zeiteinheit": "SEKUNDE",
-      "dauer": 10,
-      "startdatum": "1927-11-04T20:33:35.0Z",
-      "enddatum": "1933-05-27T15:48:21.0Z",
-      "einheit": "WOCHE",
-      "ableseZeitraum": "235672",
-      "abrechnungsZeitraum": "915747",
-      "zeitraumText": "nisi dolore dolore",
+      "zeiteinheit": "TAG",
+      "dauer": 0,
+      "startdatum": "1944-05-31T19:17:27.0Z",
+      "enddatum": "1892-09-13T07:23:49.0Z",
+      "einheit": "SEKUNDE",
+      "ableseZeitraum": "940889",
+      "abrechnungsZeitraum": "652378",
+      "zeitraumText": "nisi qui voluptate aliqua minim",
       "zeitraumId": 8
     },
-    "kuendigungstermin": "laboris enim Ut veniam aliquip",
+    "kuendigungstermin": "dolor minim pariatur cillum",
     "abschlagszyklus": {
-      "zeiteinheit": "HALBJAHR",
-      "dauer": 4,
-      "startdatum": "1931-12-25T11:30:24.0Z",
-      "enddatum": "1916-02-29T12:37:20.0Z",
-      "einheit": "MINUTE",
-      "ableseZeitraum": "438006",
-      "abrechnungsZeitraum": "717605",
-      "zeitraumText": "reprehenderit",
-      "zeitraumId": 7
+      "zeiteinheit": "SEKUNDE",
+      "dauer": 5,
+      "startdatum": "1911-02-15T04:27:24.0Z",
+      "enddatum": "1933-08-22T14:30:35.0Z",
+      "einheit": "JAHR",
+      "ableseZeitraum": "054821",
+      "abrechnungsZeitraum": "184466",
+      "zeitraumText": "nostrud anim incididunt dolor Lorem",
+      "zeitraumId": 6
     },
-    "anzahl_abschlaege": 1,
-    "beschreibung": "Ut",
+    "anzahl_abschlaege": 2,
+    "beschreibung": "reprehenderit dolor qui incididunt non",
     "vertragsverlaengerung": {
-      "zeiteinheit": "MINUTE",
-      "dauer": 2,
-      "startdatum": "1904-06-10T01:08:09.0Z",
-      "enddatum": "1969-08-31T19:01:20.0Z",
-      "einheit": "MINUTE",
-      "ableseZeitraum": "043133",
-      "abrechnungsZeitraum": "499714",
-      "zeitraumText": "voluptate aliqua est",
-      "zeitraumId": 7
+      "zeiteinheit": "HALBJAHR",
+      "dauer": 3,
+      "startdatum": "1968-11-05T04:23:36.0Z",
+      "enddatum": "1944-01-04T14:15:42.0Z",
+      "einheit": "WOCHE",
+      "ableseZeitraum": "783006",
+      "abrechnungsZeitraum": "973863",
+      "zeitraumText": "ad sed veniam Lorem",
+      "zeitraumId": 8
     }
   },
   "korrespondenzpartner": {
     "boTyp": "GESCHAEFTSPARTNER",
     "versionStruktur": "1",
-    "anrede": "Frau",
-    "name1": "Fahner",
-    "name2": "Sarah",
-    "name3": "ipsum",
-    "name4": "nostrud",
-    "umsatzsteuerId": "DE111010100",
-    "glaeubigerId": "883122",
-    "emailAdresse": "Gino53@hotmail.com",
-    "website": "https://hingebungsvoll-entdecker.de",
+    "anrede": "Dr.",
+    "name1": "Ganzmann",
+    "name2": "Carla",
+    "name3": "ipsum deserunt",
+    "name4": "nulla",
+    "umsatzsteuerId": "DE011011000",
+    "glaeubigerId": "443162",
+    "emailAdresse": "Onur24@hotmail.com",
+    "website": "https://ubersinnlich-mathematiker.org/",
     "gewerbekennzeichnung": true,
-    "hrnummer": "776323",
-    "amtsgericht": "Neu Elena",
+    "hrnummer": "105388",
+    "amtsgericht": "Kiel",
     "partneradresse": {
-      "postleitzahl": "21262",
-      "ort": "Arnsberg",
-      "strasse": "Birkenweg",
-      "hausnummer": "7",
-      "postfach": "ea cillum",
-      "adresszusatz": "enim",
-      "coErgaenzung": "voluptate aliquip minim",
-      "landescode": "AR",
-      "ortsteil": "Helenastadt",
+      "postleitzahl": "16804",
+      "ort": "West Lukasburg",
+      "strasse": "Am Kreispark",
+      "hausnummer": "309",
+      "postfach": "minim pariatur reprehenderit adipisicing",
+      "adresszusatz": "qui velit",
+      "coErgaenzung": "eiusmod commodo Excepteur reprehenderit minim",
+      "landescode": "SC",
+      "ortsteil": "Nord Vanessa",
       "zusatzInformation": {
-        "zusatz1": "proident magna tempor aliqua",
-        "zusatz2": "proident nisi veniam consectetur in",
-        "zusatz3": "ea qui culpa pariatur proident",
-        "zusatz4": "dolore cillum ipsum reprehenderit",
-        "zusatz5": "labore in reprehenderit eu occaecat"
+        "zusatz1": "ex labore",
+        "zusatz2": "do ullamco aliqua cillum",
+        "zusatz3": "commodo pariatur Lorem",
+        "zusatz4": "deserunt in aliqua aute ullamco",
+        "zusatz5": "eu consectetur cillum magna"
       }
     },
-    "externeKundenummerLieferant": "794263",
+    "externeKundenummerLieferant": "859825",
     "externeReferenzen": [
       {
-        "exRefName": "Kundennummer beim Lieferanten",
-        "exRefWert": "7483450080"
+        "exRefName": "Kundennummer beim Altlieferanten",
+        "exRefWert": "1582072290"
       }
     ],
     "geschaeftspartnerrolle": [
-      "INTERESSENT"
+      "EIGENTUEMER"
     ],
     "kontaktweg": [
       "TELEFONAT"
@@ -149,72 +149,72 @@
     "ansprechpartner": {
       "boTyp": "ANSPRECHPARTNER",
       "versionStruktur": "1",
-      "nachname": "Ender",
-      "eMailAdresse": "Eliana74@hotmail.com",
+      "nachname": "Klink",
+      "eMailAdresse": "Adriana54@gmail.com",
       "rufnummern": [
         {
-          "nummerntyp": "SAMMELRUF",
-          "rufnummer": "(04552) 9231289"
+          "nummerntyp": "MOBIL_NUMMER",
+          "rufnummer": "+49-952-7827657"
         }
       ]
     }
   },
   "abrechnungUeberNna": true,
-  "datenqualitaet": "INFORMATIVE_DATEN",
+  "datenqualitaet": "GUELTIGE_DATEN",
   "gueltigkeitszeitraum": {
-    "zeiteinheit": "HALBJAHR",
-    "dauer": 4,
-    "startdatum": "1896-10-24T12:25:32.0Z",
-    "enddatum": "1899-08-29T03:50:02.0Z",
-    "einheit": "TAG",
-    "ableseZeitraum": "073849",
-    "abrechnungsZeitraum": "424417",
-    "zeitraumText": "quis eu ipsum sed pariatur",
-    "zeitraumId": 6
+    "zeiteinheit": "SEKUNDE",
+    "dauer": 9,
+    "startdatum": "1942-01-20T01:07:01.0Z",
+    "enddatum": "1957-05-28T01:55:37.0Z",
+    "einheit": "QUARTAL",
+    "ableseZeitraum": "985453",
+    "abrechnungsZeitraum": "395760",
+    "zeitraumText": "et",
+    "zeitraumId": 9
   },
   "vertragspartner1": [
     {
       "boTyp": "GESCHAEFTSPARTNER",
       "versionStruktur": "1",
-      "anrede": "Prof. Dr.",
-      "name1": "Riediger",
-      "name2": "Lian",
-      "name3": "qui Excepteur pariatur in",
-      "name4": "amet aute deserunt",
-      "umsatzsteuerId": "DE000011010",
-      "glaeubigerId": "130298",
-      "emailAdresse": "Kerem_Hoppe4@yahoo.com",
-      "website": "https://ergebnisreich-antike.de/",
+      "anrede": "Dr.",
+      "name1": "Bender",
+      "name2": "Cedric",
+      "name3": "nisi magna",
+      "name4": "elit amet anim",
+      "umsatzsteuerId": "DE000010000",
+      "glaeubigerId": "088392",
+      "emailAdresse": "Furkan39@yahoo.com",
+      "website": "https://beherrscht-milchstrae.de/",
       "gewerbekennzeichnung": false,
-      "hrnummer": "173773",
-      "amtsgericht": "Bad Mauricestadt",
+      "hrnummer": "915773",
+      "amtsgericht": "Ost Niko",
       "partneradresse": {
-        "postleitzahl": "18595",
-        "ort": "Herford",
-        "strasse": "Im Kalkfeld",
-        "hausnummer": "42a",
-        "postfach": "ex enim occaecat",
-        "adresszusatz": "tempor",
-        "coErgaenzung": "Lorem Excepteur",
-        "landescode": "UM",
-        "ortsteil": "Nord Piusland",
+        "postleitzahl": "69012",
+        "ort": "Rosenheim",
+        "strasse": "Hermann-Milde-Str.",
+        "hausnummer": "19a",
+        "postfach": "Duis cupidatat voluptate in",
+        "adresszusatz": "nulla exercitation ut consectetur",
+        "coErgaenzung": "Excepteur incididunt aliquip mollit enim",
+        "landescode": "CS",
+        "ortsteil": "Ost Fatmaland",
         "zusatzInformation": {
-          "zusatz1": "et ut ipsum",
-          "zusatz2": "elit aliqua fugiat laborum",
-          "zusatz3": "culpa est consequat",
-          "zusatz4": "est",
-          "zusatz5": "quis reprehenderit labore non id"
+          "zusatz1": "dolor ut nulla sit",
+          "zusatz2": "adipisicing in dolor sit",
+          "zusatz3": "nisi in",
+          "zusatz4": "eu sint",
+          "zusatz5": "et laborum elit ex in"
         }
       },
-      "externeKundenummerLieferant": "110536",
+      "externeKundenummerLieferant": "696800",
       "externeReferenzen": [
         {
           "exRefName": "Kundennummer beim Altlieferanten",
-          "exRefWert": "0411929787"
+          "exRefWert": "1495792424"
         }
       ],
       "geschaeftspartnerrolle": [
-        "LIEFERANT"
+        "MARKTPARTNER"
       ],
       "kontaktweg": [
         "SMS"
@@ -222,12 +222,12 @@
       "ansprechpartner": {
         "boTyp": "ANSPRECHPARTNER",
         "versionStruktur": "1",
-        "nachname": "Nastvogel",
-        "eMailAdresse": "Maryam.Tidow@yahoo.com",
+        "nachname": "Becker",
+        "eMailAdresse": "Imke31@yahoo.com",
         "rufnummern": [
           {
-            "nummerntyp": "FAX_ZENTRALE",
-            "rufnummer": "(0337) 194731373"
+            "nummerntyp": "MOBIL_NUMMER",
+            "rufnummer": "+49-6088-60722976"
           }
         ]
       }
@@ -238,57 +238,57 @@
       "boTyp": "GESCHAEFTSPARTNER",
       "versionStruktur": "1",
       "anrede": "Herr",
-      "name1": "Klemme",
-      "name2": "Franka",
-      "name3": "sunt",
-      "name4": "eiusmod pariatur fugiat incididunt",
-      "umsatzsteuerId": "DE110010100",
-      "glaeubigerId": "648876",
-      "emailAdresse": "Luka.Weight@yahoo.com",
-      "website": "https://strahlend-liter.de",
-      "gewerbekennzeichnung": false,
-      "hrnummer": "116215",
-      "amtsgericht": "Hürth",
+      "name1": "Biesenbach",
+      "name2": "Jakob",
+      "name3": "ut elit",
+      "name4": "occaecat sit velit mollit",
+      "umsatzsteuerId": "DE101000111",
+      "glaeubigerId": "024262",
+      "emailAdresse": "Kathrin22@gmail.com",
+      "website": "https://feurig-sorghum.name/",
+      "gewerbekennzeichnung": true,
+      "hrnummer": "351399",
+      "amtsgericht": "Heberstreitdorf",
       "partneradresse": {
-        "postleitzahl": "94264",
-        "ort": "Bad Zaraburg",
-        "strasse": "Mendelssohnstr.",
-        "hausnummer": "140",
-        "postfach": "cillum",
-        "adresszusatz": "laborum minim id",
-        "coErgaenzung": "ad reprehenderit",
-        "landescode": "IE",
-        "ortsteil": "Schönherrdorf",
+        "postleitzahl": "21730",
+        "ort": "Stralsund",
+        "strasse": "Quettinger Str.",
+        "hausnummer": "96b",
+        "postfach": "dolore",
+        "adresszusatz": "laboris nostrud sunt sed",
+        "coErgaenzung": "officia eiusmod reprehenderit",
+        "landescode": "SE",
+        "ortsteil": "Ost Baranstadt",
         "zusatzInformation": {
-          "zusatz1": "cupidatat est",
-          "zusatz2": "aliquip",
-          "zusatz3": "ea culpa",
-          "zusatz4": "labore Lorem nostrud",
-          "zusatz5": "eiusmod Excepteur enim aliquip"
+          "zusatz1": "elit esse",
+          "zusatz2": "aliqua quis enim et",
+          "zusatz3": "occaecat",
+          "zusatz4": "sit",
+          "zusatz5": "cupidatat exercitation est"
         }
       },
-      "externeKundenummerLieferant": "141926",
+      "externeKundenummerLieferant": "156839",
       "externeReferenzen": [
         {
           "exRefName": "Kundennummer beim Lieferanten",
-          "exRefWert": "6355491796"
+          "exRefWert": "2238075311"
         }
       ],
       "geschaeftspartnerrolle": [
-        "EIGENTUEMER"
+        "DIENSTLEISTER"
       ],
       "kontaktweg": [
-        "TELEFONAT"
+        "ANSCHREIBEN"
       ],
       "ansprechpartner": {
         "boTyp": "ANSPRECHPARTNER",
         "versionStruktur": "1",
-        "nachname": "Hübenbecker",
-        "eMailAdresse": "Leticia_Huber@gmail.com",
+        "nachname": "Bayer",
+        "eMailAdresse": "Jared_Hornung7@gmail.com",
         "rufnummern": [
           {
-            "nummerntyp": "RUF_ZENTRALE",
-            "rufnummer": "(0574) 483535832"
+            "nummerntyp": "SAMMELRUF",
+            "rufnummer": "+49-818-3809963"
           }
         ]
       }
@@ -298,7 +298,7 @@
     {
       "grundlageVerringerungUmlagen": "ERFUELLT_NICHT_VORAUSSETZUNG_NACH_ENFG",
       "grund": [
-        "ENFG_SCHIENENBAHNEN"
+        "ENFG_HERSTELLUNG_VON_WASSERSTOFF_IN_STROMKOSTENINTENSIVEN_UNTERNEHMEN"
       ]
     }
   ]

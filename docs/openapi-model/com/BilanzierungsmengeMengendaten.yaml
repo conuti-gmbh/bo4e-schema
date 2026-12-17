@@ -1,0 +1,36 @@
+components:
+  schemas:
+    BilanzierungsmengeMengendaten:
+      title: BilanzierungsmengeMengendaten
+      type: object
+      properties:
+        energierichtung:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeMengendaten/energierichtung.yaml#/components/schemas/energierichtung
+        mengenspezifikation:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeMengendaten/mengenspezifikation.yaml#/components/schemas/mengenspezifikation
+        wert:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeMengendaten/wert.yaml#/components/schemas/wert
+        einheit:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeMengendaten/einheit.yaml#/components/schemas/einheit
+        zeitreihentyp:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeMengendaten/zeitreihentyp.yaml#/components/schemas/zeitreihentyp
+        messwertstatus:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeMengendaten/messwertstatus.yaml#/components/schemas/messwertstatus
+        tagesband:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeMengendaten/tagesband.yaml#/components/schemas/tagesband
+        bilanzierungsmethode:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeMengendaten/bilanzierungsmethode.yaml#/components/schemas/bilanzierungsmethode
+        startdatum:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeMengendaten/startdatum.yaml#/components/schemas/startdatum
+        enddatum:
+          $ref: >-
+            ../fields/com/BilanzierungsmengeMengendaten/enddatum.yaml#/components/schemas/enddatum

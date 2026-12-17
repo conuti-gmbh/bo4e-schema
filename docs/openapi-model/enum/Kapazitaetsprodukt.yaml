@@ -1,0 +1,14 @@
+components:
+  schemas:
+    Kapazitaetsprodukt:
+      title: Kapazitaetsprodukt
+      type: string
+      enum:
+        - SUMME_FESTE_KAPAZITAETSPRODUKTE
+        - FREI_ZUORDENBARE_KAPAZITAET
+        - BEDINGT_FEST_FREI_ZUORDENBARE_KAPAZITAET
+        - BESCHRAENKT_ZUORDENBARE_KAPAZITAET
+        - DYNAMISCH_ZUORDENBARE_KAPAZITAET
+        - TEMPERATURABHAENGIGE_KAPAZITAET
+        - UNTERBRECHBARE_KAPAZITAET
+      description: Kapazitätsprodukt

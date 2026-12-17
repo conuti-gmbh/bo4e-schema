@@ -1,0 +1,21 @@
+components:
+  schemas:
+    BilanzierungsmengePositionsdaten:
+      title: BilanzierungsmengePositionsdaten
+      type: object
+      properties:
+        positionsnummer:
+          $ref: >-
+            ../fields/com/BilanzierungsmengePositionsdaten/positionsnummer.yaml#/components/schemas/positionsnummer
+        gasqualitaet:
+          $ref: >-
+            ../fields/com/BilanzierungsmengePositionsdaten/gasqualitaet.yaml#/components/schemas/gasqualitaet
+        optimierungsanteil:
+          $ref: >-
+            ../fields/com/BilanzierungsmengePositionsdaten/optimierungsanteil.yaml#/components/schemas/optimierungsanteil
+        lokationsdaten:
+          $ref: >-
+            ../fields/com/BilanzierungsmengePositionsdaten/lokationsdaten.yaml#/components/schemas/lokationsdaten
+        identifikation:
+          $ref: >-
+            ../fields/com/BilanzierungsmengePositionsdaten/identifikation.yaml#/components/schemas/identifikation

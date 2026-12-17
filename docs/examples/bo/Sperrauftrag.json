@@ -2,27 +2,27 @@
   "boTyp": "SPERRAUFTRAG",
   "versionStruktur": "1",
   "treffpunkt": {
-    "postleitzahl": "64677",
-    "ort": "Neu Kira",
-    "strasse": "Regensburger Str.",
-    "hausnummer": "3",
-    "postfach": "qui exercitation laboris",
-    "adresszusatz": "sunt ex",
-    "coErgaenzung": "ipsum cillum sed",
-    "landescode": "VU",
-    "ortsteil": "Wilhelmshaven",
+    "postleitzahl": "16431",
+    "ort": "Senkelscheid",
+    "strasse": "Warnowstr.",
+    "hausnummer": "300",
+    "postfach": "nulla",
+    "adresszusatz": "reprehenderit exercitation anim",
+    "coErgaenzung": "dolor laboris Excepteur anim",
+    "landescode": "AC",
+    "ortsteil": "Ost Beratburg",
     "zusatzInformation": {
-      "zusatz1": "voluptate incididunt pariatur non do",
-      "zusatz2": "sunt dolore",
-      "zusatz3": "deserunt sed",
-      "zusatz4": "sed nisi",
-      "zusatz5": "ut nulla veniam"
+      "zusatz1": "et laborum eu cillum sint",
+      "zusatz2": "aliquip id dolore ut reprehenderit",
+      "zusatz3": "enim commodo dolor irure",
+      "zusatz4": "aute culpa enim",
+      "zusatz5": "magna"
     }
   },
-  "sperrauftragsart": "ENTSPERREN",
-  "sperrauftragsstatus": "ZUGESTIMMT",
-  "sperrauftragsablehngrund": "ANDERER_FEHLER",
-  "sperrauftragsverhinderungsgrund": "TECHNISCHER_VERHINDERUNGSGRUND",
-  "zaehlernummer": "ZAEHLER_111011",
-  "istVomGerichtsvollzieherAngeordnet": false
+  "sperrauftragsart": "SPERREN",
+  "sperrauftragsstatus": "KEINE_AENDERUNG_DER_DATEN",
+  "sperrauftragsablehngrund": "WEITERE_MALO_BETROFFEN",
+  "sperrauftragsverhinderungsgrund": "TATSAECHLICHER_VERHINDERUNGSGRUND",
+  "zaehlernummer": "ZAEHLER_010000",
+  "istVomGerichtsvollzieherAngeordnet": true
 }

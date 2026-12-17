@@ -1,0 +1,24 @@
+components:
+  schemas:
+    NominierungLokationsdaten:
+      title: NominierungLokationsdaten
+      type: object
+      properties:
+        lokationsId:
+          $ref: >-
+            ../fields/com/NominierungLokationsdaten/lokationsId.yaml#/components/schemas/lokationsId
+        lokationsTyp:
+          $ref: >-
+            ../fields/com/NominierungLokationsdaten/lokationsTyp.yaml#/components/schemas/lokationsTyp
+        rollencodetyp:
+          $ref: >-
+            ../fields/com/NominierungLokationsdaten/rollencodetyp.yaml#/components/schemas/rollencodetyp
+        startdatum:
+          $ref: >-
+            ../fields/com/NominierungLokationsdaten/startdatum.yaml#/components/schemas/startdatum
+        enddatum:
+          $ref: >-
+            ../fields/com/NominierungLokationsdaten/enddatum.yaml#/components/schemas/enddatum
+        mengendaten:
+          $ref: >-
+            ../fields/com/NominierungLokationsdaten/mengendaten.yaml#/components/schemas/mengendaten

@@ -1,86 +1,86 @@
 {
   "boTyp": "WERTE_NACH_TYP2",
   "versionStruktur": "1",
-  "konfigurationsprodukt": "velit consectetur culpa nisi",
-  "messprodukt": "esse cupidatat minim",
+  "konfigurationsprodukt": "sint esse laboris",
+  "messprodukt": "minim voluptate sint",
   "zieladresse": {
-    "zieladresse1": "cupidatat ea",
-    "zieladresse2": "qui eiusmod quis Excepteur",
-    "zieladresse3": "culpa id proident",
-    "zieladresse4": "cupidatat eu incididunt sunt",
-    "zieladresse5": "veniam"
+    "zieladresse1": "officia nisi magna",
+    "zieladresse2": "in ut adipisicing",
+    "zieladresse3": "id",
+    "zieladresse4": "deserunt",
+    "zieladresse5": "commodo"
   },
   "aussteller": {
-    "aussteller1": "est dolor anim",
-    "aussteller2": "nostrud dolor nisi nulla",
-    "aussteller3": "esse elit Duis",
-    "aussteller4": "sint aute",
-    "aussteller5": "eu esse aute"
+    "aussteller1": "nisi",
+    "aussteller2": "id veniam dolore esse",
+    "aussteller3": "sit velit",
+    "aussteller4": "consequat",
+    "aussteller5": "magna anim qui"
   },
   "zertifikatsNutzer": {
-    "zertifikatsNutzer1": "amet quis",
-    "zertifikatsNutzer2": "sed Lorem cillum dolore",
-    "zertifikatsNutzer3": "velit",
-    "zertifikatsNutzer4": "ullamco non consectetur pariatur est",
-    "zertifikatsNutzer5": "qui in"
+    "zertifikatsNutzer1": "sint minim cillum",
+    "zertifikatsNutzer2": "in",
+    "zertifikatsNutzer3": "elit Lorem",
+    "zertifikatsNutzer4": "aute Lorem non Duis",
+    "zertifikatsNutzer5": "Excepteur et"
   },
   "aenderungsmoeglichkeitKonfiguration": "ERFORDERLICH",
   "schwellwerte": [
     {
-      "obererSchwellwert": 14.5,
-      "untererSchwellwert": 3,
-      "konfigurationsprodukt": "KONF_0010"
+      "obererSchwellwert": 13,
+      "untererSchwellwert": 6.5,
+      "konfigurationsprodukt": "KONF_0101"
     }
   ],
   "zaehlwerke": [
     {
-      "zaehlwerkId": "102690316",
-      "bezeichnung": "aliquip aliqua",
+      "zaehlwerkId": "357767569",
+      "bezeichnung": "aliquip ex est",
       "richtung": "AUSSP",
-      "obisKennzahl": "esse Duis ut",
-      "wandlerfaktor": 4.5,
-      "einheit": "STUNDE",
-      "schwachlastfaehig": "SCHWACHLASTFAEHIG",
+      "obisKennzahl": "sunt proident Excepteur",
+      "wandlerfaktor": 1,
+      "einheit": "METER_PRO_SEKUNDE",
+      "schwachlastfaehig": "NICHT_SCHWACHLASTFAEHIG",
       "verbrauchsart": [
-        "SB"
+        "WK"
       ],
-      "unterbrechbarkeit": "NUV",
+      "unterbrechbarkeit": "UV",
       "waermenutzung": "WAERMEPUMPE_WAERME",
       "konzessionsabgabe": {
-        "satz": "TKS",
-        "kosten": -92514257.18452193,
-        "kategorie": "aliquip laboris sed ipsum non"
+        "satz": "TA",
+        "kosten": -6757616.21186544,
+        "kategorie": "Ut dolore tempor ut exercitation"
       },
-      "steuerbefreit": true,
-      "vorkommastelle": 9,
-      "nachkommastelle": 8,
+      "steuerbefreit": false,
+      "vorkommastelle": 5,
+      "nachkommastelle": 6,
       "abrechnungsrelevant": false,
-      "anzahlAblesungen": 2,
+      "anzahlAblesungen": 1,
       "zaehlzeiten": {
-        "register": "sint quis sunt",
-        "zaehlzeitDefinition": "ea amet",
-        "schwachlastfaehig": "NICHT_SCHWACHLASTFAEHIG"
+        "register": "tempor sunt ad magna",
+        "zaehlzeitDefinition": "irure Excepteur non ut",
+        "schwachlastfaehig": "SCHWACHLASTFAEHIG"
       },
-      "konfiguration": "Ut irure",
-      "messprodukt": "ad dolor",
+      "konfiguration": "laboris et proident",
+      "messprodukt": "pariatur elit dolor do",
       "wertegranularitaet": "MONATLICH",
-      "notwendigkeitZweiteMessung": "NICHT_VORHANDEN",
+      "notwendigkeitZweiteMessung": "VORHANDEN",
       "werteuebermittlungVerwendungszweck": "VORHANDEN",
-      "artEMobilitaet": "WB",
-      "konfigurationsprodukt": "ipsum aliquip cillum occaecat tempor",
+      "artEMobilitaet": "LS",
+      "konfigurationsprodukt": "in minim sit",
       "keinKonfigurationsprodukt": true,
-      "leistungskurvendefinition": "exercitation dolor Excepteur aliquip dolor",
+      "leistungskurvendefinition": "laboris",
       "verwendungszwecke": [
         {
-          "marktrolle": "MDL",
+          "marktrolle": "MSBA",
           "zweck": [
-            "BLINDARBEITABRECHNUNG_BETRIEBSFUEHRUNG"
+            "BILANZKREISABRECHNUNG"
           ]
         }
       ],
-      "verwendungszweckNB": "pariatur eiusmod laborum est do",
-      "verwendungszweckLF": "ullamco est ipsum anim",
-      "verwendungszweckUENB": "aute nostrud",
+      "verwendungszweckNB": "esse dolor",
+      "verwendungszweckLF": "reprehenderit",
+      "verwendungszweckUENB": "irure laboris aliqua quis",
       "keinProdukt": false
     }
   ]

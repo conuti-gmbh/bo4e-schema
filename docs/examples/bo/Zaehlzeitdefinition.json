@@ -1,30 +1,30 @@
 {
   "boTyp": "ZAEHLZEITDEFINITION",
   "versionStruktur": "1",
-  "beginndatum": "1921-04-26T15:25:04.0Z",
-  "endedatum": "1904-01-25T15:14:42.0Z",
-  "version": "1896-09-06T21:55:07.0Z",
+  "beginndatum": "1968-11-07T02:47:35.0Z",
+  "endedatum": "1916-12-14T20:56:50.0Z",
+  "version": "1961-02-19T13:11:25.0Z",
   "notwendigkeit": "DEFINITIONEN_WERDEN_VERWENDET",
-  "versionsangabe": "VERSION_000000",
-  "code": "CODE_010111",
+  "versionsangabe": "VERSION_111111",
+  "code": "CODE_000000",
   "zaehlzeiten": [
     {
-      "code": "CODE_101010",
+      "code": "CODE_100011",
       "haeufigkeit": "JAEHRLICH",
-      "uebermittelbarkeit": "NICHT_ELEKTRONISCH",
-      "ermittlungLeistungsmaximum": "VERWENDUNG_HOCHLASTFENSTER",
-      "istBestellbar": true,
+      "uebermittelbarkeit": "ELEKTRONISCH",
+      "ermittlungLeistungsmaximum": "KEINE_VERWENDUNG_HOCHLASTFENSTER",
+      "istBestellbar": false,
       "typ": "SCHWACHLASTZEITFENSTER",
-      "beschreibungTyp": "dolore in mollit",
-      "aenderungszeitpunkt": "1931-07-11T21:13:23.0Z",
-      "register": "ad laborum cupidatat ullamco veniam"
+      "beschreibungTyp": "dolor",
+      "aenderungszeitpunkt": "1941-05-16T14:31:43.0Z",
+      "register": "sit"
     }
   ],
   "zaehlzeitregister": [
     {
-      "register": "deserunt enim",
-      "zaehlzeitDefinition": "magna aute consectetur",
-      "schwachlastfaehig": "NICHT_SCHWACHLASTFAEHIG"
+      "register": "reprehenderit anim ut minim",
+      "zaehlzeitDefinition": "dolore ut ipsum",
+      "schwachlastfaehig": "SCHWACHLASTFAEHIG"
     }
   ]
 }

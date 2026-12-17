@@ -1,0 +1,3 @@
+## clearingnummer Type
+
+`string`

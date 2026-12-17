@@ -1,0 +1,8 @@
+components:
+  schemas:
+    identifikation:
+      type: array
+      items:
+        $ref: ../../../com/Identifikation.yaml#/components/schemas/Identifikation
+      description: Identifikationen der Beteiligten
+      nullable: true

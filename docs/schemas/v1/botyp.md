@@ -57,3 +57,5 @@
 | `"VERWENDUNGSZEITRAUM"`         |             |
 | `"TARIFINFO"`                   |             |
 | `"SUMMENZEITREIHE"`             |             |
+| `"BILANZIERUNGSMENGE"`          |             |
+| `"NOMINIERUNG"`                 |             |

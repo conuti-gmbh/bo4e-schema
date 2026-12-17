@@ -1,50 +1,50 @@
 {
   "boTyp": "TECHNISCHE_RESSOURCE",
   "versionStruktur": "1",
-  "ressourcenId": "80606526700",
-  "sparte": "GAS",
+  "ressourcenId": "81763924591",
+  "sparte": "STROM",
   "lokationszuordnung": "UNVERAENDERT",
-  "referenzMesslokation": "801760886048330825323994682217373",
-  "referenzMarktlokation": "96065891606",
-  "referenzNetzlokation": "09647896270",
-  "referenzSteuerbareRessource": "92345094912",
-  "referenzTranche": "87691273381",
+  "referenzMesslokation": "328517351075231455076466609037147",
+  "referenzMarktlokation": "29825623209",
+  "referenzNetzlokation": "08182951764",
+  "referenzSteuerbareRessource": "35633198461",
+  "referenzTranche": "32493147105",
   "nennleistung": {
-    "aufnahme": 25.5,
-    "abgabe": 18
+    "aufnahme": 29.5,
+    "abgabe": 29
   },
-  "speicherkapazitaet": 34.75,
+  "speicherkapazitaet": 25.25,
   "verbrauchsart": [
-    "KL"
+    "WK"
   ],
-  "waermenutzung": "WAERMEPUMPE_WAERME_KAELTE",
-  "artEMobilitaet": "WB",
-  "erzeugungsart": "WIND",
-  "speicherart": "BATTERIESPEICHER",
+  "waermenutzung": "WAERMEPUMPE",
+  "artEMobilitaet": "LP",
+  "erzeugungsart": "KOHLE",
+  "speicherart": "WASSERSTOFFSPEICHER",
   "enwg": false,
   "inbetriebsetzungsdatum": "INBETRIEBSETZUNG_VOR_2024",
-  "einordnung": "WECHSEL_WURDE_DURCHGEFUEHRT",
+  "einordnung": "WECHSELMOEGLICHKEIT_EINMALIG_NOCH_MOEGLICH",
   "weitereEinrichtung": false,
-  "art": "STROMVERBRAUCH",
-  "datenqualitaet": "INFORMATIVE_DATEN",
+  "art": "SPEICHER",
+  "datenqualitaet": "IM_SYSTEM_VORHANDENE_DATEN",
   "gueltigkeitszeitraum": {
-    "zeiteinheit": "MINUTE",
-    "dauer": 8,
-    "startdatum": "1897-11-26T12:55:13.0Z",
-    "enddatum": "1915-03-16T05:21:01.0Z",
+    "zeiteinheit": "VIERTEL_STUNDE",
+    "dauer": 5,
+    "startdatum": "1932-02-02T04:48:46.0Z",
+    "enddatum": "1921-03-21T08:24:56.0Z",
     "einheit": "TAG",
-    "ableseZeitraum": "228102",
-    "abrechnungsZeitraum": "937257",
-    "zeitraumText": "est",
-    "zeitraumId": 2
+    "ableseZeitraum": "183658",
+    "abrechnungsZeitraum": "411338",
+    "zeitraumText": "veniam reprehenderit irure",
+    "zeitraumId": 6
   },
   "erforderlicheProdukte": [
     {
-      "produktCode": "CODE_101111",
-      "codeProdukteigenschaft": "CODE_000010",
-      "wertedetails": "897447"
+      "produktCode": "CODE_100111",
+      "codeProdukteigenschaft": "CODE_111110",
+      "wertedetails": "889030"
     }
   ],
-  "fernsteuerbarkeit": false,
-  "verguetungsverpflichtung": true
+  "fernsteuerbarkeit": true,
+  "verguetungsverpflichtung": false
 }

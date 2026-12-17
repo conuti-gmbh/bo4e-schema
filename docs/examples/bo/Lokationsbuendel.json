@@ -1,35 +1,35 @@
 {
   "boTyp": "LOKATIONSBUENDEL",
   "versionStruktur": "1",
-  "lokationsbuendelstrukturId": "03606523785",
-  "lokationsbuendelNummer": 80912307,
+  "lokationsbuendelstrukturId": "22679117975",
+  "lokationsbuendelNummer": 38388067,
   "standardisierteLokationsbuendelstruktur": false,
-  "datenqualitaet": "KEINE_DATEN_ERWARTET",
+  "datenqualitaet": "ERWARTETE_DATEN",
   "gueltigkeitszeitraum": {
-    "zeiteinheit": "VIERTEL_STUNDE",
-    "dauer": 0,
-    "startdatum": "1895-09-01T16:37:08.0Z",
-    "enddatum": "1903-12-14T22:54:38.0Z",
-    "einheit": "STUNDE",
-    "ableseZeitraum": "972638",
-    "abrechnungsZeitraum": "174399",
-    "zeitraumText": "ullamco",
-    "zeitraumId": 9
+    "zeiteinheit": "SEKUNDE",
+    "dauer": 6,
+    "startdatum": "1914-04-16T14:10:53.0Z",
+    "enddatum": "1890-08-14T08:27:38.0Z",
+    "einheit": "MINUTE",
+    "ableseZeitraum": "076093",
+    "abrechnungsZeitraum": "596755",
+    "zeitraumText": "consequat tempor",
+    "zeitraumId": 2
   },
   "zuordnungObjectcode": [
     {
-      "referenzLokationsTyp": "MALO",
-      "referenzLokationsId": "38328496354",
-      "vorgelagerteLokationTyp": "MALO",
-      "vorgelagerteLokationId": "60214676319",
+      "referenzLokationsTyp": "STEUERBARE_RESSOURCE",
+      "referenzLokationsId": "01823848033",
+      "vorgelagerteLokationTyp": "TRANCHE",
+      "vorgelagerteLokationId": "78897616052",
       "objectcode": [
         {
-          "objectcode": "CODE_101011",
-          "lokationsbuendelNummer": 10
+          "objectcode": "CODE_001110",
+          "lokationsbuendelNummer": 6
         }
       ],
       "referenzMarktlokationTechnischeRessource": [
-        "82683650808"
+        "75857387110"
       ]
     }
   ]

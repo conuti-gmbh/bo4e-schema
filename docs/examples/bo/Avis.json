@@ -1,75 +1,75 @@
 {
   "boTyp": "AVIS",
   "versionStruktur": "1",
-  "avisNummer": "3343625582",
+  "avisNummer": "5054239721",
   "avisTyp": "ABGELEHNTE_FORDERUNG",
   "zuZahlen": {
-    "wert": 8.75,
-    "waehrung": "ut elit"
+    "wert": 9.75,
+    "waehrung": "aliqua ea"
   },
   "positionen": [
     {
-      "rechnungsNummer": "79312416721",
-      "rechnungsDatum": "1934-05-21T19:51:37.0Z",
+      "rechnungsNummer": "87040487753",
+      "rechnungsDatum": "1910-08-23T05:49:15.0Z",
       "istStorno": true,
       "istSelbstausgestellt": true,
       "gesamtBrutto": {
-        "wert": 3,
-        "waehrung": "Ut eu do dolor voluptate"
+        "wert": 9.25,
+        "waehrung": "magna sunt ex dolore minim"
       },
       "zuZahlen": {
-        "wert": 7,
-        "waehrung": "culpa ex"
+        "wert": 7.25,
+        "waehrung": "id voluptate anim mollit"
       },
-      "referenz": "REF011000",
+      "referenz": "REF010000",
       "abweichung": [
         {
-          "abweichungsgrund": "SONSTIGER_ABWEICHUNGSGRUND",
-          "abweichungsgrundBemerkung": "magna adipisicing ullamco eu",
-          "zugehoerigeRechnung": "RN101000",
-          "zugehoerigeBestellung": "BEST101001",
-          "abweichungsgrundCode": "id dolor eiusmod",
-          "abweichungsgrundCodeliste": "dolore ut esse laborum ipsum",
-          "fehlendePositionen1": "magna ea aliqua Duis occaecat",
-          "fehlendePositionen2": "eiusmod anim ullamco ut",
-          "fehlendePositionen3": "ad in Lorem elit ullamco",
-          "fehlendePositionen4": "dolore enim non",
-          "fehlendePositionen5": "irure elit culpa",
-          "abweichungsgrundBemerkung1": "laboris magna eu",
-          "abweichungsgrundBemerkung2": "tempor veniam Excepteur adipisicing",
-          "abweichungsgrundBemerkung3": "id mollit",
-          "abweichungsgrundBemerkung4": "mollit minim esse",
-          "abweichungsgrundBemerkung5": "aliquip voluptate cupidatat anim",
-          "referenz": "REF000000",
+          "abweichungsgrund": "PREIS_RECHENREGEL_FALSCH",
+          "abweichungsgrundBemerkung": "ut non nisi veniam est",
+          "zugehoerigeRechnung": "RN111010",
+          "zugehoerigeBestellung": "BEST000110",
+          "abweichungsgrundCode": "qui",
+          "abweichungsgrundCodeliste": "dolore",
+          "fehlendePositionen1": "in",
+          "fehlendePositionen2": "occaecat",
+          "fehlendePositionen3": "aute",
+          "fehlendePositionen4": "proident labore tempor officia",
+          "fehlendePositionen5": "pariatur non irure",
+          "abweichungsgrundBemerkung1": "qui sed et",
+          "abweichungsgrundBemerkung2": "quis Excepteur ut",
+          "abweichungsgrundBemerkung3": "anim",
+          "abweichungsgrundBemerkung4": "cupidatat",
+          "abweichungsgrundBemerkung5": "occaecat nostrud proident",
+          "referenz": "REF001110",
           "abschlagsrechnungen": [
-            "aliqua dolor"
+            "nostrud"
           ]
         }
       ],
       "positionen": [
         {
-          "positionsnummer": 64125106577,
+          "positionsnummer": 64364251800,
           "abweichung": [
             {
-              "abweichungsgrund": "BILANZIERTE_MENGE_FEHLT",
-              "abweichungsgrundBemerkung": "est proident",
-              "zugehoerigeRechnung": "RN000010",
-              "zugehoerigeBestellung": "BEST000001",
-              "abweichungsgrundCode": "cupidatat id qui et",
-              "abweichungsgrundCodeliste": "dolor nisi id",
-              "fehlendePositionen1": "labore pariatur sit exercitation",
-              "fehlendePositionen2": "et dolor labore voluptate ex",
-              "fehlendePositionen3": "est",
-              "fehlendePositionen4": "commodo dolore reprehenderit",
-              "fehlendePositionen5": "consequat aliquip",
-              "abweichungsgrundBemerkung1": "nulla",
-              "abweichungsgrundBemerkung2": "qui incididunt officia",
-              "abweichungsgrundBemerkung3": "velit",
-              "abweichungsgrundBemerkung4": "ad in deserunt",
-              "abweichungsgrundBemerkung5": "dolor sint adipisicing cillum",
-              "referenz": "REF101101",
+              "abweichungsgrund": "ABRECHNUNGSENDE_UNGLEICH_VERTRAGSENDE",
+              "abweichungsgrundBemerkung": "Duis non aute id laborum",
+              "zugehoerigeRechnung": "RN110100",
+              "zugehoerigeBestellung": "BEST000111",
+              "abweichungsgrundCode": "reprehenderit et enim esse occaecat",
+              "abweichungsgrundCodeliste": "Lorem nisi ex voluptate",
+              "fehlendePositionen1": "irure cillum sed ullamco",
+              "fehlendePositionen2": "Lorem",
+              "fehlendePositionen3": "aliqua est eu consectetur",
+              "fehlendePositionen4": "aliquip cupidatat nostrud est",
+              "fehlendePositionen5": "consequat",
+              "abweichungsgrundBemerkung1": "velit minim",
+              "abweichungsgrundBemerkung2": "laboris qui",
+              "abweichungsgrundBemerkung3": "tempor",
+              "abweichungsgrundBemerkung4": "esse labore fugiat",
+              "abweichungsgrundBemerkung5": "velit proident in est",
+              "referenz": "REF010001",
               "abschlagsrechnungen": [
-                "proident et id"
+                "commodo culpa non"
               ]
             }
           ]

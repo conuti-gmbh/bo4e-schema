@@ -1,0 +1,5 @@
+components:
+  schemas:
+    prozentsatz:
+      type: number
+      description: Prozentsatz des Optimierungsanteils

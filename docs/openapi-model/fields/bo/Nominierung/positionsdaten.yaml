@@ -1,0 +1,9 @@
+components:
+  schemas:
+    positionsdaten:
+      type: array
+      items:
+        $ref: >-
+          ../../../com/NominierungPositionsdaten.yaml#/components/schemas/NominierungPositionsdaten
+      description: Positionsdaten
+      nullable: true

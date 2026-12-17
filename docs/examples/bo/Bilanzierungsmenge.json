@@ -1,0 +1,55 @@
+{
+  "boTyp": "BILANZIERUNGSMENGE",
+  "versionStruktur": "1",
+  "gueltigkeitszeitspanne": {
+    "zeiteinheit": "HALBJAHR",
+    "dauer": 1,
+    "startdatum": "1921-10-22T08:58:24.0Z",
+    "enddatum": "1918-02-18T15:23:21.0Z",
+    "einheit": "HALBJAHR",
+    "ableseZeitraum": "037040",
+    "abrechnungsZeitraum": "375514",
+    "zeitraumText": "dolore anim",
+    "zeitraumId": 1
+  },
+  "positionsdaten": [
+    {
+      "positionsnummer": 28123185,
+      "gasqualitaet": "H_GAS",
+      "optimierungsanteil": {
+        "artOptimierungsanteil": "OPTIMIERUNGSANTEIL_WOCHENTAG",
+        "prozentsatz": -12617497.295250863
+      },
+      "lokationsdaten": [
+        {
+          "lokationsId": "quis ut",
+          "lokationsTyp": "NELO",
+          "rollencodetyp": "GLN",
+          "startdatum": "1896-05-05T05:42:16.0Z",
+          "enddatum": "1953-09-08T15:36:39.0Z",
+          "mengendaten": [
+            {
+              "energierichtung": "EINSP",
+              "mengenspezifikation": "BIO_FLEXIBILITAET_SALDO",
+              "wert": 95082183.06681296,
+              "einheit": "KWH_D",
+              "zeitreihentyp": "EEG_UEBERFUEHRUNG_BIOMASSE_BIOGAS_TAGESPARAMETERABHAENGIGES_EINSPEISEPROFIL",
+              "messwertstatus": "ERSATZWERT",
+              "tagesband": false,
+              "bilanzierungsmethode": "SLP",
+              "startdatum": "1948-11-17T15:50:45.0Z",
+              "enddatum": "1963-07-27T13:12:23.0Z"
+            }
+          ]
+        }
+      ],
+      "identifikation": [
+        {
+          "artIdentifikation": "BILANZKREIS_INTERN",
+          "code": "aute anim ut ullamco eu",
+          "rollencodetyp": "GLN"
+        }
+      ]
+    }
+  ]
+}

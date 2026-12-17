@@ -15,3 +15,5 @@
 | `"STEUERBARE_RESSOURCE"` |             |
 | `"TRANCHE"`              |             |
 | `"MABIS_ZAEHLPUNKT"`     |             |
+| `"MARKTGEBIET"`          |             |
+| `"NKP"`                  |             |

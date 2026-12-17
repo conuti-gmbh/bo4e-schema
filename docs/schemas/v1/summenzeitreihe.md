@@ -102,6 +102,8 @@ Typ des BO
 | `"VERWENDUNGSZEITRAUM"`         |             |
 | `"TARIFINFO"`                   |             |
 | `"SUMMENZEITREIHE"`             |             |
+| `"BILANZIERUNGSMENGE"`          |             |
+| `"NOMINIERUNG"`                 |             |
 
 ### boTyp Default Value
 
@@ -568,6 +570,17 @@ Zeitreihentyp
 | `"EEG_UEBERFUEHRUNG_WASSERKRAFT_WERTE"`                                                 |             |
 | `"EEG_UEBERFUEHRUNG_WASSERKRAFT_STANDARDEINSPEISEPROFIL"`                               |             |
 | `"EEG_UEBERFUEHRUNG_WASSERKRAFT_TAGESPARAMETERABHAENGIGES_EINSPEISEPROFIL"`             |             |
+| `"SLPSYN"`                                                                              |             |
+| `"RLMMT"`                                                                               |             |
+| `"SLPANA"`                                                                              |             |
+| `"SONSTIGE_ENTRYSO_EXITSO"`                                                             |             |
+| `"RLMNEV"`                                                                              |             |
+| `"RLMOT"`                                                                               |             |
+| `"FLUESSIGGASEINSPEISUNG"`                                                              |             |
+| `"NETZKOPPLUNGSPUNKT"`                                                                  |             |
+| `"ENTRY_BIOGAS"`                                                                        |             |
+| `"ENTRYSP_EXITSP"`                                                                      |             |
+| `"ENTRY_WASSERSTOFF"`                                                                   |             |
 
 ## bezugszeitraum
 

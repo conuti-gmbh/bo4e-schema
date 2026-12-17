@@ -1,0 +1,9 @@
+components:
+  schemas:
+    lokationsdaten:
+      type: array
+      items:
+        $ref: >-
+          ../../../com/BilanzierungsmengeLokationsdaten.yaml#/components/schemas/BilanzierungsmengeLokationsdaten
+      description: Lokationsdaten der Position
+      nullable: true

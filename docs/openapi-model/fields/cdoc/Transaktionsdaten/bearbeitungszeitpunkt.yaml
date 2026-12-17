@@ -1,0 +1,6 @@
+components:
+  schemas:
+    bearbeitungszeitpunkt:
+      description: Bearbeitungszeitpunkt
+      type: string
+      format: date-time

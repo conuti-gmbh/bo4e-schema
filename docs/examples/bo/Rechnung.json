@@ -1,143 +1,143 @@
 {
   "boTyp": "RECHNUNG",
   "versionStruktur": "1",
-  "istSelbstausgestellt": false,
-  "bearbeitungsdatum": "1893-06-10T22:20:23.0Z",
-  "rechnungsdatum": "1935-10-31T08:31:48.0Z",
-  "faelligkeitsdatum": "1967-05-27T22:27:38.0Z",
-  "rechnungsstatus": "STORNIERT",
+  "istSelbstausgestellt": true,
+  "bearbeitungsdatum": "1919-07-27T06:21:08.0Z",
+  "rechnungsdatum": "1957-03-27T07:01:46.0Z",
+  "faelligkeitsdatum": "1899-08-04T12:25:57.0Z",
+  "rechnungsstatus": "ORIGINAL",
   "vorlaeufigerAbrechnungszeitraum": {
-    "zeiteinheit": "MONAT",
-    "dauer": 7,
-    "startdatum": "1939-07-23T02:21:48.0Z",
-    "enddatum": "1953-02-25T03:33:37.0Z",
-    "einheit": "WOCHE",
-    "ableseZeitraum": "678358",
-    "abrechnungsZeitraum": "125596",
-    "zeitraumText": "aliquip est commodo Ut",
-    "zeitraumId": 8
+    "zeiteinheit": "SEKUNDE",
+    "dauer": 3,
+    "startdatum": "1953-03-18T11:27:51.0Z",
+    "enddatum": "1968-12-12T22:32:34.0Z",
+    "einheit": "QUARTAL",
+    "ableseZeitraum": "122678",
+    "abrechnungsZeitraum": "616261",
+    "zeitraumText": "ad do ea Lorem",
+    "zeitraumId": 6
   },
   "rechnungsperiode": {
-    "zeiteinheit": "WOCHE",
-    "dauer": 8,
-    "startdatum": "1938-11-30T16:11:04.0Z",
-    "enddatum": "1902-05-19T17:05:13.0Z",
-    "einheit": "WOCHE",
-    "ableseZeitraum": "442522",
-    "abrechnungsZeitraum": "948031",
-    "zeitraumText": "dolor irure magna commodo",
-    "zeitraumId": 8
+    "zeiteinheit": "SEKUNDE",
+    "dauer": 7,
+    "startdatum": "1933-04-01T19:08:52.0Z",
+    "enddatum": "1927-04-25T13:57:03.0Z",
+    "einheit": "VIERTEL_STUNDE",
+    "ableseZeitraum": "434584",
+    "abrechnungsZeitraum": "519189",
+    "zeitraumText": "nisi Excepteur",
+    "zeitraumId": 4
   },
-  "rechnungstyp": "SPERRUNG_INBETRIEBNAHME",
+  "rechnungstyp": "INTEGRIERTE_13TE_RECHNUNG",
   "istReverseCharge": false,
   "gesamtbrutto": {
-    "wert": 4.5,
-    "waehrung": "eiusmod Duis nulla"
+    "wert": 8.5,
+    "waehrung": "mollit minim labore ad"
   },
   "zuZahlen": {
-    "wert": 7.75,
-    "waehrung": "et"
+    "wert": 3.25,
+    "waehrung": "in dolore"
   },
-  "originalRechnungsnummer": "RN_011100",
-  "referenzNachrichtendatum": "REF_110011",
-  "referenzDokumentennummer": "DOC_011111",
-  "referenzVorgaengerrechnung": "RN_110110",
-  "datumVorgaengerrechnung": "1911-07-18T07:56:24.0Z",
-  "preisNetzbetreiberCodenummer": "in dolore amet",
-  "netzkonto": "mollit reprehenderit do nisi cillum",
+  "originalRechnungsnummer": "RN_011111",
+  "referenzNachrichtendatum": "REF_001000",
+  "referenzDokumentennummer": "DOC_111011",
+  "referenzVorgaengerrechnung": "RN_111000",
+  "datumVorgaengerrechnung": "1897-09-06T05:03:08.0Z",
+  "preisNetzbetreiberCodenummer": "in sunt cillum",
+  "netzkonto": "ea amet sit nisi",
   "vorausgezahlt": {
-    "wert": 7,
-    "waehrung": "officia id est irure Ut"
+    "wert": 10,
+    "waehrung": "ut quis in"
   },
   "vorauszahlungen": [
     {
-      "wert": 6,
+      "wert": 8.25,
       "waehrung": "CT",
-      "referenzVorgaengerrechnung": "RN_000101",
-      "datumVorgaengerrechnung": "1957-03-10T22:28:48.0Z"
+      "referenzVorgaengerrechnung": "RN_011101",
+      "datumVorgaengerrechnung": "1906-06-04T09:08:41.0Z"
     }
   ],
   "gemeinderabatt": {
-    "wert": 11.5,
-    "einheit": "dolore irure",
-    "typ": "laboris aliquip",
+    "wert": 17.75,
+    "einheit": "elit adipisicing",
+    "typ": "eiusmod nulla",
     "bemessungsgrundlage": 18.5
   },
-  "ausfuehrungsdatum": "1897-04-19T22:20:44.0Z",
-  "sonderrechnungsart": "INDIVIDUELL_SINGULAER",
+  "ausfuehrungsdatum": "1902-10-26T08:36:01.0Z",
+  "sonderrechnungsart": "KONZESSIONSABGABE_WEITERGELEITETE_MENGEN",
   "sonderrechnungsarten": [
-    "INDIVIDUELL_SINGULAER"
+    "KONZESSIONSABGABE_TESTAT"
   ],
   "energierichtung": "EINSP",
-  "beginnPeriodeBilanzierung": "1928-12-07T13:12:03.0Z",
-  "endePeriodeNetznutzung": "1963-05-16T15:11:29.0Z",
+  "beginnPeriodeBilanzierung": "1925-02-07T17:32:32.0Z",
+  "endePeriodeNetznutzung": "1902-02-17T13:54:28.0Z",
   "steuerbetraege": [
     {
-      "steuerkennzeichen": "cupidatat laborum",
-      "basiswert": 15.25,
-      "steuerwert": 19.25,
-      "waehrung": "sit exercitation sunt velit sint",
-      "basiswertVorausbezahlt": 10.25,
-      "steuerwertVorausbezahlt": 12.25
+      "steuerkennzeichen": "Ut sint eiusmod do velit",
+      "basiswert": 10.75,
+      "steuerwert": 10.75,
+      "waehrung": "sit nisi culpa",
+      "basiswertVorausbezahlt": 17.25,
+      "steuerwertVorausbezahlt": 12.75
     }
   ],
   "rechnungspositionen": [
     {
       "einzelpreis": {
-        "wert": 8.25,
-        "menge": -36225342,
-        "minimaleMenge": 7,
-        "maximaleMenge": 7,
+        "wert": 7.75,
+        "menge": 50739375,
+        "minimaleMenge": 10,
+        "maximaleMenge": 4,
         "einheit": "CT",
-        "bezugswert": "VARH",
+        "bezugswert": "PROZENT",
         "status": "VORLAEUFIG",
-        "preisart": "TRANSAKTIONSPREIS"
+        "preisart": "EINRICHTUNGSPREIS"
       },
-      "lieferungBis": "1934-06-07T13:52:29.0Z",
-      "lieferungVon": "1917-07-14T12:08:53.0Z",
+      "lieferungBis": "1940-02-20T01:59:43.0Z",
+      "lieferungVon": "1899-05-10T06:21:50.0Z",
       "positionsMenge": {
-        "wert": 2.5,
-        "einheit": "JAHR",
-        "startdatum": "1964-02-11T02:57:25.0Z",
-        "enddatum": "1962-06-15T21:22:59.0Z"
+        "wert": 4,
+        "einheit": "KWT",
+        "startdatum": "1900-05-23T20:02:46.0Z",
+        "enddatum": "1907-09-15T05:24:22.0Z"
       },
-      "positionsnummer": 10,
-      "artikelnummer": "5709028563",
+      "positionsnummer": 1,
+      "artikelnummer": "9692115755",
       "teilsummeNetto": {
-        "wert": 6,
-        "waehrung": "officia elit"
+        "wert": 8.75,
+        "waehrung": "ut qui consequat"
       },
       "teilsummeSteuer": {
-        "steuerkennzeichen": "quis",
-        "basiswert": 13.25,
-        "steuerwert": 13.5,
-        "waehrung": "aute reprehenderit adipisicing do eu",
-        "basiswertVorausbezahlt": 11.5,
-        "steuerwertVorausbezahlt": 16
+        "steuerkennzeichen": "irure aute consequat est",
+        "basiswert": 11,
+        "steuerwert": 17,
+        "waehrung": "ut enim est et",
+        "basiswertVorausbezahlt": 11.75,
+        "steuerwertVorausbezahlt": 13.75
       },
       "zeitbezogeneMenge": {
-        "wert": 9,
-        "einheit": "METER_PRO_SEKUNDE",
-        "startdatum": "1942-09-03T08:30:59.0Z",
-        "enddatum": "1890-12-25T10:42:06.0Z"
+        "wert": 3,
+        "einheit": "Z16",
+        "startdatum": "1895-08-31T18:42:18.0Z",
+        "enddatum": "1948-03-23T02:56:46.0Z"
       },
       "abschlag": {
         "typ": "ANPASSUNG_P19_STROM_NEV",
-        "prozent": 15.25
+        "prozent": 20
       },
       "zuschlag": {
-        "typ": "BETRIEBSMITTEL_P19_STROM_NEV",
-        "prozent": 18.25
+        "typ": "ANPASSUNG_PAUSCHALE_NETZENTGELTREDUZIERUNG_NACH_P14A_ENWG_AUF_HOEHE_DER_NNE",
+        "prozent": 10.75
       },
       "gemeinderabatt": {
-        "wert": 12.75,
-        "einheit": "proident dolor Lorem",
-        "typ": "dolor",
-        "bemessungsgrundlage": 18.5
+        "wert": 14.5,
+        "einheit": "reprehenderit proident in cupidatat eiusmod",
+        "typ": "labore laborum anim",
+        "bemessungsgrundlage": 16.5
       },
-      "gesamtZuAbschlagsbetrag": 17.5,
-      "korrekturfaktor": 11.5,
-      "ausfuehrungsdatum": "1945-07-31T22:40:22.0Z"
+      "gesamtZuAbschlagsbetrag": 14.75,
+      "korrekturfaktor": 10.5,
+      "ausfuehrungsdatum": "1915-05-04T03:14:15.0Z"
     }
   ]
 }

@@ -1,66 +1,66 @@
 {
   "boTyp": "BERECHNUNGSFORMEL",
   "versionStruktur": "1",
-  "beginndatum": "1926-01-16T15:21:39.0Z",
-  "notwendigkeit": "BERECHNUNGSFORMEL_NOTWENDIG",
-  "lieferrichtung": "EINSP",
-  "rechenschrittId": 2,
+  "beginndatum": "1949-12-27T21:58:10.0Z",
+  "notwendigkeit": "BERECHNUNGSFORMEL_NICHT_NOTWENDIG",
+  "lieferrichtung": "AUSSP",
+  "rechenschrittId": 9,
   "rechenschritt": {
-    "rechenschrittBestandteilId": 2,
-    "referenzRechenschrittId": 7,
-    "operation": "POSITIVWERT",
-    "verlustfaktorTrafo": 3.75,
-    "verlustfaktorLeitung": 2.25,
-    "aufteilungsfaktorEnergiemenge": 3,
-    "messlokationsId": "833533717482880310647383229428565",
-    "marktlokationsId": "13270438199",
+    "rechenschrittBestandteilId": 1,
+    "referenzRechenschrittId": 8,
+    "operation": "MULTIPLIKATION",
+    "verlustfaktorTrafo": 5,
+    "verlustfaktorLeitung": 6.75,
+    "aufteilungsfaktorEnergiemenge": 6.25,
+    "messlokationsId": "872799927780278778035115166115195",
+    "marktlokationsId": "35920442486",
     "energieflussrichtung": "AUSSP",
-    "bezeichnungOperanden": "ut non sit"
+    "bezeichnungOperanden": "labore incididunt dolor sint"
   },
   "rechenschritte": [
     {
-      "rechenschrittBestandteilId": 6,
+      "rechenschrittBestandteilId": 8,
       "referenzRechenschrittId": 5,
-      "operation": "SUBTRAKTION",
-      "verlustfaktorTrafo": 3.75,
-      "verlustfaktorLeitung": 8.5,
-      "aufteilungsfaktorEnergiemenge": 6.25,
-      "messlokationsId": "788700700642390575059101562162735",
-      "marktlokationsId": "33918437322",
+      "operation": "MULTIPLIKATION",
+      "verlustfaktorTrafo": 3.25,
+      "verlustfaktorLeitung": 3,
+      "aufteilungsfaktorEnergiemenge": 2.75,
+      "messlokationsId": "066723070135303203415513657235114",
+      "marktlokationsId": "82897702373",
       "energieflussrichtung": "EINSP",
-      "bezeichnungOperanden": "in quis velit aliquip aliqua"
+      "bezeichnungOperanden": "deserunt Excepteur ut Lorem do"
     }
   ],
   "verwendungszweck": [
     {
-      "marktrolle": "MSB",
+      "marktrolle": "LF",
       "zweck": [
-        "ENDKUNDENABRECHNUNG"
+        "BLINDARBEITSABRECHNUNG"
       ]
     }
   ],
   "gueltigkeitszeitraum": {
-    "zeiteinheit": "HALBJAHR",
-    "dauer": 8,
-    "startdatum": "1940-11-21T14:20:34.0Z",
-    "enddatum": "1909-07-15T11:40:30.0Z",
-    "einheit": "SEKUNDE",
-    "ableseZeitraum": "087326",
-    "abrechnungsZeitraum": "169841",
-    "zeitraumText": "occaecat",
-    "zeitraumId": 3
+    "zeiteinheit": "MONAT",
+    "dauer": 2,
+    "startdatum": "1946-09-19T08:15:49.0Z",
+    "enddatum": "1932-05-17T12:09:09.0Z",
+    "einheit": "TAG",
+    "ableseZeitraum": "311848",
+    "abrechnungsZeitraum": "054589",
+    "zeitraumText": "veniam fugiat velit voluptate eiusmod",
+    "zeitraumId": 9
   },
-  "lokationsId": "77526047174",
-  "lokationsTyp": "MABIS_ZAEHLPUNKT",
-  "berechnungsformel": "nulla ipsum qui in",
-  "datenqualitaet": "KEINE_DATEN_ERWARTET",
+  "lokationsId": "73187474498",
+  "lokationsTyp": "NKP",
+  "berechnungsformel": "ad",
+  "datenqualitaet": "IM_SYSTEM_VORHANDENE_DATEN",
   "parameterIDs": [
-    "Architecto autem deleniti officiis consequuntur."
+    "Illum molestiae illum vel occaecati."
   ],
   "aufteilungsfaktoren": [
     {
-      "bezeichnungAufteilungsfaktor": "in eu ea voluptate",
-      "faktor": 4.5
+      "bezeichnungAufteilungsfaktor": "dolore ullamco ut culpa",
+      "faktor": 6
     }
   ]
 }

@@ -80,6 +80,8 @@ Einheit: Messgrößen, die per Messung oder Vorgabe ermittelt werden können
 | `"KWT"`                   |             |
 | `"WATT_PRO_QUADRATMETER"` |             |
 | `"METER_PRO_SEKUNDE"`     |             |
+| `"KWH_H"`                 |             |
+| `"KWH_D"`                 |             |
 
 ## startdatum
 

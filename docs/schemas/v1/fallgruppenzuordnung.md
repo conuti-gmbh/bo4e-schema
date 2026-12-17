@@ -11,3 +11,5 @@
 | `"GABI_RLMmT"`  |             |
 | `"GABI_RLMoT"`  |             |
 | `"GABI_RLMNEV"` |             |
+| `"GABI_SLPANA"` |             |
+| `"GABI_SLPSYN"` |             |

@@ -31,3 +31,5 @@
 | `"KWT"`                   |             |
 | `"WATT_PRO_QUADRATMETER"` |             |
 | `"METER_PRO_SEKUNDE"`     |             |
+| `"KWH_H"`                 |             |
+| `"KWH_D"`                 |             |

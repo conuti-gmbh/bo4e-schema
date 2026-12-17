@@ -1,165 +1,165 @@
 {
   "boTyp": "AUFTRAG",
   "versionStruktur": "1",
-  "ausfuehrungsdatum": "1947-07-20T22:49:48.0Z",
-  "fertigstellungsdatum": "1911-05-17T17:01:50.0Z",
-  "startdatum": "1943-09-05T10:09:12.0Z",
-  "enddatum": "1910-12-04T02:41:35.0Z",
+  "ausfuehrungsdatum": "1949-08-29T15:38:50.0Z",
+  "fertigstellungsdatum": "1914-12-12T18:25:45.0Z",
+  "startdatum": "1956-03-30T23:32:18.0Z",
+  "enddatum": "1938-09-28T15:25:04.0Z",
   "sparte": "ABWASSER",
   "lieferanschrift": {
-    "postleitzahl": "08072",
-    "ort": "Steffenstadt",
-    "strasse": "Kreuzkamp",
-    "hausnummer": "90c",
-    "postfach": "reprehenderit magna commodo anim",
-    "adresszusatz": "est officia dolor Lorem",
-    "coErgaenzung": "enim dolore aute",
-    "landescode": "CM",
-    "ortsteil": "Ost Tyronland",
+    "postleitzahl": "92060",
+    "ort": "Brandenburg an der Havel",
+    "strasse": "Peter-Neuenheuser-Str.",
+    "hausnummer": "2",
+    "postfach": "exercitation in",
+    "adresszusatz": "eu sunt",
+    "coErgaenzung": "labore commodo fugiat ad cupidatat",
+    "landescode": "LB",
+    "ortsteil": "Reichelscheid",
     "zusatzInformation": {
-      "zusatz1": "nostrud Ut deserunt",
-      "zusatz2": "consectetur enim cupidatat id",
-      "zusatz3": "dolor",
-      "zusatz4": "ullamco eu irure",
-      "zusatz5": "anim consectetur"
+      "zusatz1": "irure voluptate sed",
+      "zusatz2": "aliquip",
+      "zusatz3": "occaecat deserunt veniam",
+      "zusatz4": "fugiat nulla sint in",
+      "zusatz5": "id dolor dolore"
     }
   },
-  "marktlokationsId": "01319028741",
+  "marktlokationsId": "92204915829",
   "mindestpreis": {
-    "wert": 8.75,
-    "menge": 7929308,
-    "minimaleMenge": 4,
-    "maximaleMenge": 6,
+    "wert": 8.25,
+    "menge": -50833008,
+    "minimaleMenge": 9,
+    "maximaleMenge": 4,
     "einheit": "CT",
-    "bezugswert": "KWT",
-    "status": "ENDGUELTIG",
-    "preisart": "EINRICHTUNGSPREIS"
+    "bezugswert": "WATT_PRO_QUADRATMETER",
+    "status": "VORLAEUFIG",
+    "preisart": "BETRIEBSPREIS"
   },
   "hoechstpreis": {
-    "wert": 7.25,
-    "menge": 66277697,
-    "minimaleMenge": 2,
-    "maximaleMenge": 7,
-    "einheit": "EUR",
-    "bezugswert": "VARH",
-    "status": "ENDGUELTIG",
-    "preisart": "EINRICHTUNGSPREIS"
+    "wert": 2.25,
+    "menge": -86494238,
+    "minimaleMenge": 8,
+    "maximaleMenge": 2,
+    "einheit": "CT",
+    "bezugswert": "KUBIKMETER",
+    "status": "VORLAEUFIG",
+    "preisart": "BETRIEBSPREIS"
   },
-  "energierichtung": "AUSSP",
-  "berechnungspreis": 5.75,
-  "summeGesamt": 10.5,
-  "verschobenerAbmeldetermin": "1960-11-22T09:20:56.0Z",
-  "behebungsZeitpunkt": "1943-09-20T01:21:39.0Z",
+  "energierichtung": "EINSP",
+  "berechnungspreis": 4.25,
+  "summeGesamt": 18.5,
+  "verschobenerAbmeldetermin": "1899-06-24T15:41:01.0Z",
+  "behebungsZeitpunkt": "1945-11-18T13:29:55.0Z",
   "lieferadresseAltgeraete": {
     "boTyp": "GESCHAEFTSPARTNER",
     "versionStruktur": "1",
-    "anrede": "Dr.",
-    "name1": "Bloch",
-    "name2": "Gregor",
-    "name3": "cillum adipisicing nostrud nisi in",
-    "name4": "consectetur minim exercitation laboris dolore",
-    "umsatzsteuerId": "DE000011111",
-    "glaeubigerId": "196198",
-    "emailAdresse": "Ann.Beckmann18@yahoo.com",
-    "website": "https://wahrhaftig-fisch.ch",
-    "gewerbekennzeichnung": true,
-    "hrnummer": "176079",
-    "amtsgericht": "Spöttelstadt",
+    "anrede": "Herr",
+    "name1": "Vogel",
+    "name2": "Linus",
+    "name3": "tempor nisi",
+    "name4": "ad incididunt dolore",
+    "umsatzsteuerId": "DE000001001",
+    "glaeubigerId": "015532",
+    "emailAdresse": "Luiz79@gmail.com",
+    "website": "https://dominant-krankheiten.name",
+    "gewerbekennzeichnung": false,
+    "hrnummer": "241541",
+    "amtsgericht": "Theascheid",
     "partneradresse": {
-      "postleitzahl": "84584",
-      "ort": "Süd Skyland",
-      "strasse": "Rudolf-Stracke-Str.",
-      "hausnummer": "41a",
-      "postfach": "nisi et Lorem",
-      "adresszusatz": "Excepteur ex consequat aute",
-      "coErgaenzung": "sit proident exercitation",
-      "landescode": "LS",
-      "ortsteil": "Kutscherauerland",
+      "postleitzahl": "36865",
+      "ort": "Rheine",
+      "strasse": "Hitdorfer Str.",
+      "hausnummer": "97a",
+      "postfach": "pariatur laboris ullamco Lorem",
+      "adresszusatz": "laborum culpa ut",
+      "coErgaenzung": "fugiat",
+      "landescode": "SK",
+      "ortsteil": "Bad Alenastadt",
       "zusatzInformation": {
-        "zusatz1": "Lorem",
-        "zusatz2": "adipisicing quis cillum eiusmod",
-        "zusatz3": "aliqua sunt Lorem",
-        "zusatz4": "enim proident reprehenderit elit incididunt",
-        "zusatz5": "Lorem esse"
+        "zusatz1": "sit ut velit",
+        "zusatz2": "sit ea ad dolor proident",
+        "zusatz3": "minim elit eu",
+        "zusatz4": "pariatur minim",
+        "zusatz5": "laborum nisi sunt"
       }
     },
-    "externeKundenummerLieferant": "212783",
+    "externeKundenummerLieferant": "435175",
     "externeReferenzen": [
       {
         "exRefName": "Kundennummer beim Lieferanten",
-        "exRefWert": "8474264247"
+        "exRefWert": "6952733099"
       }
     ],
     "geschaeftspartnerrolle": [
-      "HAUSVERWALTER"
+      "INTERESSENT"
     ],
     "kontaktweg": [
-      "SMS"
+      "ANSCHREIBEN"
     ],
     "ansprechpartner": {
       "boTyp": "ANSPRECHPARTNER",
       "versionStruktur": "1",
-      "nachname": "Schley",
-      "eMailAdresse": "Lisa.Moedl@hotmail.com",
+      "nachname": "Byrd",
+      "eMailAdresse": "Tamara.Huneke50@gmail.com",
       "rufnummern": [
         {
-          "nummerntyp": "MOBIL_NUMMER",
-          "rufnummer": "+49-6086-39186684"
+          "nummerntyp": "SAMMELFAX",
+          "rufnummer": "+49-697-6645014"
         }
       ]
     }
   },
-  "definitionsTyp": "SCHALTZEIT",
+  "definitionsTyp": "ZAEHLZEIT",
   "positionsdaten": [
     {
-      "positionsnummer": -76638140,
-      "positionsnummerAngebot": "855525",
-      "energieerfassung": "NICHT_SEPARAT_ERFASSEN",
-      "artikelnummer": "MEHR_MINDERMENGEN",
-      "positionsbetrag": "93",
-      "gueltigAb": "1907-06-26T17:35:45.0Z",
-      "startdatum": "1950-10-20T19:33:02.0Z",
-      "enddatum": "1964-09-30T23:05:21.0Z",
-      "istBestand": "7",
-      "obiskennzahl": "sunt ut nulla quis est",
-      "anfragegrund": "KONFIGURATION_UNVERAENDERT",
+      "positionsnummer": 52024104,
+      "positionsnummerAngebot": "906087",
+      "energieerfassung": "SEPARAT_ERFASSEN",
+      "artikelnummer": "ENERGIESTEUER",
+      "positionsbetrag": "01",
+      "gueltigAb": "1917-09-18T21:27:32.0Z",
+      "startdatum": "1955-02-24T11:34:37.0Z",
+      "enddatum": "1891-01-30T05:21:56.0Z",
+      "istBestand": "3",
+      "obiskennzahl": "cupidatat",
+      "anfragegrund": "DIREKTER_VERTRAG_MSB_ANN",
       "allgemeineInformationen": {
-        "info1": "et sunt laboris",
-        "info2": "aute dolore ut",
-        "info3": "minim dolore dolore in",
-        "info4": "nisi consectetur",
-        "info5": "ad ea cillum"
+        "info1": "nostrud dolore cupidatat cillum",
+        "info2": "laboris dolore sit",
+        "info3": "nulla",
+        "info4": "in consequat",
+        "info5": "et ut"
       },
       "infoAbweichung": {
-        "abweichung1": "adipisicing Duis cillum",
-        "abweichung2": "tempor",
-        "abweichung3": "laborum Ut aliqua sit proident",
-        "abweichung4": "est consequat irure incididunt",
-        "abweichung5": "fugiat mollit"
+        "abweichung1": "aute",
+        "abweichung2": "sunt dolore cupidatat elit",
+        "abweichung3": "esse minim eiusmod eu",
+        "abweichung4": "culpa",
+        "abweichung5": "enim minim irure eu et"
       },
-      "definitionsTyp": "SCHALTZEIT",
-      "lokationsId": "18286931935",
-      "zaehlwerk": 10,
+      "definitionsTyp": "ZAEHLZEIT",
+      "lokationsId": "64257263591",
+      "zaehlwerk": 5,
       "endpunktAdresse": {
-        "gwaManagement": "nisi eu Lorem",
-        "gwaAdminService": "non aliquip nostrud quis sint",
-        "gwaNTP": "cillum"
+        "gwaManagement": "officia exercitation",
+        "gwaAdminService": "proident veniam non reprehenderit",
+        "gwaNTP": "aute"
       },
       "zertifikatsInformationen": {
-        "uriSubCA": "dolore mollit reprehenderit dolor",
-        "commonNameZertifikat": "et non aute in",
-        "seriennummerZertifikat": "elit laborum amet dolor"
+        "uriSubCA": "pariatur",
+        "commonNameZertifikat": "sunt commodo officia",
+        "seriennummerZertifikat": "deserunt adipisicing incididunt"
       },
-      "wakeUpPort": "commodo mollit voluptate reprehenderit",
-      "apnKommunikationsdaten": "laboris in",
+      "wakeUpPort": "ipsum exercitation velit",
+      "apnKommunikationsdaten": "in incididunt",
       "apnKommunikationsdatenZugriffsparameter": {
-        "apnName": "minim Excepteur in sint id",
-        "nutzer": "incididunt ut",
-        "passwort": "sunt nisi ut"
+        "apnName": "adipisicing",
+        "nutzer": "do anim ex culpa",
+        "passwort": "voluptate enim proident magna nulla"
       }
     }
   ],
   "bemerkungen": [
-    "Tempore occaecati architecto blanditiis natus."
+    "Magni ut rerum itaque iure."
   ]
 }

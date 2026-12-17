@@ -1,0 +1,5 @@
+components:
+  schemas:
+    messwertstatus:
+      $ref: ../../../enum/Messwertstatus.yaml#/components/schemas/Messwertstatus
+      description: Status des Messwerts

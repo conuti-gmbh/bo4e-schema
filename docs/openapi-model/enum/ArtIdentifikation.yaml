@@ -1,0 +1,17 @@
+components:
+  schemas:
+    ArtIdentifikation:
+      title: ArtIdentifikation
+      type: string
+      enum:
+        - VIRTUELLER_HANDELSPUNKT
+        - BILANZKREIS_EXTERN
+        - NETZKONTO_VORGELAGERT
+        - BILANZKREIS
+        - HERKUNFTSBILANZKREIS
+        - ZIELBILANZKREIS
+        - BILANZKREIS_INTERN
+        - NETZKONTO
+        - NETZBETREIBER
+        - NETZKONTO_NACHGELAGERT
+      description: Art der Identifikation

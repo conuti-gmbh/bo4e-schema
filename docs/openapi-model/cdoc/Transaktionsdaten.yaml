@@ -308,3 +308,12 @@ components:
         allokationslisteFertigstellungsdatum:
           $ref: >-
             ../fields/cdoc/Transaktionsdaten/allokationslisteFertigstellungsdatum.yaml#/components/schemas/allokationslisteFertigstellungsdatum
+        clearingnummer:
+          $ref: >-
+            ../fields/cdoc/Transaktionsdaten/clearingnummer.yaml#/components/schemas/clearingnummer
+        referenzNominierung:
+          $ref: >-
+            ../fields/cdoc/Transaktionsdaten/referenzNominierung.yaml#/components/schemas/referenzNominierung
+        bearbeitungszeitpunkt:
+          $ref: >-
+            ../fields/cdoc/Transaktionsdaten/bearbeitungszeitpunkt.yaml#/components/schemas/bearbeitungszeitpunkt

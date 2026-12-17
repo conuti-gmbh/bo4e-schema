@@ -1,0 +1,6 @@
+components:
+  schemas:
+    NOMINIERUNG:
+      type: array
+      items:
+        $ref: ../../../bo/Nominierung.yaml#/components/schemas/Nominierung

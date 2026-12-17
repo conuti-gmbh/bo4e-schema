@@ -1,0 +1,6 @@
+components:
+  schemas:
+    optimierungsanteil:
+      $ref: >-
+        ../../../com/Optimierungsanteil.yaml#/components/schemas/Optimierungsanteil
+      description: Optimierungsanteil

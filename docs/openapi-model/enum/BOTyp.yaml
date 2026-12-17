@@ -54,3 +54,5 @@ components:
         - VERWENDUNGSZEITRAUM
         - TARIFINFO
         - SUMMENZEITREIHE
+        - BILANZIERUNGSMENGE
+        - NOMINIERUNG

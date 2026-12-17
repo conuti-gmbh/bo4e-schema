@@ -1,0 +1,5 @@
+components:
+  schemas:
+    referenzNominierung:
+      description: Referenz auf die Nominierung
+      type: string

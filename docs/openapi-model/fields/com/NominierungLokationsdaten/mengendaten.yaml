@@ -1,0 +1,9 @@
+components:
+  schemas:
+    mengendaten:
+      type: array
+      items:
+        $ref: >-
+          ../../../com/NominierungMengendaten.yaml#/components/schemas/NominierungMengendaten
+      description: Mengendaten der Lokation
+      nullable: true

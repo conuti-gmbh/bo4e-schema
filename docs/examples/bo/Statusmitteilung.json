@@ -1,107 +1,107 @@
 {
   "boTyp": "STATUSMITTEILUNG",
   "versionStruktur": "1",
-  "statusObjekt": "ENTSPERREN",
-  "statusanlass": "AUSTAUSCH_DES_ERSATZWERTES",
+  "statusObjekt": "ABWEISUNG_STATUSMELDUNG_AENDERUNG",
+  "statusanlass": "MENGENUMWERTUNG_VOLLSTAENDIG",
   "auftragsstatus": "ENFG_HERSTELLUNG_VON_GRUENEN_WASSERSTOFF",
   "positionsdaten": [
     {
       "positionsnummer": 6,
-      "bearbeitungsdatum": "1895-02-24T19:16:01.0Z",
-      "verwendungAb": "1963-04-08T19:38:29.0Z",
-      "verwendungBis": "1959-04-02T16:32:22.0Z",
-      "enddatum": "1917-06-13T01:53:21.0Z",
-      "auftragsstatus": "ENFG_ELEKTRISCH_ANGETRIEBENE_WAERMEPUMPEN",
-      "statusanlass": "KEINE_STOERUNG_FESTSTELLBAR",
-      "antwortstatus": "veniam in ad",
+      "bearbeitungsdatum": "1923-09-05T17:10:20.0Z",
+      "verwendungAb": "1960-09-07T05:09:30.0Z",
+      "verwendungBis": "1921-02-24T06:41:11.0Z",
+      "enddatum": "1918-09-10T18:52:26.0Z",
+      "auftragsstatus": "BESTAETIGT",
+      "statusanlass": "REPARATUR_OHNE_GERAETEWECHSEL",
+      "antwortstatus": "ea dolor commodo fugiat et",
       "fehlerbeschreibung": {
-        "beschreibung1": "aliqua dolor nulla",
-        "beschreibung2": "ipsum Ut",
-        "beschreibung3": "elit magna do deserunt pariatur",
-        "beschreibung4": "Duis laboris reprehenderit",
-        "beschreibung5": "reprehenderit ex consectetur ut cupidatat"
+        "beschreibung1": "anim sunt quis",
+        "beschreibung2": "velit non cillum in deserunt",
+        "beschreibung3": "tempor commodo proident",
+        "beschreibung4": "magna veniam mollit dolor",
+        "beschreibung5": "est"
       },
-      "fehlerbeschreibungText": "reprehenderit occaecat irure do ipsum",
+      "fehlerbeschreibungText": "anim commodo labore",
       "begruendung": {
-        "begruendung1": "in",
-        "begruendung2": "in aliquip culpa mollit",
-        "begruendung3": "dolore dolore",
-        "begruendung4": "occaecat",
-        "begruendung5": "incididunt enim exercitation"
+        "begruendung1": "ea in",
+        "begruendung2": "laboris",
+        "begruendung3": "dolor sed",
+        "begruendung4": "minim ea",
+        "begruendung5": "occaecat enim id cupidatat"
       },
-      "begruendungText": "quis consectetur incididunt",
-      "lokationsId": "43869841365",
-      "referenzMelo": "723622266392430189387875166841114",
+      "begruendungText": "Lorem in",
+      "lokationsId": "30658527658",
+      "referenzMelo": "360516704094333890336515446254748",
       "allgemeineInformationen": {
-        "info1": "enim nulla ex esse",
-        "info2": "laboris adipisicing",
-        "info3": "velit ut labore in veniam",
-        "info4": "non sunt qui veniam ea",
-        "info5": "quis consequat"
+        "info1": "Duis dolore consequat sed sit",
+        "info2": "tempor pariatur dolor incididunt",
+        "info3": "sint consequat tempor eiusmod",
+        "info4": "voluptate esse",
+        "info5": "nulla ullamco ipsum"
       },
-      "allgemeineInformationenText": "in voluptate",
-      "statusVeraenderungsZeitpunkt": "1931-09-30T08:05:37.0Z",
+      "allgemeineInformationenText": "laboris mollit deserunt",
+      "statusVeraenderungsZeitpunkt": "1952-11-04T05:37:09.0Z",
       "auftragsStatusListe": [
-        "ENFG_ELEKTRISCHE_BETRIEBENE_BUSSEN_IM_LINIENVERKEHR"
+        "ENFG_HERSTELLUNG_VON_GRUENEN_WASSERSTOFF"
       ],
-      "lokationsTyp": "STEUERBARE_RESSOURCE",
-      "statusObjekt": "GERAET",
-      "antwortstatusCodeliste": "velit",
-      "vorgangsreferenznummer": "non",
-      "mitteilungsnummer": "ex do esse dolor fugiat",
-      "anfragereferenznummer": "Ut qui irure",
-      "fertigstellungsdatum": "1954-04-08T22:02:23.0Z",
-      "lieferdatum": "pariatur esse officia veniam ex",
-      "sendungsposition": 59753847,
-      "gueltigAb": "1927-04-06T11:43:55.0Z",
-      "referenzMalo": "consectetur exercitation irure nulla",
-      "referenzPreisschluesselstamm": "officia in esse",
-      "referenzArtikelID": "laboris",
-      "startdatum": "1892-10-16T13:01:42.0Z",
-      "angebotsnummer": "nostrud pariatur",
-      "anfrageReferenz": "ea consectetur dolore",
-      "vertragsende": "1957-04-11T04:19:14.0Z",
-      "laufendeNummer": 5,
-      "dokumentenreferenznummer": "fugiat dolor non sit cupidatat",
+      "lokationsTyp": "MALO",
+      "statusObjekt": "LIEFERSCHEIN",
+      "antwortstatusCodeliste": "dolore",
+      "vorgangsreferenznummer": "pariatur",
+      "mitteilungsnummer": "laborum culpa sunt",
+      "anfragereferenznummer": "nisi deserunt ad aliqua",
+      "fertigstellungsdatum": "1934-06-26T12:49:27.0Z",
+      "lieferdatum": "ex",
+      "sendungsposition": -90712717,
+      "gueltigAb": "1920-07-28T10:30:20.0Z",
+      "referenzMalo": "adipisicing fugiat in",
+      "referenzPreisschluesselstamm": "dolore velit eiusmod sunt esse",
+      "referenzArtikelID": "velit esse anim non",
+      "startdatum": "1902-11-18T19:58:05.0Z",
+      "angebotsnummer": "sunt id ad non aliquip",
+      "anfrageReferenz": "consectetur",
+      "vertragsende": "1918-07-27T05:24:58.0Z",
+      "laufendeNummer": 4,
+      "dokumentenreferenznummer": "exercitation fugiat laboris ut",
       "ansichtSender": [
         {
-          "verwendungAb": "1934-11-13T11:41:25.0Z",
-          "verwendungBis": "1969-04-18T04:37:32.0Z",
-          "leistungsperiode": "nisi",
+          "verwendungAb": "1911-01-11T22:26:09.0Z",
+          "verwendungBis": "1931-03-04T08:17:02.0Z",
+          "leistungsperiode": "sunt dolore",
           "menge": {
-            "wert": 1.75,
-            "einheit": "STUNDE",
-            "startdatum": "1966-12-05T11:17:57.0Z",
-            "enddatum": "1894-08-20T05:43:58.0Z"
+            "wert": 4,
+            "einheit": "W",
+            "startdatum": "1960-04-04T10:54:45.0Z",
+            "enddatum": "1892-12-20T17:49:34.0Z"
           },
-          "tarifstufe": "TARIFSTUFE_5"
+          "tarifstufe": "TARIFSTUFE_4"
         }
       ],
-      "gueltigkeitsZeitspanne": "pariatur esse",
+      "gueltigkeitsZeitspanne": "veniam voluptate irure",
       "privilegierteEnergiemenge": {
-        "verwendungAb": "1925-05-22T13:14:26.0Z",
-        "verwendungBis": "1926-12-06T15:18:15.0Z",
+        "verwendungAb": "1909-05-20T07:18:28.0Z",
+        "verwendungBis": "1902-01-17T09:51:47.0Z",
         "menge": {
-          "wert": 5,
-          "einheit": "VARH",
-          "startdatum": "1921-03-29T21:43:47.0Z",
-          "enddatum": "1899-07-22T16:37:54.0Z"
+          "wert": 8.25,
+          "einheit": "KVAR",
+          "startdatum": "1910-01-15T15:44:02.0Z",
+          "enddatum": "1948-08-14T07:31:31.0Z"
         }
       },
       "ansprechpartner": {
         "boTyp": "ANSPRECHPARTNER",
         "versionStruktur": "1",
-        "nachname": "Gutowicz",
-        "eMailAdresse": "Abby92@hotmail.com",
+        "nachname": "Förster",
+        "eMailAdresse": "Nelson_Backer@yahoo.com",
         "rufnummern": [
           {
-            "nummerntyp": "SAMMELRUF",
-            "rufnummer": "+49-3274-34984258"
+            "nummerntyp": "ABTEILUNGRUF",
+            "rufnummer": "(0953) 021383883"
           }
         ]
       },
-      "versionZeitreihe": "commodo non eu adipisicing magna",
-      "bilanzierungsbeginn": "1945-01-25T08:36:37.0Z"
+      "versionZeitreihe": "aliquip ad consectetur irure adipisicing",
+      "bilanzierungsbeginn": "1901-11-18T01:21:55.0Z"
     }
   ]
 }

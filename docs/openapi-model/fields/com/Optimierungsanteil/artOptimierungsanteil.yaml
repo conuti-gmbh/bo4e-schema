@@ -1,0 +1,6 @@
+components:
+  schemas:
+    artOptimierungsanteil:
+      $ref: >-
+        ../../../enum/ArtOptimierungsanteil.yaml#/components/schemas/ArtOptimierungsanteil
+      description: Art des Optimierungsanteils

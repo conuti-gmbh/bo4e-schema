@@ -96,6 +96,8 @@ Typ des BO
 | `"VERWENDUNGSZEITRAUM"`         |             |
 | `"TARIFINFO"`                   |             |
 | `"SUMMENZEITREIHE"`             |             |
+| `"BILANZIERUNGSMENGE"`          |             |
+| `"NOMINIERUNG"`                 |             |
 
 ### boTyp Default Value
 
@@ -348,6 +350,8 @@ Gibt an, ob es sich um eine Markt- oder Messlokation handelt
 | `"STEUERBARE_RESSOURCE"` |             |
 | `"TRANCHE"`              |             |
 | `"MABIS_ZAEHLPUNKT"`     |             |
+| `"MARKTGEBIET"`          |             |
+| `"NKP"`                  |             |
 
 ## berechnungsformel
 
